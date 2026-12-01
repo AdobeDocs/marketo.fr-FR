@@ -4,7 +4,7 @@ title: Informations sur la surface
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 2%
@@ -142,9 +142,9 @@ Utilisez ces invites comme point de départ. Remplacez les dates et les noms par
 - « Afficher le coût par succès pour les programmes de webinaire. »
 - « Quels programmes ont le plus influencé le pipeline ? »
 
-### Base de données du lead {#lead-database}
+### Base de données des personnes/leads {#database}
 
-- « Résumer ma base de données de leads : commercialisable, désinscrit ou non valide. »
+- « Résumer ma base de données : commercialisable / désinscrit / non valide. »
 - « D&#39;où viennent mes pistes ? »
 - « Quelles sources ont les pires taux d’e-mails non valides ? »
 - « Nouveaux prospects mensuels au cours des 12 derniers mois. »
