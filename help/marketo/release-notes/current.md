@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Notes De Mise À Jour : Novembre 2026 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Les fonctionnalités suivantes font partie du cycle de publication standard et c
    <td><strong>Suivi des e-mails au niveau de la personne</strong> : les remplacements du suivi des e-mails au niveau de la personne vous permettent de contrôler l’ouverture des e-mails et le suivi des clics pour une personne individuelle ; prenant en charge les exigences de consentement et de confidentialité.</td>
    <td>Libéré</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Suivi des e-mails au niveau de la personne</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Compétence d’observabilité</strong> : posez des questions en langage clair pour comprendre l’activité dans votre environnement Marketo Engage (par exemple, ce qui a changé le champ d’une personne, pourquoi une campagne a agi ou n’a pas agi, etc.).</td>
+   <td>Libéré</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observability</a></td>
   </tr>
   <tr>
    <td> </td>
@@ -103,8 +113,8 @@ Les fonctionnalités suivantes font partie du cycle de publication standard et c
 
 * **Obsolescence de l’interface utilisateur classique** : l’interface de Marketo Engage a été actualisée, avec des menus, des icônes et une disposition mis à jour pour une expérience plus épurée et plus moderne. Il s’agit d’une mise à jour visuelle uniquement ; aucune fonctionnalité ou workflow existant n’est modifié. Vous pouvez actuellement basculer entre les interfaces Classic et actualisée à l’aide d’un menu déroulant, mais l’interface Classic sera supprimée d’ici la fin de la version de janvier 2027 (la date exacte sera bientôt déterminée).
 
-* **Obsolescence de la fonctionnalité d’acquisition d’images à partir du web** : pour se conformer aux bonnes pratiques modernes en matière de sécurité et de confidentialité, la fonctionnalité [Acquisition d’images à partir du web](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} sera abandonnée à compter de la version de novembre.
+* **Obsolescence de la fonctionnalité d’acquisition d’images à partir du web** : pour se conformer aux bonnes pratiques modernes en matière de sécurité et de confidentialité, la fonctionnalité [Acquisition d’images à partir du web](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"} sera abandonnée à compter de la version de novembre.
 
 * **Restrictions de nom d’API pour les attributs d’activité personnalisés** : les noms d’API pour les attributs d’activité personnalisés créés via l’API ou l’interface utilisateur peuvent désormais uniquement contenir des caractères alphanumériques et des traits de soulignement et doivent commencer par un caractère alphanumérique.
 
-* **Limites de taille de liste statique pour les activités Get Lead et les modifications Get Lead** : depuis le 30 septembre 2026, les appels aux points d’entrée Get Lead Activities ou Get Lead Changes qui incluent le paramètre `listId` ont commencé à échouer avec un code d’erreur 1003 (indiquant que la liste statique cible contient trop d’enregistrements) si les listes cibles contiennent 10 000 leads ou plus. Consultez le [Guide de migration](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"} pour plus d’informations.
+* **Limites de taille de liste statique pour les activités Get Lead et les modifications Get Lead** : depuis le 30 septembre 2026, les appels aux points d’entrée Get Lead Activities ou Get Lead Changes qui incluent le paramètre `listId` ont commencé à échouer avec un code d’erreur 1003 (indiquant que la liste statique cible contient trop d’enregistrements) si les listes cibles contiennent 10 000 leads ou plus. Consultez le [Guide de migration](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"} pour plus d’informations.
