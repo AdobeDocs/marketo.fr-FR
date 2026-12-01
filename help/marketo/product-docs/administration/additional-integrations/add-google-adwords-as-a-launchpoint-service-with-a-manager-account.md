@@ -1,7 +1,7 @@
 ---
 unique-page-id: 7504893
 description: Intégrez plusieurs comptes [!DNL Google AdWords] à Marketo à l’aide d’un compte Manager dans LaunchPoint.
-title: Ajout d’[!DNL Google AdWords] as a [!DNL Launchpoint] Service à un compte Manager
+title: Ajouter [!DNL Google AdWords] en tant que service [!DNL Launchpoint] avec un compte Manager
 exl-id: aac106f4-6615-49d5-a561-0dd965c7b0ff
 feature: Administration, Integrations
 TQID: https://experienceleague.adobe.com/fQYFZRLEULbnvJnYh1Yp9ziGIz1KPYwUPSqeo5Et63Y
@@ -20,18 +20,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '313'
 ht-degree: 3%
 ---
-# Ajout d’[!DNL Google AdWords] as a [!DNL Launchpoint] Service à un compte Manager {#add-google-adwords-as-a-launchpoint-service-with-a-manager-account}
+# Ajouter [!DNL Google AdWords] en tant que service [!DNL Launchpoint] avec un compte Manager {#add-google-adwords-as-a-launchpoint-service-with-a-manager-account}
 
-Liez votre compte [!DNL Google AdWords] à Marketo pour charger automatiquement les données de conversion hors ligne de Marketo vers [!DNL Google AdWords]. Ensuite, à partir de l’interface utilisateur de [!DNL AdWords], vous pouvez voir quels clics ont généré des prospects qualifiés, des opportunités et de nouveaux clients (ou toutes les étapes de revenus que vous souhaitez suivre) après avoir [ajouté des colonnes personnalisées](https://support.google.com/adwords/answer/3073556){target="_blank"} dans [!DNL AdWords]. Ces informations n’apparaissent pas dans l’interface utilisateur de Marketo.
+Liez votre compte [!DNL Google AdWords] à Marketo pour charger automatiquement les données de conversion hors ligne de Marketo vers [!DNL Google AdWords]. Ensuite, à partir de l’interface utilisateur [!DNL AdWords], vous pouvez voir les clics qui ont abouti à des leads qualifiés, à des opportunités et à de nouveaux clients (ou à toute étape de chiffre d’affaires que vous souhaitez suivre) après [avoir ajouté des colonnes personnalisées](https://support.google.com/adwords/answer/3073556){target="_blank"} dans [!DNL AdWords]. Ces informations n’apparaissent pas dans l’interface utilisateur de Marketo.
 
 Si vous disposez de plusieurs comptes [!DNL Google Adwords], vous pouvez utiliser un [[!DNL Google AdWords Manager Account]](https://www.google.com/adwords/manager-accounts/){target="_blank"} (anciennement appelé [!DNL My Client Center]) pour les intégrer à Marketo.
 
-En savoir plus sur la fonctionnalité d’importation de conversions hors ligne de [&#128279;](https://support.google.com/adwords/answer/2998031?hl=en){target="_blank"}.
+En savoir plus sur la [fonctionnalité d’importation de conversions hors ligne de Google](https://support.google.com/adwords/answer/2998031?hl=en){target="_blank"}.
 
 >[!AVAILABILITY]
 >
@@ -43,21 +43,19 @@ En savoir plus sur la fonctionnalité d’importation de conversions hors ligne 
 
 >[!NOTE]
 >
->Vous pouvez également intégrer un [compte autonome [!DNL Google AdWords] en tant que  [!DNL Launchpoint] service](/help/marketo/product-docs/administration/additional-integrations/add-google-adwords-as-a-launchpoint-service.md){target="_blank"}.
+>Vous pouvez également intégrer un [compte autonome [!DNL Google AdWords] en tant que [!DNL Launchpoint] service](/help/marketo/product-docs/administration/additional-integrations/add-google-adwords-as-a-launchpoint-service.md){target="_blank"}.
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 
+1. Sélectionnez **[!UICONTROL LaunchPoint]**.
+
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
-1. Sélectionnez **[!UICONTROL LaunchPoint]**.
+1. Cliquez sur la liste déroulante **[!UICONTROL Nouveau]** et sélectionnez **[!UICONTROL Nouveau service]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
-1. Cliquez sur le menu déroulant **[!UICONTROL Nouveau]** et sélectionnez **[!UICONTROL Nouveau service]**.
-
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
-
-1. Saisissez un **[!UICONTROL Nom d’affichage]** et sélectionnez **[!UICONTROL Google AdWords]**.
+1. Saisissez un **[!UICONTROL nom d&#39;affichage]** et sélectionnez **[!UICONTROL Google AdWords]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-4.png)
 
@@ -69,7 +67,7 @@ En savoir plus sur la fonctionnalité d’importation de conversions hors ligne 
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-5.png)
 
-1. Sélectionnez le compte associé à **[!DNL Google AdWords]**.
+1. Sélectionnez votre compte associé à **[!DNL Google AdWords]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-6.png)
 
@@ -77,7 +75,7 @@ En savoir plus sur la fonctionnalité d’importation de conversions hors ligne 
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-7.png)
 
-1. Le statut s’affiche sous la forme **[!UICONTROL Succès]**. Sélectionnez **[!UICONTROL Suivant]**.
+1. Le statut indique **[!UICONTROL Succès]**. Sélectionnez **[!UICONTROL Suivant]**.
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-8.png)
 
@@ -91,12 +89,12 @@ En savoir plus sur la fonctionnalité d’importation de conversions hors ligne 
 
    | Type | Définition |
    |---|---|
-   | [!UICONTROL Premier clic] | Les conversions hors ligne seront attribuées à la première publicité [!DNL AdWords] sur laquelle une personne a cliqué au cours des 90 derniers jours |
-   | [!UICONTROL Dernier clic] | Les conversions hors ligne seront attribuées à la dernière publicité [!DNL AdWords] sur laquelle une personne a cliqué |
+   | [!UICONTROL Premier Clic] | Les conversions hors ligne seront attribuées à la première publicité [!DNL AdWords] sur laquelle une personne a cliqué au cours des 90 derniers jours |
+   | [!UICONTROL Dernier Clic] | Les conversions hors ligne seront attribuées à la dernière publicité [!DNL AdWords] sur laquelle une personne a cliqué |
 
    >[!NOTE]
    >
-   >[Balisage automatique](https://support.google.com/adwords/answer/1752125?hl=en){target="_blank"} doit être sélectionné pour que cette fonctionnalité fonctionne. Il doit être activé dans [!DNL AdWords].
+   >[Le balisage automatique](https://support.google.com/adwords/answer/1752125?hl=en){target="_blank"} doit être sélectionné pour que cette fonctionnalité fonctionne. Il doit être activé dans [!DNL AdWords].
 
 1. Cliquez sur **[!UICONTROL Suivant]**.
 
