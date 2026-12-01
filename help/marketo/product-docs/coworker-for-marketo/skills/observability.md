@@ -70,7 +70,7 @@ Remplacez le texte entre crochets par vos propres valeurs. Dans la mesure du pos
 
 ### Personnes {#people}
 
-- Qui a modifié le champ [1} pour l’adresse électronique [3} et quelle en était la source ?]]
+- Qui a modifié le champ [1&rbrace; pour l’adresse électronique [3&rbrace; et quelle en était la source ?]]
 - Pourquoi le score du prospect de [l&#39;adresse e-mail] a-t-il augmenté de [nombre] ?
 - Quel système a modifié le dernier [champ] pour [l&#39;adresse e-mail] : une synchronisation CRM, une importation, un formulaire ou l&#39;API ?
 - Comment l&#39;[adresse e-mail] a-t-elle été créée : par un formulaire, une importation, l&#39;API ou une synchronisation CRM ?
