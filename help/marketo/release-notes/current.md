@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Notes De Mise À Jour : Novembre 2026 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Les fonctionnalités suivantes font partie du cycle de publication standard et c
    <td><strong>Suivi des e-mails au niveau de la personne</strong> : les remplacements du suivi des e-mails au niveau de la personne vous permettent de contrôler l’ouverture des e-mails et le suivi des clics pour une personne individuelle ; prenant en charge les exigences de consentement et de confidentialité.</td>
    <td>Libéré</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Suivi des e-mails au niveau de la personne</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Compétence d’observabilité</strong> : posez des questions en langage clair pour comprendre l’activité dans votre environnement Marketo Engage (par exemple, ce qui a changé le champ d’une personne, pourquoi une campagne a agi ou n’a pas agi, etc.).</td>
+   <td>Libéré</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observability</a></td>
   </tr>
   <tr>
    <td> </td>

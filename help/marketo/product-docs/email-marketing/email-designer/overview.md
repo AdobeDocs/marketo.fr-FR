@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: Découvrez Email Designer et son éditeur de glisser-déposer. Créez et personnalisez des modèles d’e-mail dans Marketo Engage pour une meilleure productivité.
-title: Vue d’ensemble
+description: Découvrez l’interface glisser-déposer de Designer par e-mail, les modèles prêts à l’emploi, les modules et les thèmes de marque, ainsi que la manière d’y accéder et de commencer dès aujourd’hui.
+title: Vue d’ensemble du concepteur d’e-mail
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '682'
-ht-degree: 89%
+source-wordcount: '680'
+ht-degree: 36%
 ---
 # Vue d’ensemble du concepteur d’e-mail {#overview}
 
-Bienvenue dans le nouveau concepteur d’e-mail d’Adobe Marketo Engage.
-
-Le concepteur d’e-mail est la dernière innovation de Marketo Engage. Il vise à offrir une expérience de création de modèles d’e-mail et d’e-mails repensée pour améliorer la productivité et l’efficacité en fournissant un éditeur visuel par glisser-déposer avec des modèles standard prêts à l’emploi. Créez facilement des modèles d’e-mail personnalisés sans avoir à dépenser d’argent pour les fournisseurs.
+Email Designer offre une alternative moderne à l&#39;ancien éditeur d&#39;email, avec une interface visuelle par glisser-déposer et des modèles standard prêts à l&#39;emploi qui améliorent la productivité et l&#39;efficacité. Il vous permet de créer et de personnaliser des modèles d’e-mail en interne, sans avoir à payer pour des fournisseurs externes.
 
 ## Comment y accéder {#how-to-access}
 
 +++Découvrir comment accéder au concepteur d’e-mail
 
-Pour accéder au nouveau concepteur d’e-mail, votre abonnement Marketo Engage doit être migré vers le [système de gestion des identités Adobe (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’[assistance de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+Pour accéder à Email Designer, votre abonnement Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si le vôtre n’a pas encore été migré, contactez l’équipe du compte Adobe (votre gestionnaire de compte) ou l’[assistance Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
 
 ### Ajouter des utilisateurs et utilisatrices {#add-users}
 
@@ -71,43 +69,45 @@ Pour accéder au nouveau concepteur d’e-mail, votre abonnement Marketo Engage
 
 ### Prise en main {#getting-started}
 
-* [Création d’e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"} : découvrez comment créer, concevoir et référencer un e-mail dans le nouvel éditeur.
+L’article [Création d’e-mails](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"} comprend tout ce dont vous avez besoin pour commencer. Découvrez comment créer, concevoir et référencer un e-mail dans le Designer d’e-mail.
 
-* [Création d’un modèle d’e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"} : découvrez comment créer, concevoir et accéder à un modèle d’e-mail dans le nouvel éditeur.
+**Autres articles de prise en main utiles**
+
+* [Création d’un modèle d’e-mail](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"} : découvrez comment créer, concevoir et accéder à un modèle d’e-mail dans le Designer d’e-mail.
 
 * [Fragments](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"} : découvrez comment créer et utiliser des fragments de contenu visuels en tant que composants réutilisables pour les e-mails et les modèles d’e-mail.
 
-### Nouvelles fonctionnalités {#new-features}
+### Dernières fonctionnalités {#latest-features}
 
-* [Convertisseur d’image en HTML](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"} : chargez un fichier image PNG/JPEG conforme d’un e-mail et il sera automatiquement converti en HTML pour être utilisé dans le nouveau concepteur d’e-mail.
+* [Modules](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"} : accédez à une bibliothèque de modules : des blocs de contenu entièrement structurés, prêts à l’emploi, conçus pour accélérer l’assemblage des e-mails et promouvoir la cohérence de la conception dans vos communications.
+
+* [Convertisseur d’image en HTML](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"} : chargez un fichier image PNG/JPEG conforme d’un e-mail et il sera automatiquement converti en HTML pour une utilisation dans le Designer de messagerie.
 
 * [Thèmes de marque](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"} : définissez les thèmes de marque dans Marketo Engage. Les configurations de style peuvent être réutilisées et appliquées aux modèles d’e-mail et aux autres ressources d’e-mail pour garantir la cohérence de la marque.
 
-* [Importateur de modèles](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"} : importez des modèles d’e-mail à partir de l’éditeur d’e-mails classique pour créer des modèles compatibles avec le nouveau concepteur d’e-mail dans Design Studio.
-
-* [Contenu conditionnel](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"} : fonction de parité du nouveau concepteur d’e-mail qui vous permet de personnaliser les e-mails au-delà de l’utilisation des jetons.
+* [Importateur de modèles](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"} : importez des modèles d’e-mail à partir de l’ancien éditeur d’e-mail pour créer des modèles compatibles avec le Designer d’e-mail dans Design Studio.
 
 ## Questions fréquentes {#faq}
 
-**Quand l’éditeur d’e-mail classique sera-t-il obsolète ?**
+**Quand l&#39;ancien éditeur d&#39;email sera-t-il obsolète ?**
 
-Bien que l’éditeur classique finisse par être abandonné, il n’existe aucune date spécifique pour le moment. Mais un préavis de _plusieurs_ mois sera donné avant l&#39;obsolescence.
+Bien que l’ancien éditeur d’e-mail finisse par être obsolète, il n’existe aucune date spécifique pour le moment. Un préavis de _plusieurs_ mois sera donné avant l’obsolescence.
 
-**Dans quels programmes puis-je utiliser les e-mails du nouveau concepteur d’e-mail ?**
+**Dans quels programmes puis-je utiliser les e-mails de Designer ?**
 
-Les e-mails du nouveau Concepteur d’e-mail sont accessibles dans tous les programmes (à l’exception des programmes de webinaire interactif). Le clonage est également disponible.
+Les e-mails de Designer d’e-mail sont accessibles dans tous les programmes (à l’exception des programmes de webinaire interactif). Le clonage est également disponible.
 
-**Nos modèles d’e-mail existants fonctionneront-ils dans le nouveau concepteur ?**
+**Les modèles d&#39;e-mail de l&#39;ancien éditeur fonctionneront-ils dans le Designer d&#39;e-mail ?**
 
-Oui, mais ils [doivent être importés](/help/marketo/product-docs/email-marketing/email-designer/import-template.md).
+Oui, mais ils doivent d&#39;abord être importés. [Découvrez comment procéder](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}.
 
-**Puis-je déplacer facilement des ressources du nouveau concepteur vers un autre programme ?**
+**Puis-je déplacer facilement des ressources Email Designer vers un autre programme ?**
 
-Oui.
+Oui !
 
-**Les ressources peuvent-elles être modifiées via une API dans le nouveau concepteur d’e-mail ?**
+**Les ressources peuvent-elles être modifiées via l’API dans le Designer d’e-mail ?**
 
-Pour le moment, la modification des ressources par le biais d’une API n’est pas prise en charge dans le nouveau Concepteur d’e-mail.
+Actuellement, le Designer d’e-mail ne prend pas en charge la modification de ressources via l’API.
 
 **Existe-t-il un moyen d’appliquer l’image de marque (polices, logos et couleurs) ?**
 
@@ -115,13 +115,13 @@ Oui. Créez et gérez vos directives de marque avec des [thèmes de marque](/hel
 
 **Les modules destinés aux modèles seront-ils plus personnalisables et plus évolutifs ?**
 
-Oui, absolument, plus personnalisable avec notre éditeur WYSIWYG (ce que vous voyez est ce que vous obtenez).
+Oui, les modules seront plus personnalisables avec notre éditeur WYSIWYG (ce que vous voyez est ce que vous obtenez).
 
-**Comment fonctionne le processus de création de modèle d’e-mail dans le nouveau concepteur ? S’agit-il d’un processus WYSIWYG ou est-il nécessaire d’avoir des connaissances HTML ?**
+**Comment fonctionne le processus de création d&#39;un modèle d&#39;e-mail dans Email Designer ? S’agit-il d’un processus WYSIWYG ou est-il nécessaire d’avoir des connaissances HTML ?**
 
-Il s’agit d’un processus WYSIWYG ; les connaissances HTML ne sont pas nécessaires. Vous pouvez facilement créer des modèles dans le concepteur, ce qui réduit le besoin de faire appel à des développeurs et développeuses web externes. Cependant, vous avez toujours la possibilité de mettre à jour le CSS et de modifier des sections individuelles via HTML.
+Il s’agit d’un processus WYSIWYG ; les connaissances HTML ne sont pas nécessaires. Vous pouvez facilement créer des modèles dans Email Designer, ce qui réduit le besoin de développeurs web externes. Cependant, vous avez toujours la possibilité de mettre à jour le CSS et de modifier des sections individuelles via HTML.
 
-**Le nouveau concepteur d’e-mail prend-il en charge le langage AMP ?**
+**Le Designer d’e-mail prend-il en charge le langage AMP ?**
 
 Actuellement, il ne prend pas en charge AMP.
 
@@ -129,6 +129,6 @@ Actuellement, il ne prend pas en charge AMP.
 
 Si vous vous connectez à Marketo Engage via [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}, votre abonnement a été migré.
 
-**Quels navigateurs puis-je utiliser avec le nouveau concepteur d’e-mail ?**
+**Quels navigateurs puis-je utiliser avec Email Designer ?**
 
-Il est recommandé d’utiliser Google Chrome, Apple Safari, Microsoft Edge ou Mozilla Firefox pour le moment.
+Nous vous recommandons d’utiliser Google Chrome, Apple Safari, Microsoft Edge ou Mozilla Firefox pour le moment.

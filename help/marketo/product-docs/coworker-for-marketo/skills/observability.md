@@ -4,14 +4,14 @@ title: Observability
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 1%
 ---
 # Observability {#observability}
 
-Posez des questions en langage clair pour comprendre l’activité dans votre instance Marketo, par exemple, ce qui a modifié le champ d’une personne, pourquoi une campagne a agi ou non, comment une personne a rejoint une liste, si un e-mail a été diffusé ou ce qui est prévu d’exécuter.
+Posez des questions en langage clair pour comprendre l’activité dans votre environnement Marketo Engage, par exemple, ce qui a changé le champ d’une personne, pourquoi une campagne a agi ou non, comment une personne a rejoint une liste, si un e-mail a été diffusé ou ce qui est prévu d’exécuter.
 
 ## À propos de la compétence observabilité {#about-the-observability-skill}
 
