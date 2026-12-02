@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # Notes De Mise À Jour : Novembre 2026 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ Les fonctionnalités suivantes font partie du cycle de publication standard et c
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Compétence d’observabilité</strong> : posez des questions en langage clair pour comprendre l’activité dans votre environnement Marketo Engage (par exemple, ce qui a changé le champ d’une personne, pourquoi une campagne a agi ou n’a pas agi, etc.).</td>
+   <td><strong>Compétence en informations de surface</strong> : posez des questions en langage clair pour comprendre vos données Marketo Engage. Explorez les rapports et les analyses, étudiez l’utilisation des ressources et des campagnes, et bien plus encore.</td>
    <td>Libéré</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observability</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">Informations sur la surface</a></td>
   </tr>
   <tr>
    <td> </td>
