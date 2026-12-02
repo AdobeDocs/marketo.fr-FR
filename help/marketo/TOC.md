@@ -4,7 +4,7 @@ user-guide-title: Guide Marketo
 user-guide-description: Documentation du produit Marketo
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
@@ -492,15 +492,15 @@ ht-degree: 96%
     + Compétences {#skills}
       + [Connaissances du produit](product-docs/coworker-for-marketo/skills/product-knowledge.md)
       + [Agents appelables](product-docs/coworker-for-marketo/skills/callable-agents.md)
-      + {hide-from-toc}[Informations sur la surface](product-docs/coworker-for-marketo/skills/surface-insights.md)
+      + [Informations sur la surface](product-docs/coworker-for-marketo/skills/surface-insights.md)
       + [Créer des programmes](product-docs/coworker-for-marketo/skills/build-programs.md)
       + [Planification de campagnes](product-docs/coworker-for-marketo/skills/plan-campaigns.md)
       + {hide-from-toc}[Cloner le programme](product-docs/coworker-for-marketo/skills/clone-program.md)
       + [Enquête sur les prospects](product-docs/coworker-for-marketo/skills/investigate-leads.md)
       + [Importer les leads](product-docs/coworker-for-marketo/skills/import-leads.md)
       + [Valider les programmes](product-docs/coworker-for-marketo/skills/validate-programs.md)
-      + [Observability](product-docs/coworker-for-marketo/skills/observability.md)
-    + [MARKETO MCP](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/mcp-server)
+      + {hide-from-toc}[Observability](product-docs/coworker-for-marketo/skills/observability.md)
+    + [MARKETO MCP](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server)
   + Panneau CX Enterprise Coworker {#coworker-panel}
     + {hide-from-toc}[Vue d’ensemble](product-docs/coworker-panel/overview.md)
   + Synchronisation CRM {#crm-sync}
