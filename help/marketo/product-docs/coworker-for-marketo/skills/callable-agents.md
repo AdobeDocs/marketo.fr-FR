@@ -4,9 +4,9 @@ title: Agents appelables
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1971'
+source-wordcount: '2005'
 ht-degree: 1%
 ---
 # Agents appelables {#callable-agents}
@@ -32,7 +32,7 @@ Les agents appelables vous permettent d’utiliser un agent d’IA comme étape 
 
    ![](assets/callable-agents-2.png)
 
-1. Sélectionnez **[!UICONTROL Créer un agent appelant]**.
+1. Select **[!UICONTROL Créer un agent appelant]**.
 
    ![](assets/callable-agents-3.png)
 
@@ -98,7 +98,7 @@ Choisissez un modèle pour préremplir les instructions, les champs d’entrée 
 
 ### Enregistrer en tant que brouillon ou publier {#save-as-a-draft-or-publish}
 
-Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer l’agent en tant que brouillon. Les brouillons peuvent être modifiés, mais ne sont pas disponibles en tant qu’étapes de flux de campagne intelligente. Sélectionnez **[!UICONTROL Enregistrer et publier]** lorsque l’agent est prêt. Marketo Engage rend l’agent disponible sous la forme d’une étape de flux et vous renvoie à la liste des agents avec une confirmation de publication. Sélectionnez **[!UICONTROL Annuler]** pour quitter sans enregistrer.
+Select **[!UICONTROL Enregistrez]** pour enregistrer l’agent en tant que brouillon. Les brouillons peuvent être modifiés, mais ne sont pas disponibles en tant qu’étapes de flux de campagne intelligente. Select **[!UICONTROL Enregistrer et publier]** lorsque l’agent est prêt. Marketo Engage rend l’agent disponible sous la forme d’une étape de flux et vous renvoie à la liste des agents avec une confirmation de publication. Select **[!UICONTROL Annuler]** pour quitter sans enregistrer.
 
 | Statut | Signification | Action disponible |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer l’agent en tant qu
 
 ### Modifier, vérifier l’utilisation ou supprimer {#edit-check-usage-or-delete}
 
-- Sélectionnez **[!UICONTROL Modifier]** sur un brouillon pour le modifier. **[!UICONTROL Enregistrer]** vous maintient sur la page et affiche une confirmation « Agent enregistré ». Vous pouvez également sélectionner **[!UICONTROL Enregistrer et publier]**, **[!UICONTROL Annuler]** ou **[!UICONTROL Supprimer]**.
+- Select **[!UICONTROL Modifier]** sur un brouillon pour le modifier. **[!UICONTROL Enregistrer]** vous maintient sur la page et affiche une confirmation « Agent enregistré ». Vous pouvez également sélectionner **[!UICONTROL Enregistrer et publier]**, **[!UICONTROL Annuler]** ou **[!UICONTROL Supprimer]**.
 - Les agents publiés sont figés, car les campagnes intelligentes peuvent en dépendre. Créez un agent pour apporter des modifications.
 - Vérifiez **[!UICONTROL Utilisé par]** pour voir quelles campagnes intelligentes font référence à un agent avant de supprimer un agent ou de modifier sa configuration de campagne.
 - Vous ne pouvez pas supprimer un agent tant qu’une campagne intelligente l’utilise toujours. Supprimez l’étape de flux de l’agent de chaque campagne répertoriée, puis supprimez l’agent.
@@ -140,7 +140,6 @@ Sélectionnez **[!UICONTROL Enregistrer]** pour enregistrer l’agent en tant qu
 | Champs de sortie | 1 à 20 ; chacun doit être mappé à un champ de prospect modifiable |
 | Nom du champ de sortie | 64 caractères maximum ; lettres, chiffres et traits de soulignement ; commence par une lettre ou un trait de soulignement ; unique |
 | Instructions relatives au champ de sortie | Jusqu’à 512 caractères |
-| Leads par demande | Jusqu’à 1 000 prospects provenant de Marketo Engage, traités en parallèle |
 
 ## Filtrage du contenu et gestion des données {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ Lorsque vous créez un agent ou modifiez ses instructions, Marketo Engage filtre
 1. L’agent traite chaque prospect indépendamment et renvoie les champs de sortie configurés.
 1. Marketo Engage écrit les résultats dans les champs de prospect mappés. Les champs modifiés apparaissent également comme des activités de modification de valeur de données standard.
 1. La campagne passe à l’étape suivante.
+
+Le temps de traitement peut varier en fonction de la demande de service. Les demandes excédentaires sont placées en file d’attente et le traitement peut être ralenti pour gérer la demande équitablement entre les clients. En cas de demande exceptionnellement élevée, les demandes peuvent être rejetées.
 
 Le traitement est asynchrone. L’étape de flux attend un résultat jusqu’à la fenêtre d’attente de l’étape de flux dans Marketo Engage. Si un prospect échoue (en raison d’une temporisation, par exemple), il est affecté d’une activité d’erreur et les autres prospects continuent. Chaque résultat apparaît dans le journal d’activité du prospect pour l’agent appelant.
 
@@ -190,7 +191,7 @@ Avant d’activer une campagne pour tous les prospects :
 | Vous ne pouvez pas modifier un agent publié. | Les agents publiés sont figés. Créez un agent pour apporter des modifications. |
 | Vous ne pouvez pas supprimer un agent. | Supprimez son étape de flux de chaque campagne intelligente répertoriée comme utilisant l’agent, puis supprimez-la. |
 | Un nom de champ est signalé comme réservé. | Choisissez un autre nom de champ de sortie, tel que `qualificationReason`, puis enregistrez à nouveau. |
-| Certains prospects reçoivent une activité d’erreur. | Vérifiez le journal d’activité du prospect. Les échecs individuels, y compris les dépassements de délai ou les violations de politique de contenu, n’affectent pas les autres prospects. |
+| Certains prospects reçoivent une activité d’erreur. | Vérifiez les détails de l’erreur dans le journal d’activité du prospect. Des erreurs peuvent se produire en raison de dépassements de délai, de violations de politique de contenu ou d’une demande de service exceptionnellement élevée. Un échec pour un prospect n’empêche pas le traitement d’autres prospects. |
 | Les résultats sont inattendus. | Renseignez les instructions plus spécifiques, ajoutez des exemples, affinez les instructions de champ et testez à nouveau avec un petit ensemble de prospects. |
 
 ## Étapes suivantes {#next-steps}
