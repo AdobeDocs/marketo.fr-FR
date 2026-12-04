@@ -47,10 +47,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a199f7105f301b7328def28ea172da00285da9
+source-git-commit: b7516e5be62107018699918237adcb7777f71777
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 18%
+source-wordcount: '1384'
+ht-degree: 20%
 ---
 # Descriptions des autorisations de rôles {#descriptions-of-role-permissions}
 
@@ -64,7 +64,7 @@ Informations supplémentaires sur les autorisations :
 
 ## Autorisations disponibles {#available-permissions}
 
-Lorsque vous [créez ou modifiez un rôle](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md), vous pouvez sélectionner l’autorisation parmi les suivantes pour autoriser ce rôle en cochant les cases appropriées.
+Lorsque vous [créez ou modifiez un rôle](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md), vous pouvez sélectionner l&#39;une des autorisations suivantes pour autoriser ce rôle en cochant les cases appropriées.
 
 ![](assets/descriptions-of-role-permissions-1.png)
 
@@ -82,7 +82,7 @@ Affichez et modifiez les paramètres dans la section Mon compte de l’administr
 * Canaux d’accès : permet aux utilisateurs de modifier uniquement la balise du canal, et non d’autres balises personnalisées
 * Limite de communication d’accès - Donne aux utilisateurs l’accès pour activer une limite de communication dans Admin
 * Accéder au CRM : permet aux utilisateurs d’accéder au CRM, par exemple [!DNL Salesforce] ou [!DNL Microsoft Dynamics], dans Admin
-* `Data.com` d’accès : permet aux utilisateurs d’accéder à l’action de flux Data.com.
+* Accès à `Data.com` : donne aux utilisateurs l’accès à l’action de flux Data.com.
 * Accéder à l’administrateur de messagerie : permet aux utilisateurs d’accéder à l’administrateur de messagerie pour modifier les paramètres par défaut, tels que le désabonnement et les domaines de marque
 * Accéder aux partenaires d’événement : permet aux utilisateurs d’accéder à LaunchPoint dans Admin.
 * Partage d’audiences Access Experience Cloud : permet aux utilisateurs de synchroniser une audience d’Adobe Experience Cloud vers Marketo Engage
@@ -95,7 +95,7 @@ Affichez et modifiez les paramètres dans la section Mon compte de l’administr
 * Accéder à la nouvelle expérience : donne aux utilisateurs accès à l’écran Nouvelle expérience.
 * Accéder à l’activité personnalisée Marketo - Permet aux utilisateurs d’accéder aux activités personnalisées Marketo dans Admin
 * Accéder à l’objet personnalisé Marketo - Permet aux utilisateurs d’accéder aux objets personnalisés Marketo dans Admin
-* [!DNL Munchkin] d’accès : permet aux utilisateurs d’accéder à des [!DNL Munchkin] dans Admin pour définir le code de suivi, le suivi des personnes et activer la configuration de l’API
+* Accès à [!DNL Munchkin] - Donne aux utilisateurs l’accès à [!DNL Munchkin] dans Admin, pour la définition du code de suivi, le suivi des personnes et l’activation de la configuration de l’API
 * Accéder aux audiences prédictives : permet aux utilisateurs d’accéder à l’écran Audiences prédictives
 * Accéder à Revenue Cycle Analytics : permet aux utilisateurs d’accéder à Revenue Cycle Analytics dans Admin pour définir le résumé de la synchronisation et l’attribution.
 * Accéder aux rôles : permet aux utilisateurs et utilisatrices d’accéder à la gestion et à la modification des rôles, mais pas aux utilisateurs et utilisatrices
@@ -111,9 +111,12 @@ Affichez et modifiez les paramètres dans la section Mon compte de l’administr
 
 ## Accéder à l’API  {#access-api}
 
-Permet aux utilisateurs disposant de l’**API uniquement** **rôle** d’accéder aux API individuelles répertoriées ci-dessous.
+Permet aux utilisateurs disposant de l’API **Rôle** Role **** d’accéder aux API individuelles répertoriées ci-dessous.
 
+* Accéder à l’API User Management
+* Activer la campagne
 * Approuver les ressources
+* Désactiver la campagne
 * Exécuter la campagne
 * Activité en lecture seule
 * Métadonnées d’activité en lecture seule
@@ -121,9 +124,13 @@ Permet aux utilisateurs disposant de l’**API uniquement** **rôle** d’accéd
 * Campagne en lecture seule
 * Société en lecture seule
 * Objet personnalisé en lecture seule
-* Individu en lecture seule
+* Type d’objet personnalisé en lecture seule
 * Compte nommé en lecture seule
+* Liste de comptes nommés en lecture seule
 * Opportunité en lecture seule
+* Individu en lecture seule
+* Mesures Insight De Platform En Lecture Seule
+* Règles Redirect en lecture seule
 * Commercial en lecture seule
 * Activité en lecture/écriture
 * Métadonnées d’activité en lecture/écriture
@@ -131,10 +138,14 @@ Permet aux utilisateurs disposant de l’**API uniquement** **rôle** d’accéd
 * Campagne accessible en lecture/écriture
 * Société accessible en lecture/écriture
 * Objet personnalisé accessible en lecture/écriture
-* Individu accessible en lecture / écriture
 * Compte nommé en lecture / écriture
+* Liste de comptes nommés en lecture/écriture
 * Opportunité accessible en lecture/écriture
+* Individu accessible en lecture / écriture
+* Règles Redirect en lecture et écriture
 * Commercial accessible en lecture/écriture
+* Champ personnalisé de schéma en lecture-écriture
+* Champ Standard Du Schéma En Lecture-Écriture
 
 ## Accès Analytics {#access-analytics}
 
@@ -224,7 +235,7 @@ Affichez la base de données et affichez et modifiez les listes dynamiques/stati
 * Importer l’objet personnalisé
 * Importer la liste
 * Fusionner les personnes
-* Exécuter des actions de flux uniques - Permet aux utilisateurs d’exécuter l’étape de flux **Modifier la valeur des données** sur les personnes de la base de données.
+* Exécuter des actions de flux uniques - Permet aux utilisateurs d’exécuter l’étape de flux **Modifier la valeur des données** sur les personnes de la base de données
 
 * Afficher les données d’opportunité - Masque les informations d’opportunité sur la page des détails de la personne
 
