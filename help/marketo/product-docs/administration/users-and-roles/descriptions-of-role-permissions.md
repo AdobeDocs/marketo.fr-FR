@@ -111,7 +111,7 @@ Affichez et modifiez les paramètres dans la section Mon compte de l’administr
 
 ## Accéder à l’API  {#access-api}
 
-Permet aux utilisateurs disposant de l’API **Rôle** Role **** d’accéder aux API individuelles répertoriées ci-dessous.
+Permet aux utilisateurs disposant de l’API **Rôle** Role **&#x200B;**&#x200B;d’accéder aux API individuelles répertoriées ci-dessous.
 
 * Accéder à l’API User Management
 * Activer la campagne
