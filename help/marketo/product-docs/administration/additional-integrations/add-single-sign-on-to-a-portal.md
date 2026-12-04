@@ -18,10 +18,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '659'
-ht-degree: 5%
+source-wordcount: '656'
+ht-degree: 4%
 ---
 # Ajouter l’authentification unique à un portail {#add-single-sign-on-to-a-portal}
 
@@ -37,17 +37,17 @@ Une fois la connexion unique activée, l’IdP peut valider les informations d�
 
 >[!IMPORTANT]
 >
->Cela ne s’applique **pas** aux abonnements intégrés à Adobe Identity. Les paramètres précédents peuvent apparaître (d’avant la migration IMS), mais ils ne s’appliquent plus. Pour les abonnements intégrés à Adobe Identity, l’authentification unique est configurée [au niveau de l’organisation Adobe](https://helpx.adobe.com/fr/enterprise/using/set-up-identity.html){target="_blank"} dans Adobe Admin Console.
+>Cela ne s’applique **pas** aux abonnements intégrés à Adobe Identity. Les paramètres précédents peuvent apparaître (d’avant la migration IMS), mais ils ne s’appliquent plus. Pour les abonnements intégrés à Adobe Identity, l’authentification unique [est configurée](https://helpx.adobe.com/fr/enterprise/using/set-up-identity.html){target="_blank"} au niveau de l’organisation Adobe dans Adobe Admin Console.
 
 >[!NOTE]
 >
->Êtes-vous un utilisateur [!DNL Microsoft Azure] ? Consultez leur [&#x200B; tutoriel d’intégration &#x200B;](https://learn.microsoft.com/en-us/entra/identity/saas-apps/marketo-tutorial){target="_blank"}. Notez qu’il y a une faute de frappe à l’étape 5c de leur tutoriel. Définissez l’état du relais sur `https://<munchkinid>.mktoweb.com`, **_pas_** `https://<munchkinid>.marketo.com`.
+>Êtes-vous un utilisateur de [!DNL Microsoft Azure] ? Consultez leur [tutoriel d’intégration](https://learn.microsoft.com/en-us/entra/identity/saas-apps/marketo-tutorial){target="_blank"}. Notez qu’il y a une faute de frappe à l’étape 5c de leur tutoriel. Définissez l’état du relais sur `https://<munchkinid>.mktoweb.com`, **_non_** `https://<munchkinid>.marketo.com`.
 
 ## Envoi de la requête {#how-to-send-the-request}
 
 * Envoyez la requête SSO, qui est une réponse SAML, à `https://login.marketo.com/saml/assertion/<your-munchkin-id>`
 * Comme URL d’audience du fournisseur de services. Utilisez `http://saml.marketo.com/sp`
-* Si vous utilisez l’attribut SPNameQualifier, définissez l’élément NameID pour Subject sur `http://saml.marketo.com/sp`
+* Si vous utilisez l&#39;attribut SPNameQualifier, définissez l&#39;élément NameID pour Subject sur `http://saml.marketo.com/sp`
 * Si vous fédérez plusieurs abonnements Marketo au même fournisseur SSO, vous pouvez utiliser des URL SP uniques pour chaque sous-réseau Marketo au format `http://saml.marketo.com/sp/<munchkin_id>`
 
 >[!NOTE]
@@ -56,11 +56,11 @@ Une fois la connexion unique activée, l’IdP peut valider les informations d�
 
 ## Remarques supplémentaires {#additional-notes}
 
-* **Temps de synchronisation** - Pour un nouvel utilisateur, le traitement d’une demande initiale de connexion unique prend environ 10 minutes.
-* **Mise en service des utilisateurs** - Les utilisateurs sont configurés manuellement par Marketo.
+* **Délai de synchronisation** - Pour un nouvel utilisateur, le traitement d&#39;une demande initiale de connexion unique prend environ 10 minutes.
+* **Approvisionnement des utilisateurs** - Les utilisateurs sont approvisionnés manuellement par Marketo.
 * **Autorisation** - Les autorisations utilisateur sont conservées dans Marketo.
 * **Prise en charge d’OAuth** - Marketo ne prend actuellement pas en charge OAuth.
-* **Propagation utilisateur automatique** également appelée « approvisionnement juste à temps », désigne le moment où la première connexion SAML d’un utilisateur peut le créer dans l’application web à laquelle il accède (par exemple, Marketo) et où aucune action manuelle d’administration n’est requise. Ce n’est pas pris en charge par Marketo pour le moment.
+* **Propagation utilisateur automatique** - Également appelée « Approvisionnement juste à temps », c’est lorsque la première connexion SAML d’un utilisateur est capable de créer l’utilisateur dans l’application web à laquelle il accède (par exemple, Marketo) et qu’aucune action manuelle d’administration n’est requise. Ce n’est pas pris en charge par Marketo pour le moment.
 * **Chiffrement** - Marketo ne prend actuellement pas en charge le chiffrement.
 
 >[!NOTE]
@@ -73,29 +73,27 @@ SSO est désactivé par défaut. Pour activer SAML et le configurer, procédez c
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 
-   ![](assets/add-single-sign-on-to-a-portal-1.png)
-
-1. Cliquez sur **[!UICONTROL Authentification Sso]**.
+1. Cliquez Sur **[!UICONTROL Authentification Unique]**.
 
    ![](assets/add-single-sign-on-to-a-portal-2.png)
 
    >[!NOTE]
    >
-   >Si vous ne voyez pas l’option **[!UICONTROL Authentification unique]** sous **[!UICONTROL Admin]**, contactez l’assistance de [Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+   >Si vous ne voyez pas **[!UICONTROL Authentification unique]** sous **[!UICONTROL Admin]**, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Dans la section **[!UICONTROL Paramètres SAML]**, cliquez sur **[!UICONTROL Modifier]**.
 
    ![](assets/add-single-sign-on-to-a-portal-3.png)
 
-1. Remplacez **[!UICONTROL Authentification unique SAML]** par **[!UICONTROL Activé]**.
+1. Remplacez l’authentification unique **[!UICONTROL SAML]** par **[!UICONTROL Activé]**.
 
    ![](assets/add-single-sign-on-to-a-portal-4.png)
 
-1. Saisissez votre **[!UICONTROL Identifiant de l’émetteur]**, **[!UICONTROL Identifiant de l’entité]**, sélectionnez l’**[!UICONTROL Emplacement de l’identifiant utilisateur]** puis cliquez sur **[!UICONTROL Parcourir]**.
+1. Saisissez votre **[!UICONTROL ID d’émetteur]**, **[!UICONTROL ID d’entité]**, sélectionnez l’**[!UICONTROL Emplacement de l’ID utilisateur]**, puis cliquez sur **[!UICONTROL Parcourir]**.
 
    ![](assets/add-single-sign-on-to-a-portal-5.png)
 
-1. Sélectionnez votre fichier **[!UICONTROL Certificat du fournisseur d’identité]**.
+1. Select votre fichier **[!UICONTROL Certificat de fournisseur d’identité]**.
 
    ![](assets/add-single-sign-on-to-a-portal-6.png)
 
@@ -117,7 +115,7 @@ SSO est désactivé par défaut. Pour activer SAML et le configurer, procédez c
 
    ![](assets/add-single-sign-on-to-a-portal-9.png)
 
-1. Saisissez une **[!UICONTROL URL d’erreur]**. Il s’agit de l’URL vers laquelle l’utilisateur doit être dirigé en cas d’échec de la connexion à Marketo. Cliquez sur **[!UICONTROL Enregistrer]**
+1. Saisissez une **[!UICONTROL URL d&#39;erreur]**. Il s’agit de l’URL vers laquelle l’utilisateur doit être dirigé en cas d’échec de la connexion à Marketo. Cliquez sur **[!UICONTROL Enregistrer]**
 
    ![](assets/add-single-sign-on-to-a-portal-10.png)
 
@@ -127,5 +125,5 @@ SSO est désactivé par défaut. Pour activer SAML et le configurer, procédez c
 
 >[!MORELIKETHIS]
 >
->* [Restreindre la connexion utilisateur à l&#39;authentification unique uniquement](/help/marketo/product-docs/administration/additional-integrations/restrict-user-login-to-sso-only.md){target="_blank"}
+>* [Restreindre la connexion de l&#39;utilisateur à l&#39;authentification unique uniquement](/help/marketo/product-docs/administration/additional-integrations/restrict-user-login-to-sso-only.md){target="_blank"}
 >* [Invitation d’utilisateurs Marketo à deux instances avec un ID universel](https://nation.marketo.com/t5/Knowledgebase/Inviting-Marketo-Users-to-Two-Instances-with-Universal-ID-UID/ta-p/251122){target="_blank"}

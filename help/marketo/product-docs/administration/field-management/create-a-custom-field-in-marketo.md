@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 9%
+source-wordcount: '201'
+ht-degree: 5%
 ---
 # Créer un champ personnalisé dans Marketo {#create-a-custom-field-in-marketo}
 
@@ -34,7 +34,7 @@ Découvrez comment créer un champ personnalisé dans Marketo Engage pour stocke
 
    ![](assets/create-a-custom-field-in-marketo-1.png)
 
-1. Cliquez sur **[!UICONTROL Gestion des champs]**.
+1. Cliquez Sur **[!UICONTROL Gestion Des Champs]**.
 
    ![](assets/create-a-custom-field-in-marketo-2.png)
 
@@ -42,17 +42,17 @@ Découvrez comment créer un champ personnalisé dans Marketo Engage pour stocke
    >
    >Si vous souhaitez que les champs soient synchronisés avec votre CRM, créez-les dans le CRM et elles seront automatiquement créées dans Marketo.
 
-1. Cliquez sur **[!UICONTROL Nouveau champ personnalisé]**.
+1. Cliquez Sur **[!UICONTROL Nouveau Champ Personnalisé]**.
 
    ![](assets/create-a-custom-field-in-marketo-3.png)
 
-1. Choisissez l’_[!UICONTROL Objet]_.
+1. Choisissez l&#39;objet _[!UICONTROL Object]_.
 
    ![](assets/create-a-custom-field-in-marketo-4.png)
 
    >[!NOTE]
    >
-   >Bien que vous ne puissiez pas sélectionner vous-même l’objet _Company_, vous pouvez en faire la demande en contactant le support technique de [Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+   >Bien que vous ne puissiez pas sélectionner vous-même l&#39;objet _Société_, vous pouvez en faire la demande en contactant le [support Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Choisissez le champ _[!UICONTROL Type]_. Cela modifiera son rendu dans les listes dynamiques et les formulaires dans Marketo.
 

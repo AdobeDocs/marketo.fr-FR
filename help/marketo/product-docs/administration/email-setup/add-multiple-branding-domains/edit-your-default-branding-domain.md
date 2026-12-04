@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '139'
-ht-degree: 13%
+source-wordcount: '136'
+ht-degree: 8%
 ---
 # Modifier votre domaine de branding par défaut {#edit-your-default-branding-domain}
 
@@ -30,7 +30,7 @@ La modification de votre domaine de marque par défaut est la première étape d
 
 >[!PREREQUISITES]
 >
->Assurez-vous d’avoir [configuré un CNAME dans votre DNS](/help/marketo/getting-started/initial-setup/configure-protocols-for-marketo.md){target="_blank"} avant d’ajouter vos domaines de marque dans Marketo.
+>Assurez-vous d&#39;avoir [configuré un CNAME dans votre DNS](/help/marketo/getting-started/initial-setup/configure-protocols-for-marketo.md){target="_blank"} avant d&#39;ajouter vos domaines de marque dans Marketo.
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 
@@ -40,7 +40,7 @@ La modification de votre domaine de marque par défaut est la première étape d
 
    ![](assets/edit-your-default-branding-domain-2.png)
 
-1. Dans le tableau [!UICONTROL Domaines de marque], sélectionnez le domaine générique et cliquez sur **[!UICONTROL Modifier]** pour le modifier en domaine de marque de votre société.
+1. Dans le tableau [!UICONTROL Domaines de marque], sélectionnez le domaine générique et cliquez sur **[!UICONTROL Modifier]** pour le modifier en domaine de marque de votre entreprise.
 
    ![](assets/edit-your-default-branding-domain-3.png)
 
@@ -52,8 +52,8 @@ La modification de votre domaine de marque par défaut est la première étape d
 
    ![](assets/edit-your-default-branding-domain-4.png)
 
-Vous pouvez désormais [ajouter des domaines de marque supplémentaires](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md){target="_blank"} si nécessaire.
+Désormais, vous pouvez [ajouter des domaines de marque supplémentaires](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/add-an-additional-branding-domain.md){target="_blank"} dont vous avez besoin.
 
 >[!NOTE]
 >
->Si vous devez mettre à jour ou supprimer un SSL existant, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>Si vous devez mettre à jour ou supprimer un protocole SSL existant, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.

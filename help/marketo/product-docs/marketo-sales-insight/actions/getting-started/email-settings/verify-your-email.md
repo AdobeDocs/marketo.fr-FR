@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '124'
-ht-degree: 10%
+source-wordcount: '121'
+ht-degree: 4%
 ---
 # Vérifier votre e-mail {#verify-your-email}
 
@@ -23,7 +23,7 @@ Si votre identité n’est pas vérifiée, procédez comme suit.
 
    ![](assets/verify-your-email-1.png)
 
-1. Sous [!UICONTROL Mon compte], cliquez sur **[!UICONTROL Paramètres de messagerie]**.
+1. Sous [!UICONTROL Mon compte], cliquez sur **[!UICONTROL Paramètres d’e-mail]**.
 
    ![](assets/verify-your-email-2.png)
 
@@ -41,4 +41,4 @@ Si votre identité n’est pas vérifiée, procédez comme suit.
 
 >[!NOTE]
 >
->Si vous ne recevez pas l’e-mail de vérification, vérifiez votre dossier de courriers indésirables. S&#39;il n&#39;est pas là, contactez l&#39;assistance de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Si vous ne recevez pas l’e-mail de vérification, vérifiez votre dossier de courriers indésirables. S&#39;il n&#39;est pas là, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).

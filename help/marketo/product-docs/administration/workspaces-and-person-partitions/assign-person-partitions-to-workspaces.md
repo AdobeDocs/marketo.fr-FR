@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 15%
+source-wordcount: '140'
+ht-degree: 10%
 ---
 # Attribuer des partitions de personnes aux espaces de travail {#assign-person-partitions-to-workspaces}
 
@@ -31,21 +31,21 @@ Suivez les étapes ci-dessous pour modifier les affectations de partition de per
 
 >[!PREREQUISITES]
 >
->[Création d’un Workspace](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md){target="_blank"}
+>[Créer un nouveau Workspace](/help/marketo/product-docs/administration/workspaces-and-person-partitions/create-a-new-workspace.md){target="_blank"}
 
 >[!CAUTION]
 >
->Les espaces de travail et les partitions de personne peuvent être complexes. Contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"} pour obtenir de l’aide sur leur configuration.
+>Les espaces de travail et les partitions de personne peuvent être complexes. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour obtenir de l’aide sur la configuration.
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 
    ![](assets/assign-person-partitions-to-workspaces-1.png)
 
-1. Cliquez sur **[!UICONTROL Workspaces et partitions]**.
+1. Cliquez sur **[!UICONTROL Espaces de travail et partitions]**.
 
    ![](assets/assign-person-partitions-to-workspaces-2.png)
 
-1. Sélectionnez votre espace de travail et cliquez sur **[!UICONTROL Modifier Workspace]**.
+1. Select votre espace de travail et cliquez sur **[!UICONTROL Modifier Workspace]**.
 
    ![](assets/assign-person-partitions-to-workspaces-3.png)
 
@@ -57,7 +57,7 @@ Suivez les étapes ci-dessous pour modifier les affectations de partition de per
    >
    >* La case à cocher « [!UICONTROL Toutes les partitions de personne] » indique que cet espace de travail a accès à toutes les partitions de personne du système.
    >
-   >* Les partitions de personne par Principal sont la valeur par défaut où toutes les personnes seront saisies. Utilisez [étapes de flux](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step.md) ou [règles d’affectation](/help/marketo/product-docs/administration/workspaces-and-person-partitions/assigning-person-partitions-with-assignment-rules.md){target="_blank"} pour déplacer des personnes entre les partitions.
+   >* Les partitions de personne par Principal sont la valeur par défaut où toutes les personnes seront saisies. Utilisez les [étapes de flux](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/flow-actions/use-add-choice-in-a-flow-step.md) ou les [règles d’affectation](/help/marketo/product-docs/administration/workspaces-and-person-partitions/assigning-person-partitions-with-assignment-rules.md){target="_blank"} pour déplacer des personnes entre les partitions.
 
 1. Cliquez sur **[!UICONTROL Enregistrer]**
 

@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '234'
-ht-degree: 5%
+source-wordcount: '231'
+ht-degree: 2%
 ---
 # Modèles et insights {#models-and-insights}
 
@@ -34,9 +34,9 @@ Accédez à la section **[!UICONTROL Modèles et intégrité des données]** sou
 
 ![Image Un](assets/models-and-insights-1.png)
 
-* **Statut de l’entraînement** : indique si votre modèle s’entraîne activement (améliorant les prédictions). L’entraînement a lieu automatiquement toutes les deux semaines. Les modèles _en cours de traitement_ peuvent prendre jusqu’à 24 heures. Pour tout modèle _Failed_, contactez l’assistance Marketo [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+* **État de l’entraînement** : indique si votre modèle s’entraîne activement (amélioration des prédictions). L’entraînement a lieu automatiquement toutes les deux semaines. Les modèles dont le _traitement_ peut prendre jusqu&#39;à 24 heures. Pour les _modèles ayant échoué_, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 * **Statut de notation** : indique si votre modèle calcule activement des prédictions (pourcentages de vraisemblance) pour les membres du programme.
-* **Performances** : catégorisation de l’intégrité de votre modèle en fonction de l’exhaustivité des données et de la qualité des données (voir ci-dessous).
+* **Performances** : catégorisation de l’intégrité de votre modèle en fonction de l’exhaustivité et de la qualité des données (voir ci-dessous).
 * **Exhaustivité des données** : pourcentage d’attributs de données présents/complets.
-* **Qualité des données** : pourcentage d’attributs contenant des données utiles et utilisables.
-* **Dernière formation** : date du modèle qui est le mieux tiré de l’évaluation entre le modèle actuel et le nouveau modèle qui est formé toutes les deux semaines.
+* **Qualité des données** : pourcentage d’attributs contenant des données utiles.
+* **Dernière formation** : date du modèle qui est la meilleure de l’évaluation entre le modèle actuel et le nouveau modèle qui est formé toutes les deux semaines.

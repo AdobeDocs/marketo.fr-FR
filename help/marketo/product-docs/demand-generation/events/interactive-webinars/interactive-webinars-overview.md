@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # Vue d’ensemble des webinaires interactifs {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ La fonctionnalité de webinaires interactifs est la plateforme de webinaires int
 
 >[!IMPORTANT]
 >
->Les webinaires interactifs sont une fonctionnalité optimisée par Adobe Connect. Ils offrent une intégration native à Adobe Connect. Votre utilisation des webinaires interactifs sera soumise à des conditions générales supplémentaires. Consultez votre contrat ou [contactez Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} pour en savoir plus sur les conditions générales supplémentaires.
+>Les webinaires interactifs sont une fonctionnalité optimisée par Adobe Connect. Ils offrent une intégration native à Adobe Connect. Votre utilisation des webinaires interactifs sera soumise à des conditions générales supplémentaires. Consultez votre contrat ou [contactez Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour en savoir plus sur les conditions générales supplémentaires.
 
 ## Que sont les webinaires interactifs ? {#what-is-interactive-webinars}
 

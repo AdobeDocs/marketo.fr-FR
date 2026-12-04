@@ -28,10 +28,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '635'
-ht-degree: 41%
+source-wordcount: '632'
+ht-degree: 40%
 ---
 # Notes de mise à jour : janvier 2025 {#release-notes-jan-25}
 
@@ -55,8 +55,8 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <th style="width:25%">Documentation</th>
   </tr>
     <tr>
-   <td><strong>Nouveau Designer d’e-mail</strong> : créez des e-mails modernes et efficaces à l’aide du nouveau Designer d’e-mail natif de Marketo Engage. Accédez à l’un des modèles d’e-mail prêts à l’emploi préconçus ou créez facilement le vôtre. Utilisez du contenu dynamique et accédez aux images à partir des services cloud Adobe Experience Manager. Utilisez la fonctionnalité IA générative de l’accélérateur de contenu pour créer des e-mails innovants et performants à grande échelle.
-   <p><img src="assets/note-icon.png" alt="icône de note"> REMARQUE : pour accéder au nouveau concepteur d’e-mail, votre abonnement Marketo Engage doit être migré vers le <a href="https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">système Adobe Identity Management (IMS)</a>. Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’<a href="https://nation.marketo.com/t5/support/ct-p/Support">assistance de Marketo</a>. Pour accéder à la fonctionnalité IA généralisée de l’accélérateur de contenu, contactez l’équipe du compte Adobe.</td>
+   <td><strong>Nouveau Designer d'e-mail</strong> : créez des e-mails modernes et efficaces à l'aide du nouveau Designer d'e-mail natif dans Marketo Engage. Accédez à l’un des modèles d’e-mail prêts à l’emploi préconçus ou créez facilement le vôtre. Utilisez du contenu dynamique et accédez aux images à partir des services cloud Adobe Experience Manager. Utilisez la fonctionnalité IA générative de l’accélérateur de contenu pour créer des e-mails innovants et performants à grande échelle.
+   <p><img src="assets/note-icon.png" alt="icône de note"> REMARQUE : pour accéder au nouveau concepteur d’e-mail, votre abonnement Marketo Engage doit être migré vers <a href="https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management System (IMS)</a>. Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’<a href="https://experienceleague.adobe.com/support/v2/?lang=fr">assistance de Marketo</a>. Pour accéder à la fonctionnalité IA généralisée de l’accélérateur de contenu, contactez l’équipe du compte Adobe.</td>
    <td>Libéré</td>
    <td><a href="/help/marketo/product-docs/email-marketing/email-designer/overview.md">Vue d’ensemble du concepteur d’e-mail</a></td>
   </tr>
@@ -66,7 +66,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Annuler l’inscription des personnes inscrites à un événement dans les webinaires interactifs</strong> : désormais, si vous ne souhaitez pas qu’une personne inscrite à votre webinaire le soit pour une raison quelconque, vous pouvez l’annuler. Le workflow supprime l’inscrit du programme d’événement Marketo ainsi que d’Adobe Connect.</td>
+   <td><strong>Annuler l’inscription des personnes inscrites à un événement dans les webinaires interactifs</strong> : désormais, si vous ne souhaitez pas qu’une personne inscrite à votre webinaire le soit pour une raison quelconque, vous pouvez annuler son inscription. Le workflow supprime l’inscrit du programme d’événement Marketo ainsi que d’Adobe Connect.</td>
    <td><i>Bientôt disponible</i></td>
    <td><i>Bientôt disponible</i></td>
   </tr>
@@ -76,7 +76,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <td> </td>
   </tr>
   <tr>
-   <td><strong>Désactiver les campagnes sur l’archive </strong> : désactivez les campagnes de déclenchement actives et annulez toutes les exécutions par lots planifiées des campagnes dans un dossier lorsqu’il est archivé. Dans la mesure où une vérification des autorisations supplémentaires est effectuée pour les dossiers d’archivage contenant des campagnes actives (Activer la campagne de déclenchement et Planifier la campagne par lots), cette fonctionnalité est désactivée par défaut avec cette version et peut être activée en accédant à <b>Admin</b> &gt; <b>Coffre au trésor</b> dans votre abonnement Marketo Engage.</td>
+   <td><strong>Désactiver les campagnes sur l’archive</strong> : désactivez les campagnes de déclenchement actives et annulez toutes les exécutions par lots planifiées des campagnes dans un dossier lorsqu’il est archivé. Comme une vérification des autorisations supplémentaires est effectuée pour les dossiers d’archivage contenant des campagnes actives (Activer la campagne de déclenchement et Planifier une campagne par lots), cette fonctionnalité est désactivée par défaut avec cette version et peut être activée en accédant à <b>Admin</b> &gt; <b>Coffre-fort</b> dans votre abonnement Marketo Engage.</td>
    <td><i>Bientôt disponible</i></td>
    <td><i>Bientôt disponible</i></td>
   </tr>
@@ -86,7 +86,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
 
 ## Annonces {#announcements}
 
-* **Fonctionnalités sociales obsolètes** : le mercredi 31 juillet 2024, Marketo Engage a commencé à abandonner les fonctionnalités sociales suivantes du produit :
+* **Obsolescence des fonctionnalités sociales** : le mercredi 31 juillet 2024, Marketo Engage a commencé à abandonner les fonctionnalités sociales suivantes dans le produit :
 
   * Sondages
   * Bouton social
@@ -96,7 +96,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
 
 À ce jour, les utilisateurs n’ont pas pu créer, cloner ni incorporer ces fonctionnalités de réseaux sociaux dans Marketo Engage. Les actifs sociaux existants continuent de fonctionner jusqu’au 31 janvier 2025. Le 1er février 2025, les actifs sociaux cesseront de fonctionner. Les fonctionnalités sociales intégrées aux pages de destination devront être supprimées. [En savoir plus](https://nation.marketo.com/t5/employee-blogs/marketo-engage-social-features-deprecation/ba-p/351977){target="_blank"}
 
-* **Mise à jour de l’API Get Program Members** : nous avons amélioré l’API [&#x200B; Get Program Members](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/lead-database/program-members#query){target="_blank"} pour permettre de récupérer l’identifiant des membres du programme. Pour ce faire, ajoutez l’ID à la liste des champs spécifiés dans le paramètre fields de la requête API.
+* **Mise à jour de l’API Get Program Members** : nous avons amélioré l’API [Get Program Members](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/lead-database/program-members#query){target="_blank"} afin de prendre en charge la possibilité de récupérer l’identifiant des membres du programme. Pour ce faire, ajoutez l’ID à la liste des champs spécifiés dans le paramètre fields de la requête API.
 
 * **Obsolescence du paramètre « access_token » de l’API Rest** : le paramètre de requête `access_token` utilisé pour authentifier les appels de l’API REST Marketo est en cours de suppression et ne sera plus disponible après le 31 mars 2026. Toutes les intégrations nouvelles et existantes doivent authentifier les appels de l’API REST à l’aide de l’en-tête « Autorisation », [comme décrit ici](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/authentication){target="_blank"}.
 

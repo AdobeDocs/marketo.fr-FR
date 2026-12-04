@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1548'
+source-wordcount: '1545'
 ht-degree: 7%
 ---
 # Création d’e-mails {#email-authoring}
@@ -48,11 +48,11 @@ Découvrez comment créer, personnaliser et prévisualiser des e-mails dans le n
 
 >[!PREREQUISITES]
 >
->Pour accéder au nouveau concepteur d’e-mail, votre abonnement à Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’[assistance de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Pour accéder au nouveau concepteur d’e-mail, votre abonnement à Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’[assistance de Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 ## Créer un e-mail {#create-an-email}
 
-1. Connectez-vous à Marketo Engage via l’[&#x200B; Adobe Experience Cloud &#x200B;](https://experiencecloud.adobe.com/){target="_blank"}.
+1. Connectez-vous à Marketo Engage via [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}.
 
 1. Dans Mon Marketo, sélectionnez **Design Studio**.
 
@@ -62,7 +62,7 @@ Découvrez comment créer, personnaliser et prévisualiser des e-mails dans le n
 
    ![](assets/create-an-email-2.png)
 
-1. Cliquez sur le bouton **Créer un e-mail**.
+1. Cliquez sur le bouton **Créer un email**.
 
    ![](assets/create-an-email-3.png)
 
@@ -80,11 +80,11 @@ Il est maintenant temps de concevoir votre e-mail.
 
 1. La page _Créer votre e-mail_ se charge. Plusieurs options s’offrent à vous :
 
-* [Concevoir en partant de zéro](#design-from-scratch) à l’aide de l’éditeur visuel d’email
+* [Créer en partant de zéro](#design-from-scratch) à l&#39;aide de l&#39;éditeur visuel d&#39;e-mail
 
-* [Importer votre propre HTML](#import-html) via un fichier HTML ou zip
+* [Importez votre propre HTML](#import-html) via un fichier HTML ou zip
 
-* [Sélectionnez un modèle existant](#choose-a-template) (un de nos exemples ou un que vous avez déjà enregistré)
+* [Select un modèle existant](#choose-a-template) (un de nos exemples ou un que vous avez déjà enregistré)
 
 ### Créer en partant de zéro {#design-from-scratch}
 
@@ -98,7 +98,7 @@ Lorsque vous commencez à partir de zéro dans l’éditeur d’e-mail, utilisez
 
 1. [Personnalisez](#personalize-content) votre contenu.
 
-1. Consulter les liens et [modifier le suivi](#edit-url-tracking).
+1. Vérifiez les liens et [modifiez le suivi](#edit-url-tracking).
 
 ### Importer du contenu HTML {#import-html}
 
@@ -114,7 +114,7 @@ Vous pouvez importer du contenu HTML existant pour concevoir votre e-mail. Le co
 
 1. Sur la page Concevoir votre modèle , sélectionnez **Importer HTML**.
 
-1. Effectuez un glisser-déposer du fichier HTML ou .zip souhaité (ou sélectionnez un fichier sur votre ordinateur), puis cliquez sur **Importer**.
+1. Effectuez un glisser-déposer du fichier HTML ou .zip souhaité (ou sélectionnez un fichier sur votre ordinateur) et cliquez sur **Importer**.
 
    ![](assets/authoring-import-your-html-1.png)
 
@@ -122,15 +122,15 @@ Vous pouvez importer du contenu HTML existant pour concevoir votre e-mail. Le co
 >
 >Lorsque le contenu HTML est chargé, votre contenu se trouve en mode de compatibilité. Dans ce mode, vous pouvez uniquement personnaliser votre texte, ajouter des liens ou ajouter des ressources à votre contenu.
 
-Vous pouvez apporter les modifications souhaitées au contenu importé à l’aide des outils [éditeur visuel d’e-mail](#add-structure-and-content).
+Vous pouvez apporter les modifications souhaitées au contenu importé à l’aide des [outils de l’éditeur visuel d’e-mail](#add-structure-and-content).
 
 ### Choisir un modèle {#choose-a-template}
 
 Vous avez le choix entre deux types de modèles.
 
-* **Exemples de modèles** : Marketo Engage propose quatre modèles d’e-mail prêts à l’emploi.
+* **Exemples de modèles** : Marketo Engage offre quatre modèles d’e-mail prêts à l’emploi.
 
-* **Modèles enregistrés** : il s’agit de modèles que vous avez créés à partir de zéro à l’aide du menu Modèles , ou d’un e-mail que vous avez créé et que vous avez choisi d’enregistrer en tant que modèle.
+* **Modèles enregistrés** : il s’agit de modèles que vous avez créés à partir de zéro à l’aide du menu Modèles ou d’un e-mail que vous avez créé et que vous avez choisi d’enregistrer en tant que modèle.
 
 >[!BEGINTABS]
 
@@ -140,7 +140,7 @@ Choisissez l’un des modèles prêts à l’emploi pour prendre un bon départ 
 
 1. L’onglet Exemples de modèles est ouvert par défaut.
 
-1. Sélectionnez le modèle que vous souhaitez utiliser.
+1. Select le modèle à utiliser.
 
    ![](assets/authoring-sample-templates-1.png)
 
@@ -170,7 +170,7 @@ Choisissez l’un des modèles prêts à l’emploi pour prendre un bon départ 
 
    >[!TIP]
    >
-   >Sélectionnez le composant n:n colonne pour définir le nombre de colonnes de votre choix (entre trois et 10). Vous pouvez également définir la largeur de chaque colonne en déplaçant les flèches situées sous celle-ci.
+   >Select du composant n:n colonne pour définir le nombre de colonnes de votre choix (entre trois et 10). Vous pouvez également définir la largeur de chaque colonne en déplaçant les flèches situées sous celle-ci.
 
    ![](assets/authoring-add-structure-and-content-1.png)
 
@@ -202,7 +202,7 @@ Ajoutez les images stockées dans la section [Images et fichiers](/help/marketo/
 
    >[!NOTE]
    >
-   >Pour remplacer une image existante, sélectionnez-la, puis cliquez sur **Sélectionner une ressource** dans l’onglet Paramètres à droite.
+   >Pour remplacer une image existante, sélectionnez-la, puis cliquez sur **Select une ressource** dans l’onglet Paramètres à droite.
 
 ### Calques, paramètres et styles {#layers-settings-styles}
 
@@ -212,26 +212,26 @@ Ouvrez l’arborescence de navigation pour accéder à des structures spécifiqu
 
 L’exemple ci-dessous décrit les étapes à suivre pour ajuster la marge intérieure et l’alignement vertical à l’intérieur d’un composant de structure composé de colonnes.
 
-1. Sélectionnez la colonne dans le composant de structure directement dans la zone de travail ou à l’aide de l’_arborescence de navigation_ affichée à gauche.
+1. Select la colonne dans le composant de structure directement dans la zone de travail ou à l’aide de l’_Arborescence de navigation_ affichée à gauche.
 
-1. Dans la barre d’outils Colonne, cliquez sur l’outil _[!UICONTROL Sélectionner une colonne]_ et choisissez celle à modifier.
+1. Dans la barre d’outils des colonnes, cliquez sur l’outil _[!UICONTROL Select a column]_ et choisissez celui que vous souhaitez modifier.
 
-   Vous pouvez également la sélectionner dans l’arborescence. Les paramètres modifiables de cette colonne sont affichés dans les onglets _[!UICONTROL Paramètres]_ et _[!UICONTROL Styles]_ sur la droite.
+   Vous pouvez également la sélectionner dans l’arborescence. Les paramètres modifiables pour cette colonne sont affichés dans les onglets _[!UICONTROL Paramètres]_ et _[!UICONTROL Styles]_ sur la droite.
 
    ![](assets/authoring-layers-settings-styles-2.png)
 
-1. Pour modifier les propriétés de la colonne, cliquez sur l’onglet _[!UICONTROL Styles]_ à droite et modifiez-les selon vos besoins :
+1. Pour modifier les propriétés de la colonne, cliquez sur l&#39;onglet _[!UICONTROL Styles]_ à droite et modifiez-les selon vos besoins :
 
    * Pour **[!UICONTROL Arrière-plan]**, modifiez la couleur d’arrière-plan si nécessaire.
 
      Décochez la case pour un arrière-plan transparent. Activez le paramètre **[!UICONTROL Image d’arrière-plan]** pour utiliser une image comme arrière-plan au lieu d’une couleur unie.
 
-   * Pour **[!UICONTROL Alignement]**, sélectionnez l’icône _Haut_, _Milieu_ ou _Bas_.
+   * Pour l’**[!UICONTROL alignement]**, sélectionnez l’icône _Haut_, _Milieu_ ou _Bas_.
    * Pour **[!UICONTROL Marge intérieure]**, définissez la marge intérieure pour tous les côtés.
 
-     Sélectionnez **[!UICONTROL Marge intérieure différente pour chaque côté]** si vous souhaitez ajuster la marge intérieure. Cliquez sur l’icône _Verrouiller_ pour interrompre la synchronisation.
+     Select **[!UICONTROL Marge intérieure différente pour chaque côté]** si vous souhaitez ajuster la marge intérieure. Cliquez sur l’icône _Verrouiller_ pour interrompre la synchronisation.
 
-   * Développez la section **[!UICONTROL Avancé]** pour définir les styles intégrés de la colonne.
+   * Développez la section **[!UICONTROL Avancé]** pour définir des styles intégrés pour la colonne.
 
    ![](assets/authoring-layers-settings-styles-3.png)
 
@@ -243,11 +243,11 @@ L’exemple ci-dessous décrit les étapes à suivre pour ajuster la marge inté
 
 Les jetons fonctionnent dans le nouvel éditeur de la même manière que dans l’ancien, mais l’icône a un aspect différent. L’exemple ci-dessous décrit l’ajout d’un jeton de prénom avec un texte de remplacement.
 
-1. Sélectionnez le composant de texte. Placez le curseur à l’endroit où vous souhaitez que le jeton apparaisse, puis cliquez sur l’icône **Ajouter une personnalisation**.
+1. Select du composant de texte. Placez le curseur à l’endroit où vous souhaitez que le jeton apparaisse, puis cliquez sur l’icône **Ajouter une personnalisation**.
 
    ![](assets/authoring-personalize-content-1.png)
 
-1. Cliquez sur le [type de jeton](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"} souhaité.
+1. Cliquez sur le type de jeton [souhaité](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}.
 
    ![](assets/authoring-personalize-content-2.png)
 
@@ -259,7 +259,7 @@ Les jetons fonctionnent dans le nouvel éditeur de la même manière que dans l�
    >
    >« Texte de remplacement » est le nouveau terme de l’éditeur pour la valeur par défaut. Exemple : ``{{lead.First Name:default=Friend}}``. Il est recommandé au cas où il n’y aurait aucune valeur pour la personne dans le champ que vous choisissez.
 
-1. Définissez le texte de remplacement, puis cliquez sur **Ajouter**.
+1. Définissez votre texte de remplacement et cliquez sur **Ajouter**.
 
    ![](assets/authoring-personalize-content-4.png)
 
@@ -309,23 +309,23 @@ Il existe deux types d’alertes :
 
 Les avertissements se rapportent aux recommandations et aux bonnes pratiques telles que :
 
-* **Le lien d’exclusion ne figure pas dans le corps de l’e-mail** : bien que les liens de désabonnement soient obligatoires, il est recommandé de les ajouter au corps de votre e-mail.
+* **Le lien d’opt-out ne figure pas dans le corps de l’e-mail** : bien que les liens de désabonnement soient obligatoires, il est recommandé de les ajouter au corps de votre e-mail.
 
 >[!NOTE]
 >
->L’ajout d’une option de désabonnement n’est pas nécessaire pour les [&#x200B; e-mails opérationnels &#x200B;](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md) (non marketing).
+>Il n’est pas nécessaire d’ajouter une option de désabonnement pour les [e-mails opérationnels](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/make-an-email-operational.md) (hors marketing).
 
-* **Version texte d’HTML vide** : vous devez définir une version texte du corps de votre e-mail pour les cas où le contenu d’HTML ne peut pas être affiché.
+* **La version texte d’HTML est vide** : vous devez définir une version texte du corps de votre e-mail pour les cas où le contenu HTML ne peut pas être affiché.
 
 * **Lien vide figurant dans le corps de l’e-mail** : vérifiez que tous les liens de votre e-mail sont corrects.
 
-* **La taille de l’e-mail a dépassé la limite de 100KB** : pour une diffusion optimale, veillez à ce que la taille de votre e-mail ne dépasse pas 100KB.
+* **La taille de l&#39;e-mail a dépassé la limite de 100KB** : pour une diffusion optimale, veillez à ce que la taille de votre e-mail ne dépasse pas 100KB.
 
 **Erreurs**
 
 Les erreurs vous empêchent d’envoyer ou de tester l’e-mail jusqu’à ce qu’elles soient résolues :
 
-* **Ligne d’objet manquante** : une ligne d’objet d’e-mail est requise.
+* **Ligne d&#39;objet manquante** : une ligne d&#39;objet d&#39;e-mail est requise.
 
 * **La version e-mail du message est vide** : cette erreur se produit lorsque le contenu de l’e-mail n’a pas été configuré.
 
@@ -343,7 +343,7 @@ Après avoir créé un e-mail dans le nouvel éditeur, vous pouvez le référenc
 
 * Référencez-le dans une liste dynamique en [suivant les étapes habituelles](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md).
 
-* Référencez-le dans une campagne dynamique en [en suivant les étapes habituelles](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md).
+* Référencez-le dans une campagne dynamique en [suivant les étapes habituelles](/help/marketo/product-docs/core-marketo-concepts/smart-campaigns/creating-a-smart-campaign/create-a-new-smart-campaign.md).
 
 >[!NOTE]
 >

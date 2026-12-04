@@ -16,16 +16,16 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 14%
+source-wordcount: '863'
+ht-degree: 11%
 ---
 # Ajouter SSL à vos pages de destination {#add-ssl-to-your-landing-pages}
 
 Le chiffrement SSL (Secure Socket Layer) vous permet de sécuriser toutes vos pages de destination pour une instance Marketo Engage.
 
-Lorsque vous remplissez un formulaire web ou que vous visitez une page de destination hébergée par Marketo Engage, les informations sont envoyées via un protocole non sécurisé (HTTP). Conformément à la politique de votre société, vous pouvez sécuriser les informations envoyées à Marketo via (HTTPS). Par exemple, lorsque vous visitez `http://info.mydomain.com/`, il sera désormais `https://info.mydomain.com/`.
+Lorsque vous remplissez un formulaire web ou que vous visitez une page de destination hébergée par Marketo Engage, les informations sont envoyées via un protocole non sécurisé (HTTP). Conformément à la politique de votre société, vous pouvez sécuriser les informations envoyées à Marketo via (HTTPS). Par exemple, lorsque vous visitez `http://info.mydomain.com/`, le nom sera désormais `https://info.mydomain.com/`.
 
 Par défaut, Marketo Engage effectue le suivi de la « Page web visitée » et du « Lien de clic sur la page web » via un protocole HTTP non sécurisé. Si vous souhaitez que vos liens de suivi soient sécurisés avec leur propre certificat, vous devez demander à Marketo de créer un serveur non partagé distinct pour l’activer. Pour sécuriser tous les aspects de l’interaction d’un contact avec vous, vous devez généralement sécuriser à la fois les pages de destination et les liens de suivi.
 
@@ -41,11 +41,11 @@ Ajoutez automatiquement le protocole SSL pour tous les alias de domaine que vous
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. Sélectionnez **Pages de destination** dans l’arborescence. Dans l’onglet **Règles**, cliquez sur la liste déroulante **Nouveau** et sélectionnez **Nouvel alias de domaine**.
+1. Select **Pages de destination** de l’arborescence. Dans l’onglet **Règles**, cliquez sur la liste déroulante **Nouveau** et sélectionnez **Nouvel alias de domaine**.
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. Saisissez vos _Alias de domaine_ et _Page par défaut_. Cochez la case **Générer un certificat SSL**. Cliquez sur **Créer** lorsque vous avez terminé.
+1. Saisissez votre _alias de domaine_ et _page par défaut_. Select la case à cocher **Générer un certificat SSL**. Cliquez sur **Créer** lorsque vous avez terminé.
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -63,7 +63,7 @@ Suivez les étapes ci-dessous pour activer SSL pour votre domaine par défaut.
    >
    >Si vous le souhaitez, vous pouvez également modifier le nom de domaine ici (domaine valide requis).
 
-1. Sélectionnez la case à cocher « Générer un certificat SSL » et cliquez sur Enregistrer.
+1. Select la case à cocher « Générer un certificat SSL » et cliquez sur Enregistrer.
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -75,13 +75,13 @@ Suivez les étapes ci-dessous pour activer SSL pour votre domaine par défaut.
 
 Pour activer SSL pour vos alias de domaine existants, procédez comme suit.
 
-1. Dans la zone _[!UICONTROL Admin]_, développez **[!UICONTROL Intégration]** dans le volet de navigation de gauche, puis sélectionnez **[!UICONTROL Pages de destination]**.
+1. Dans la zone _[!UICONTROL Admin]_, développez **[!UICONTROL Intégration]** dans le volet de navigation de gauche et sélectionnez **[!UICONTROL Pages de destination]**.
 
-1. Sur la page, sélectionnez l’onglet **[!UICONTROL Règles]** dans la partie supérieure.
+1. Sur la page, sélectionnez l’onglet **[!UICONTROL Règles]** en haut.
 
-1. Sélectionnez la ligne d’alias de domaine que vous souhaitez modifier, puis cliquez sur **[!UICONTROL Ajouter SSL]** dans la partie supérieure.
+1. Select la ligne d’alias de domaine que vous souhaitez modifier, puis cliquez sur **[!UICONTROL Ajouter SSL]** en haut.
 
-   ![Zone d’administration - Intégration > Onglet Pages de destination - Règles - Sélectionner l’alias du domaine](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
+   ![Zone d’administration - Intégration > Pages de destination - Onglet Règles - Sélectionner l’alias du domaine](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
 1. Dans la boîte de dialogue, cliquez sur **[!UICONTROL Confirmer]**.
 
@@ -123,7 +123,7 @@ Vous trouverez ci-dessous les messages d’erreur que vous pouvez recevoir, ains
   </tr>
   <tr>
     <td><i>Erreur inattendue lors de la création d'un domaine. Contactez l’assistance pour obtenir de l’aide.</i></td>
-    <td>Une erreur inattendue s’est produite. Veuillez rassembler les journaux et les détails de l'erreur, puis signaler le problème à l'assistance de <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank"></a>.</td>
+    <td>Une erreur inattendue s’est produite. Rassemblez les journaux et les détails de l'erreur, puis signalez le problème au <a href="https://experienceleague.adobe.com/support/v2/?lang=fr" target="_blank">support de Marketo</a>.</td>
   </tr>
 </tbody></table>
 
@@ -131,8 +131,8 @@ Vous trouverez ci-dessous les messages d’erreur que vous pouvez recevoir, ains
 
 * **Mappage DNS du domaine vers Marketo Engage** : avant d’ajouter des domaines dans l’interface utilisateur, vous devez [mapper des CNAME à un domaine fourni par Marketo](https://experienceleague.adobe.com/fr/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personnalisés** : si vous avez besoin d’un SSL personnalisé, envoyez un ticket [Support technique](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. N’utilisez pas la case à cocher en libre-service pour la création SSL.
+* **SSL personnalisés** : si vous avez besoin d’un SSL personnalisé, envoyez un [ticket d’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}. N’utilisez pas la case à cocher en libre-service pour la création SSL.
 
-* **SSL préexistants** : lors de l’ajout d’un domaine, le système recherche les SSL préexistants, qui peuvent avoir été créés manuellement au préalable. Si vous rencontrez cette validation, créez votre domaine sans sélectionner la création SSL, et nous les connecterons pour vous. [Contactez l’assistance](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} pour plus d’informations ou d’options.
+* **SSL préexistants** : lors de l’ajout d’un domaine, le système recherche les SSL préexistants, qui peuvent avoir été créés manuellement au préalable. Si vous rencontrez cette validation, créez votre domaine sans sélectionner la création SSL, et nous les connecterons pour vous. [Contactez l’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour plus d’informations ou d’options.
 
-* **Suppression de domaines** : la suppression automatique d’un domaine **ne supprime pas** le certificat SSL. Ce mécanisme de sécurisation empêche les erreurs des utilisateurs pouvant entraîner l’absence de certificats SSL sur un site web. Si vous souhaitez supprimer les certificats SSL, [contactez l’assistance &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Suppression de domaines** : la suppression automatique d’un domaine **ne** supprime pas le certificat SSL. Ce mécanisme de sécurisation empêche les erreurs des utilisateurs pouvant entraîner l’absence de certificats SSL sur un site web. Si vous souhaitez supprimer les certificats SSL, [contactez l’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.

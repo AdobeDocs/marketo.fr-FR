@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '2192'
-ht-degree: 83%
+source-wordcount: '2186'
+ht-degree: 82%
 ---
 # Configurer les protocoles pour Marketo Engage{#configure-protocols-for-marketo-engage}
 
@@ -70,7 +70,7 @@ Ajoutez le CNAME de page de destination qui vous a été envoyé à votre enregi
 
 `2` **Ajouter un CNAME pour les liens de suivi des e-mails**
 
-Ajoutez l’e-mail que le marketing CNAME vous a envoyé, de sorte que `[YourEmailCNAME]` pointe vers [MktoTrackingLink], le lien de suivi par défaut attribué par Marketo Engage, au format suivant :
+Ajoutez l’e-mail que le marketing CNAME vous a envoyé, de sorte que `[YourEmailCNAME]` pointe vers [MktoTrackingLink], le lien de suivi par défaut attribué par Marketo Engage, au format :
 `[YourEmailCNAME].[YourDomain].com` DANS LE `[MktoTrackingLink]` CNAME
 
 Par exemple :
@@ -85,7 +85,7 @@ Par exemple :
 
 Avertissez votre équipe marketing une fois ce processus terminé.
 
-`4` **Contactez l’[assistance Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} pour commencer le processus d’approvisionnement d’un certificat SSL.**
+`4` **Contactez l’[assistance Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour commencer le processus d’approvisionnement d’un certificat SSL.**
 
 Le traitement peut prendre jusqu’à 3 jours ouvrables.
 
@@ -222,9 +222,9 @@ Les enregistrements DMARC comportent plusieurs composants appelés balises DMARC
     <td>Facultatif</td>
     <td>Permet à la personne propriétaire du domaine de spécifier des options de création de rapports.</td>
     <td>0 : générer un rapport en cas d’échec ;
-    <br>1 : génération du rapport en cas d’échec
-    <br>d : génération du rapport en cas d’échec de DKIM
-    <br>s : générer un rapport en cas d’échec de SPF</td>
+    <br>1 : Générer un rapport en cas d'échec
+    <br>d : générer un rapport en cas d’échec de DKIM
+    <br>s : générer un rapport en cas d'échec de SPF</td>
     <td>1 (recommandé pour les rapports DMARC)</td>
   </tr>
   <tr>
@@ -295,9 +295,9 @@ Il existe deux types d’alignement pour DMARC : l’alignement DKIM et l’al
 
   * Configurer DMARC pour le domaine Return-Path de la marque
 
-* Si vous envoyez un e-mail à partir de Marketo Engage par le biais d’une adresse IP dédiée et que vous n’avez pas encore implémenté le chemin de retour de marque, ou si vous ne savez pas si vous l’avez fait, ouvrez un ticket auprès de l’[assistance d’Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* Si vous envoyez un e-mail à partir de Marketo Engage par le biais d’une adresse IP dédiée et que vous n’avez pas encore mis en œuvre le chemin de retour de la marque, ou si vous n’en êtes pas sûr, veuillez ouvrir un ticket auprès de l’[assistance d’Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
-* Si vous envoyez des e-mails à partir de Marketo Engage par le biais d’un pool partagé d’adresses IP, vous pouvez déterminer si vous remplissez les critères pour les adresses IP de confiance en [appliquant ici](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. Le chemin de retour personnalisé est proposé gratuitement aux personnes qui envoient des messages depuis des adresses IP de confiance Marketo Engage. Si votre demande est approuvée pour ce programme, contactez l’assistance Adobe pour configurer le chemin de retour de la marque.
+* Si vous envoyez des e-mails à partir de Marketo Engage par le biais d’un pool partagé d’adresses IP, vous pouvez déterminer si vous êtes éligible aux adresses IP de confiance en [appliquant ici](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. Le chemin de retour personnalisé est proposé gratuitement aux personnes qui envoient des messages depuis des adresses IP de confiance Marketo Engage. Si votre demande est approuvée pour ce programme, contactez l’assistance Adobe pour configurer le chemin de retour de la marque.
 
   * Adresses IP de confiance : pool d’adresses IP partagées réservé aux utilisateurs à faible volume d’envoi (moins de 75 000 e-mails par mois) qui ne remplissent pas les conditions requises pour bénéficier d’une adresse IP dédiée. Ces personnes doivent également répondre aux exigences des bonnes pratiques.
 
@@ -325,7 +325,7 @@ La [synchronisation CRM Salesforce](/help/marketo/product-docs/crm-sync/salesfo
 
 Les tableaux suivants couvrent tous les serveurs Marketo Engage qui effectuent des appels sortants. Utilisez les listes ci-dessous si vous configurez une place sur la liste autorisée IP, un serveur, un pare-feu, une liste de contrôle d’accès, un groupe de sécurité ou un service tiers pour recevoir des connexions sortantes de Marketo Engage.
 
-**Bloc IP (notation CIDR)**
+**Bloc d’adresses IP (notation CIDR)**
 
 <table>
  <tbody>

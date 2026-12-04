@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '479'
-ht-degree: 4%
+source-wordcount: '476'
+ht-degree: 2%
 ---
 # Étape 3 sur 3 : connecter la solution Marketo à l’aide de la connexion serveur à serveur {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -25,8 +25,8 @@ Il s’agit de la dernière étape de la synchronisation.
 
 >[!PREREQUISITES]
 >
->* [Étape 1 de 3 : installer la solution Marketo avec une connexion serveur à serveur](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-1-of-3-install.md){target="_blank"}
->* [Étape 2 de 3 : configurer la solution Marketo avec une connexion serveur à serveur](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-2-of-3-set-up.md){target="_blank"}
+>* [Étape 1 sur 3 : installer la solution Marketo avec une connexion serveur à serveur](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-1-of-3-install.md){target="_blank"}
+>* [Étape 2 sur 3 : configurer la solution Marketo avec une connexion serveur à serveur](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/microsoft-dynamics-365-with-s2s-connection/step-2-of-3-set-up.md){target="_blank"}
 
 >[!NOTE]
 >
@@ -34,13 +34,13 @@ Il s’agit de la dernière étape de la synchronisation.
 
 >[!IMPORTANT]
 >
->Si vous effectuez une mise à niveau de l’authentification de base vers [!DNL OAuth], vous devez contacter le support technique de [Marketo](https://nation.marketo.com/t5/support/ct-p/Support) pour obtenir de l’aide sur la mise à jour des paramètres supplémentaires. L’activation de cette fonctionnalité arrête temporairement la synchronisation jusqu’à ce que de nouvelles informations d’identification soient saisies et que la synchronisation soit réactivée. La fonctionnalité peut être désactivée (jusqu’en avril 2022) si vous souhaitez revenir à l’ancien mode d’authentification.
+>Si vous effectuez une mise à niveau de l’authentification de base vers [!DNL OAuth], vous devez contacter l’assistance de [Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr) pour obtenir de l’aide sur la mise à jour des paramètres supplémentaires. L’activation de cette fonctionnalité arrête temporairement la synchronisation jusqu’à ce que de nouvelles informations d’identification soient saisies et que la synchronisation soit réactivée. La fonctionnalité peut être désactivée (jusqu’en avril 2022) si vous souhaitez revenir à l’ancien mode d’authentification.
 
 >[!NOTE]
 >
->Avant de saisir de nouvelles informations d’identification, vous pouvez [les valider ici](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync.md){target="_blank"}.
+>Avant de saisir de nouvelles informations d&#39;identification, vous pouvez [les valider ici](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync.md){target="_blank"}.
 
-## Saisir les informations sur l’utilisateur de la synchronisation [!DNL Dynamics] {#enter-dynamics-sync-user-information}
+## Saisir les informations sur l&#39;utilisateur de synchronisation [!DNL Dynamics] {#enter-dynamics-sync-user-information}
 
 1. Connectez-vous à Marketo et cliquez sur **[!UICONTROL Admin]**.
 
@@ -50,19 +50,19 @@ Il s’agit de la dernière étape de la synchronisation.
 
    ![](assets/image2015-3-16-9-3a47-3a34.png)
 
-1. Sélectionnez **&#x200B;**.
+1. Select **[!UICONTROL Microsoft]**.
 
    ![](assets/image2015-3-16-9-3a50-3a6.png)
 
-1. Cliquez sur **[!UICONTROL Modifier]** à l’étape **[!UICONTROL 1 : Saisie des informations d’identification]**.
+1. Cliquez sur **[!UICONTROL Modifier]** dans **[!UICONTROL Étape 1 : saisissez les informations d&#39;identification]**.
 
    ![](assets/image2015-3-16-9-3a48-3a43.png)
 
    >[!CAUTION]
    >
-   >Vérifiez que l’URL de votre organisation est correcte. Les modifications de schéma suivantes ne peuvent pas être annulées après l’envoi. Si une URL d’organisation incorrecte est utilisée, un nouvel abonnement Marketo est requis. Si vous ne connaissez pas l’URL, [apprenez à la trouver ici](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/view-the-organization-service-url.md){target="_blank"}.
+   >Vérifiez que l’URL de votre organisation est correcte. Les modifications de schéma suivantes ne peuvent pas être annulées après l’envoi. Si une URL d’organisation incorrecte est utilisée, un nouvel abonnement Marketo est requis. Si vous ne connaissez pas l&#39;URL, [découvrez comment la trouver ici](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/view-the-organization-service-url.md){target="_blank"}.
 
-1. Saisissez les informations sur l’utilisateur de la synchronisation [!DNL Dynamics] et cliquez sur **[!UICONTROL Enregistrer]** lorsque vous avez terminé.
+1. Saisissez les informations sur l’utilisateur de synchronisation [!DNL Dynamics] et cliquez sur **[!UICONTROL Enregistrer]** lorsque vous avez terminé.
 
    ![](assets/step-3-of-3-connect-s2s-5.png)
 
@@ -72,17 +72,17 @@ Il s’agit de la dernière étape de la synchronisation.
 
 ## Sélectionner les champs à synchroniser {#select-fields-to-sync}
 
-1. Cliquez sur **[!UICONTROL Modifier]** à l’étape **[!UICONTROL 2 : sélection des champs à synchroniser]**.
+1. Cliquez sur **[!UICONTROL Modifier]** à l’**[!UICONTROL Étape 2 : synchroniser les champs Select]**.
 
    ![](assets/image2015-3-16-9-3a51-3a28.png)
 
-1. Sélectionnez les champs que vous souhaitez synchroniser avec Marketo afin qu’ils soient présélectionnés. Cliquez sur **[!UICONTROL Enregistrer]**
+1. Select les champs que vous souhaitez synchroniser avec Marketo afin qu’ils soient présélectionnés. Cliquez sur **[!UICONTROL Enregistrer]**
 
    ![](assets/image2016-8-25-15-3a6-3a11.png)
 
 >[!NOTE]
 >
->Marketo stocke une référence aux champs à synchroniser. Si vous supprimez un champ dans [!DNL Dynamics], nous vous recommandons de le faire avec la [synchronisation désactivée](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md). Ensuite, actualisez le schéma dans Marketo en modifiant et en enregistrant le [&#x200B; Sélectionner les champs à synchroniser &#x200B;](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md).
+>Marketo stocke une référence aux champs à synchroniser. Si vous supprimez un champ dans [!DNL Dynamics], nous vous recommandons de le faire avec la [synchronisation désactivée](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md). Actualisez ensuite le schéma dans Marketo en modifiant et en enregistrant les [champs Select à synchroniser](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md).
 
 ## Synchroniser les champs pour un filtre personnalisé {#sync-fields-for-a-custom-filter}
 
@@ -92,7 +92,7 @@ Si vous avez créé un filtre personnalisé, accédez à et sélectionnez les no
 
    ![](assets/image2015-10-9-9-3a50-3a9.png)
 
-1. Cliquez sur **[!UICONTROL Modifier]** sur [!UICONTROL Détails de la synchronisation des champs].
+1. Cliquez sur **[!UICONTROL Modifier]** sur [!UICONTROL Détails de synchronisation des champs].
 
    ![](assets/image2015-10-9-9-3a52-3a23.png)
 
@@ -102,7 +102,7 @@ Si vous avez créé un filtre personnalisé, accédez à et sélectionnez les no
 
 ## Activer la synchronisation {#enable-sync}
 
-1. Cliquez sur **[!UICONTROL Modifier]** à l’**[!UICONTROL Étape 3 : activer la synchronisation]**.
+1. Cliquez sur **[!UICONTROL Modifier]** dans **[!UICONTROL Étape 3 : activer la synchronisation]**.
 
    ![](assets/image2015-3-16-9-3a52-3a2.png)
 

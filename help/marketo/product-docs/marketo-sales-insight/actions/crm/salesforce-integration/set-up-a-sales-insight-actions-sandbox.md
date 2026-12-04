@@ -1,23 +1,21 @@
 ---
 description: Découvrez comment configurer un sandbox Sales Insight Actions pour les tests. Demandez la mise en service, activez votre instance et connectez-vous à Salesforce Sandbox.
-title: Configurer un sandbox d’Actions des informations sur les ventes
+title: Configurer un sandbox Sales Insight Actions
 exl-id: 8bc3a8a6-7fbc-4cbe-99a7-21b066ec4f96
 TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNibBCc4
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # Configurer un sandbox d’Actions des informations sur les ventes {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
 >
->Marketo Sales Insight Actions est une application web qui s’intègre exclusivement au CRM Salesforce via le package [Marketo Sales Insight](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}. Il est parfois appelé « Ventes Marketo » ou simplement « Actions ».
+>Marketo Sales Insight Actions est une application web qui s’intègre exclusivement au CRM Salesforce via le [package Marketo Sales Insight](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}. Il est parfois appelé « Ventes Marketo » ou simplement « Actions ».
 
 Si vous disposez d’un sandbox Marketo, vous pouvez permettre l’utilisation d’une instance Actions avec votre sandbox à des fins de test.
 
@@ -27,7 +25,7 @@ Suivez les étapes ci-dessous pour configurer une instance Actions afin qu’ell
 
 >[!NOTE]
 >
->Vous pouvez en savoir plus sur la manière dont les utilisateurs [activent leur siège Actions](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-checklist.md){target="_blank"}. Vous pouvez également en savoir plus sur la manière dont les utilisateurs s’authentifieront [avec Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"}. De plus, si vous préférez que les utilisateurs s’authentifient par e-mail et par mot de passe, vous pouvez en savoir plus à ce sujet dans notre article [Paramètres de gestion des connexions](/help/marketo/product-docs/marketo-sales-insight/actions/admin/login-management-settings.md){target="_blank"}.
+>Vous pouvez en savoir plus sur la façon dont les utilisateurs [activeront leur siège Actions](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-checklist.md){target="_blank"}. Vous pouvez également en savoir plus sur la façon dont les utilisateurs s&#39;authentifieront [avec Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"}. De plus, si vous préférez que les utilisateurs s&#39;authentifient par e-mail et mot de passe, vous pouvez en savoir plus à ce sujet dans notre [article Paramètres de gestion des connexions](/help/marketo/product-docs/marketo-sales-insight/actions/admin/login-management-settings.md){target="_blank"}.
 
 ## Demandez qu’une instance Actions soit configurée sur votre sandbox Marketo {#request=an-actions-instance}
 
@@ -41,9 +39,9 @@ Une fois que les actions sont activées pour votre sandbox Marketo, vous devez s
 
 1. Accédez à **Admin**.
 
-1. Sélectionnez **Ventes Insight**.
+1. Select **Ventes Insight**.
 
-1. Sélectionnez **Configuration des actions**.
+1. Configuration Des **Actions De Select**.
 
    >[!IMPORTANT]
    >
@@ -61,7 +59,7 @@ Votre instance Actions devra être activée avec un compte de production Salesfo
 
 1. Activez-le avec votre instance de production Salesforce.
 
-1. Suivez les invites pour configurer le compte. Pour une présentation détaillée, consultez notre article [&#x200B; Intégration des utilisateurs &#x200B;](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-guide.md){target="_blank"}.
+1. Suivez les invites pour configurer le compte. Pour une présentation détaillée, consultez notre [article sur l’intégration des utilisateurs](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-guide.md){target="_blank"}.
 
 ## Préparez votre instance Actions pour qu’elle soit compatible avec votre instance Salesforce Sandbox {#prepare-your-actions-instance}
 
@@ -77,7 +75,7 @@ Les actions nécessitent que vous activiez d’abord une nouvelle instance avec 
 
 ## Demandez la conversion de votre instance Actions pour qu’elle soit compatible avec votre sandbox Salesforce {#request-your-actions-instance-be-converted}
 
-1. Contactez l’assistance Marketo Engage [&#128279;](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} pour demander que votre nouvelle instance d’actions Sales Insight soit configurée de manière à être compatible avec Salesforce Sandbox.
+1. Contactez l’[assistance Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour demander que votre nouvelle instance d’actions Sales Insight soit configurée pour être compatible avec Salesforce Sandbox.
 
 1. Testez tout est configuré correctement en essayant de vous connecter à l’aide du bouton « Se connecter avec Salesforce » sur la page toutapp.com/login.
 
@@ -87,11 +85,11 @@ Les actions nécessitent que vous activiez d’abord une nouvelle instance avec 
    >
    >Si vous rencontrez des problèmes à ce stade, vous pouvez demander une réinitialisation du mot de passe et utiliser un mot de passe pour récupérer l’accès à votre compte.
 
-Votre instance est maintenant prête à être utilisée avec votre instance Salesforce Sandbox. Si vous souhaitez utiliser la connexion automatique [&#128279;](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"} depuis Salesforce, vous pouvez revenir à « Salesforce uniquement » dans vos [paramètres de gestion des connexions](/help/marketo/product-docs/marketo-sales-insight/actions/admin/login-management-settings.md){target="_blank"}.
+Votre instance est maintenant prête à être utilisée avec votre instance Salesforce Sandbox. Si vous souhaitez utiliser la [connexion automatique Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"} à partir de Salesforce, vous pouvez revenir à « Salesforce uniquement » dans vos [paramètres de gestion des connexions](/help/marketo/product-docs/marketo-sales-insight/actions/admin/login-management-settings.md){target="_blank"}.
 
 >[!NOTE]
 >
->* [Connexion de votre compte d’actions Sales Insight à Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/crm/salesforce-integration/connect-your-sales-insight-actions-account-to-salesforce.md){target="_blank"}
->* [Guide d’intégration des utilisateurs des actions de vente Insight](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-guide.md){target="_blank"}
->* [&#x200B; Connexion automatique à partir de Salesforce &#x200B;](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"}
+>* [Connecter votre compte d’actions Sales Insight à Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/crm/salesforce-integration/connect-your-sales-insight-actions-account-to-salesforce.md){target="_blank"}
+>* [Guide D’Intégration Des Utilisateurs Des Actions De Ventes Insight](/help/marketo/product-docs/marketo-sales-insight/actions/getting-started/sales-insight-actions-user-onboarding-guide.md){target="_blank"}
+>* [Connexion automatique à partir de Salesforce](/help/marketo/product-docs/marketo-sales-insight/actions/admin/auto-login-from-salesforce.md){target="_blank"}
 >* [Paramètres de gestion des connexions](/help/marketo/product-docs/marketo-sales-insight/actions/admin/login-management-settings.md){target="_blank"}
