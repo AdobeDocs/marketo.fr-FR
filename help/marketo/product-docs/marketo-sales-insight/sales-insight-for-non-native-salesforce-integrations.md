@@ -36,7 +36,7 @@ Si votre compte Adobe Marketo Engage est connecté à [!DNL Salesforce] par le b
 >
 >* La fonction « MSI non natif » est activée pour votre instance Marketo avant que vous ne commenciez à configurer MSI. Si ce n’est pas le cas et que vous avez déjà acheté la fonctionnalité, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}. Si vous n’avez pas encore acheté cette fonctionnalité, contactez l’équipe du compte Adobe (votre gestionnaire de compte).
 >* Un compte Salesforce avec le package [MSI configuré](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}.
->* API REST Marketo [ configurée avec succès](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}. Les API CRUD exposées seront la base de l’exécution de la synchronisation non native.
+>* API REST Marketo [&#x200B; configurée avec succès](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}. Les API CRUD exposées seront la base de l’exécution de la synchronisation non native.
 >* Lisez [cet article de blog](https://developers.marketo.com/blog/create-and-associate-leads-companies-and-opportunities-with-the-marketo-rest-api/){target="_blank"} afin de comprendre l&#39;objet et les relations.
 >* Configurez [!DNL Salesforce] objets pour afficher l&#39;identifiant global unique non sensible à la casse de 18 caractères au lieu de l&#39;identifiant global unique sensible à la casse de 15 caractères.
 
