@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 4%
+source-wordcount: '509'
+ht-degree: 1%
 ---
 # Correspondance entre les leads et les comptes {#lead-to-account-matching}
 
@@ -34,13 +34,13 @@ Associez les prospects à droite aux comptes nommés à l’aide de la correspon
 
 >[!NOTE]
 >
->La **correspondance entre les prospects et les comptes** est une fonctionnalité intégrée de Marketo [!UICONTROL gestion des comptes Target]. Il utilise une logique floue pour faire correspondre automatiquement les prospects aux comptes nommés appropriés en temps quasi réel. Ces comptes nommés peuvent être des comptes CRM ou des sociétés Marketo.
+>**La correspondance entre les prospects et les comptes** est une fonctionnalité intégrée de la [!UICONTROL gestion des comptes Target] de Marketo. Il utilise une logique floue pour faire correspondre automatiquement les prospects aux comptes nommés appropriés en temps quasi réel. Ces comptes nommés peuvent être des comptes CRM ou des sociétés Marketo.
 
 ## Vue d’ensemble {#overview}
 
 La correspondance entre les leads et les comptes Marketo suit un processus en 4 étapes :
 
-**Étape 1 -** Notre processus de rapprochement commence par l&#39;utilisation d&#39;informations clés sur les enregistrements de leads, telles que :
+**Étape 1 -** Notre processus de correspondance commence par utiliser des informations clés sur les enregistrements de lead, telles que :
 
 * Domaine d’e-mail (par exemple, acme.com)
 * Nom de société déduit de l’adresse IP
@@ -48,21 +48,21 @@ La correspondance entre les leads et les comptes Marketo suit un processus en 4 
 
 **Étape 2 -** Nous normalisons les noms de sociétés que nous trouvons en fonction de divers attributs de prospect (par exemple, Acme Inc. et Acme Corp sont automatiquement normalisés en Acme). Cette étape permet de s’assurer que nous disposons d’une représentation unique du compte nommé dans Marketo et que nous pouvons voir tous les prospects au sein d’un seul compte nommé.
 
-**Étape 3 -** Nous partitionnons les leads appariés en 2 compartiments : correspondance forte et correspondance faible.
+**Étape 3 -** Nous partitionnons les prospects correspondants en 2 compartiments : correspondance forte et correspondance faible.
 
 * Des prospects faiblement appariés apparaissent sur les comptes nommés, qui peuvent ensuite être résolus manuellement.
 
 **Étape 4 -** Nous présentons une liste des entreprises proposées avec des matchs forts et faibles. Lorsqu’un compte nommé est créé en fonction de l’une des sociétés proposées, nous créons des règles de correspondance pour associer automatiquement de nouveaux prospects (par exemple, un prospect ayant rempli un formulaire) à partir des comptes nommés appropriés. Ainsi, vous pouvez moins vous soucier de la correspondance des prospects et plus de l’obtention du chiffre d’affaires !
 
-Étant donné que la correspondance entre les prospects et les comptes Marketo est une fonctionnalité intégrée de Marketo [!UICONTROL Gestion des comptes Target], la correspondance entre les prospects et les comptes s’effectue en temps quasi réel (par exemple, au moment où un prospect remplit un formulaire Marketo, nous associons ledit prospect au compte nommé approprié). Cet événement peut être utilisé pour déclencher des alertes et informer les propriétaires de compte des nouveaux prospects provenant de leurs comptes nommés.
+Comme la correspondance entre les prospects et les comptes Marketo est une fonctionnalité intégrée de la [!UICONTROL gestion des comptes Target] de Marketo, la correspondance entre les prospects et les comptes s’effectue en temps quasi réel (par exemple, au moment où un prospect remplit un formulaire Marketo, nous associons ledit prospect au compte nommé approprié). Cet événement peut être utilisé pour déclencher des alertes et informer les propriétaires de compte des nouveaux prospects provenant de leurs comptes nommés.
 
 >[!NOTE]
 >
->Si vous utilisez LeanData dans Salesforce pour effectuer une correspondance entre les prospects et les comptes, Marketo dispose d’une intégration qui synchronise ces correspondances avec votre instance Marketo. Pour activer cette fonctionnalité, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support) Découvrez comment configurer LeanData ci-dessous.
+>Si vous utilisez LeanData dans Salesforce pour effectuer une correspondance entre les prospects et les comptes, Marketo dispose d’une intégration qui synchronise ces correspondances avec votre instance Marketo. Pour activer cette fonctionnalité, contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/support/v2/) Découvrez comment configurer LeanData ci-dessous.
 
 ## Utilisation de données complètes pour la correspondance des prospects et des comptes {#using-leandata-for-lead-to-account-matching}
 
-Une fois que la prise en charge de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support) a activé LeanData pour votre compte, suivez les étapes ci-dessous pour le configurer.
+Une fois que la [prise en charge de Marketo](https://experienceleague.adobe.com/support/v2/) a activé LeanData pour votre compte, suivez les étapes ci-dessous pour le configurer.
 
 1. Dans Salesforce, cliquez sur **[!UICONTROL Configurer l’accueil]** dans le volet de navigation de gauche.
 
@@ -70,7 +70,7 @@ Une fois que la prise en charge de [&#128279;](https://nation.marketo.com/t5/Sup
 
 1. Recherchez et sélectionnez le profil **Marketo Sync**.
 
-1. Faites défiler l’écran jusqu’à la section Sécurité au niveau du champ et recherchez l’objet de lead. Sélectionnez **[!UICONTROL Afficher]**.
+1. Faites défiler l’écran jusqu’à la section Sécurité au niveau du champ et recherchez l’objet de lead. Select **[!UICONTROL Vue]**.
 
 1. Pour le nom de champ « Compte de rapport correspondant », assurez-vous que la case à cocher de la colonne **[!UICONTROL Accès en lecture]** est sélectionnée.
 
@@ -78,11 +78,11 @@ Une fois que la prise en charge de [&#128279;](https://nation.marketo.com/t5/Sup
 
    ![](assets/lead-to-account-matching-1.png)
 
-1. Sélectionnez **[!UICONTROL Gestion des champs]**.
+1. Gestion des champs **[!UICONTROL Select]**.
 
    ![](assets/lead-to-account-matching-2.png)
 
-1. Vérifiez que le champ s’y trouve en recherchant « [!UICONTROL Compte de reporting correspondant] ».
+1. Vérifiez que le champ s’y trouve en recherchant « [!UICONTROL Compte de rapport correspondant] ».
 
    ![](assets/lead-to-account-matching-3.png)
 

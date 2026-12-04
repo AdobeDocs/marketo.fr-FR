@@ -18,14 +18,14 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '168'
-ht-degree: 8%
+source-wordcount: '165'
+ht-degree: 4%
 ---
-# Ajout de sous-domaines dans [!UICONTROL Paramètres du compte] {#add-subdomains-in-account-settings}
+# Ajouter des sous-domaines dans les [!UICONTROL paramètres du compte] {#add-subdomains-in-account-settings}
 
-Voici comment ajouter des sous-domaines à vos domaines principaux dans [!UICONTROL Paramètres du compte]. Cela vous permet de gérer les sous-domaines liés au code JavaScript RTP spécifique de votre domaine principal. Il est recommandé de déployer la balise [!DNL Javascript] sur tous les sous-domaines ajoutés.
+Découvrez comment ajouter des sous-domaines à vos domaines principaux dans les [!UICONTROL paramètres du compte]. Cela vous permet de gérer les sous-domaines liés au code JavaScript RTP spécifique de votre domaine principal. Il est recommandé de déployer la balise [!DNL Javascript] sur tous les sous-domaines ajoutés.
 
 1. Dans Web Personalization, accédez à **[!UICONTROL Paramètres du compte]**.
 
@@ -49,4 +49,4 @@ Voici comment ajouter des sous-domaines à vos domaines principaux dans [!UICONT
 
    >[!NOTE]
    >
-   >Si vous souhaitez ajouter des domaines _principaux_ à votre compte, contactez l’assistance Marketo [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si vous souhaitez ajouter des domaines _principaux_ à votre compte, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/).

@@ -14,14 +14,14 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '70'
-ht-degree: 17%
+source-wordcount: '67'
+ht-degree: 7%
 ---
-# Désactiver la synchronisation globale des [!DNL MS Dynamics] {#disable-global-ms-dynamics-sync}
+# Désactiver la synchronisation globale [!DNL MS Dynamics] {#disable-global-ms-dynamics-sync}
 
-Pour désactiver la synchronisation des [!DNL MS Dynamics], procédez comme suit.
+Pour désactiver la synchronisation de [!DNL MS Dynamics], procédez comme suit.
 
 1. Dans Marketo, cliquez sur **[!UICONTROL Admin]**.
 
@@ -37,4 +37,4 @@ Pour désactiver la synchronisation des [!DNL MS Dynamics], procédez comme suit
 
    >[!NOTE]
    >
-   >Si aucun bouton [!UICONTROL Désactiver la synchronisation] ne s’affiche dans votre instance, contactez l’assistance Marketo [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si vous ne voyez pas de bouton [!UICONTROL Désactiver la synchronisation] dans votre instance, contactez le [support Marketo](https://experienceleague.adobe.com/support/v2/).

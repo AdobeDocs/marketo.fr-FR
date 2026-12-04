@@ -1,7 +1,7 @@
 ---
 unique-page-id: 8783322
 description: Découvrez comment exécuter l’outil de validation de la synchronisation pour vérifier votre configuration Microsoft Dynamics et Marketo. Vérifiez la liste de contrôle en sept étapes dans Admin avant d’établir la connexion finale.
-title: Valider [!DNL Microsoft Dynamics] synchronisation
+title: Valider La Synchronisation De [!DNL Microsoft Dynamics]
 exl-id: 00297a8d-36c3-42f6-a9b8-4a8dd7c1f30d
 feature: Microsoft Dynamics
 TQID: 'https://experienceleague.adobe.com/np-8Y0EGZYlWX-hKe64kP-iEDVN4tDR-gmMdX4jmBdU'
@@ -17,22 +17,22 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '267'
-ht-degree: 2%
+source-wordcount: '264'
+ht-degree: 0%
 ---
-# Valider [!DNL Microsoft Dynamics] synchronisation {#validate-microsoft-dynamics-sync}
+# Valider La Synchronisation De [!DNL Microsoft Dynamics] {#validate-microsoft-dynamics-sync}
 
 >[!CAUTION]
 >
->Si Multi-Factor Authentication (MFA) est activé pour votre synchronisation [!DNL Dynamics], vous devez la désactiver pour que [!DNL Dynamics] puissiez effectuer correctement la synchronisation avec Marketo. Pour plus d’informations, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Si Multi-Factor Authentication (MFA) est activé pour votre synchronisation [!DNL Dynamics], vous devez la désactiver pour que [!DNL Dynamics] se synchronise correctement avec Marketo. Pour plus d&#39;informations, contactez [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/).
 
 ## Exécuter la synchronisation de validation dans Marketo {#run-validate-sync-in-marketo}
 
-Il est très important d’exécuter l’outil Valider la synchronisation pour vous assurer que la synchronisation [!DNL Microsoft Dynamics] avec Marketo est correctement configurée avant d’établir la connexion finale entre elles. Le processus génère une liste de contrôle de sept étapes de configuration qui identifient les problèmes éventuels. Vérifier que tout cela a été fait correctement peut vous faire gagner beaucoup de temps plus tard.
+Il est très important d’exécuter l’outil Valider la synchronisation pour vous assurer que votre synchronisation [!DNL Microsoft Dynamics] avec Marketo est correctement configurée avant d’établir la connexion finale entre elles. Le processus génère une liste de contrôle de sept étapes de configuration qui identifient les problèmes éventuels. Vérifier que tout cela a été fait correctement peut vous faire gagner beaucoup de temps plus tard.
 
-1. Cliquez sur l’onglet **[!UICONTROL Admin]**, puis sur le lien **[!DNL Microsoft Dynamics]** dans la zone Intégration .
+1. Cliquez sur l&#39;onglet **[!UICONTROL Admin]**, puis sur le lien **[!DNL Microsoft Dynamics]** dans la zone Intégration.
 
    ![](assets/image2015-9-28-16-3a7-3a51.png)
 
@@ -50,13 +50,13 @@ Il est très important d’exécuter l’outil Valider la synchronisation pour v
 
    >[!NOTE]
    >
-   >Si vous avez déjà effectué une synchronisation, la mention **CRM** dans l’arborescence de gauche **[!DNL Microsoft Dynamics]** lira, et les données du formulaire ci-dessus peuvent être préremplies.
+   >Si vous avez déjà effectué une synchronisation, **CRM** dans l’arborescence de gauche lira **[!DNL Microsoft Dynamics]**, et les données du formulaire ci-dessus pourront être préremplies.
 
-1. Si tout va bien, la fonction Valider la synchronisation génère une liste de contrôle remplie de coches vertes ![—](assets/check.png).
+1. Si tout va bien, la synchronisation de validation génère une liste de contrôle remplie de coches vertes ![—](assets/check.png).
 
    ![](assets/image2015-9-22-15-3a58-3a12.png)
 
-1. Si vous voyez une ![&#x200B; — &#x200B;](assets/delete.png), alors cette étape pose un problème. Voir [Correction [!DNL Dynamics] des problèmes de synchronisation de validation](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync/fix-dynamics-validation-sync-issues.md) pour identifier et résoudre le problème. Réexécutez ensuite les étapes de validation de la synchronisation jusqu’à ce que le résultat ressemble à l’image ci-dessus.
+1. Si vous voyez un ![—](assets/delete.png), cette étape rencontre un problème. Consultez la section [Correction [!DNL Dynamics] des problèmes de synchronisation de la validation](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync/fix-dynamics-validation-sync-issues.md) pour identifier et résoudre le problème. Réexécutez ensuite les étapes de validation de la synchronisation jusqu’à ce que le résultat ressemble à l’image ci-dessus.
 
    >[!CAUTION]
    >
@@ -64,4 +64,4 @@ Il est très important d’exécuter l’outil Valider la synchronisation pour v
 
 >[!MORELIKETHIS]
 >
->[Correction [!DNL Dynamics] Problèmes de synchronisation de la validation](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync/fix-dynamics-validation-sync-issues.md)
+>[Correction [!DNL Dynamics] Des Problèmes De Synchronisation De La Validation](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/validate-microsoft-dynamics-sync/fix-dynamics-validation-sync-issues.md)

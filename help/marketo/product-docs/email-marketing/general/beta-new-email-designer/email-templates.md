@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1786'
-ht-degree: 8%
+source-wordcount: '1783'
+ht-degree: 7%
 ---
 # Modèles d’e-mail {#email-templates}
 
@@ -44,7 +44,7 @@ Pour accélérer et améliorer le processus de conception, vous pouvez créer de
 
 >[!PREREQUISITES]
 >
->Pour accéder au nouveau concepteur d’e-mail, votre abonnement à Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’[assistance de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Pour accéder au nouveau concepteur d’e-mail, votre abonnement à Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si votre compte n’a pas encore été migré et que vous souhaitez demander un traitement prioritaire, veuillez contacter l’équipe Adobe en charge des comptes (votre gestionnaire de compte) ou l’[assistance de Marketo](https://experienceleague.adobe.com/support/v2/).
 
 >[!NOTE]
 >
@@ -52,13 +52,13 @@ Pour accélérer et améliorer le processus de conception, vous pouvez créer de
 
 ## Création d’un modèle d’e-mail {#create-an-email-template}
 
-1. Connectez-vous à Marketo Engage via l’[&#x200B; Adobe Experience Cloud &#x200B;](https://experiencecloud.adobe.com/){target="_blank"}.
+1. Connectez-vous à Marketo Engage via [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}.
 
 1. Dans Mon Marketo, sélectionnez **Design Studio**.
 
    ![](assets/create-an-email-template-1.png)
 
-1. Dans l&#39;arborescence, sélectionnez **Modèles d&#39;email (nouvel éditeur)**.
+1. Dans l’arborescence, sélectionnez **Modèles d’e-mail (nouvel éditeur)**.
 
    ![](assets/create-an-email-template-2.png)
 
@@ -72,7 +72,7 @@ Pour accélérer et améliorer le processus de conception, vous pouvez créer de
 
 ## Concevoir votre modèle {#design-your-template}
 
-Sur la page _Concevoir votre modèle_, vous pouvez choisir parmi plusieurs options. [Concevoir en partant de zéro](#design-from-scratch), [importer votre propre HTML](#import-html) ou [sélectionner un modèle existant](#choose-a-template) (l’un de nos exemples ou celui que vous avez déjà enregistré).
+Dans la page _Concevoir votre modèle_, vous pouvez choisir parmi quelques options. [Créer en partant de zéro](#design-from-scratch), [importer votre propre HTML](#import-html) ou [sélectionner un modèle existant](#choose-a-template) (l’un de nos exemples ou un que vous avez déjà enregistré).
 
 ![](assets/design-your-template-1.png)
 
@@ -82,7 +82,7 @@ Définissez votre contenu en ajoutant et en déplaçant des éléments structure
 
 1. Sur la page _Concevoir votre modèle_, sélectionnez **Créer en partant de zéro**.
 
-1. Ajoutez [structure et contenu](#add-structure-and-content).
+1. Ajoutez la structure et le contenu [1.](#add-structure-and-content)
 
 ### Importation de votre HTML {#import-your-html}
 
@@ -98,7 +98,7 @@ Vous pouvez importer du contenu HTML existant pour concevoir vos modèles d’e-
 
 1. Sur la page _Concevoir votre modèle_, sélectionnez **Importer HTML**.
 
-1. Effectuez un glisser-déposer du fichier HTML ou .zip souhaité (ou sélectionnez un fichier sur votre ordinateur), puis cliquez sur **Importer**.
+1. Effectuez un glisser-déposer du fichier HTML ou .zip souhaité (ou sélectionnez un fichier sur votre ordinateur) et cliquez sur **Importer**.
 
    ![](assets/import-your-html-1.png)
 
@@ -106,7 +106,7 @@ Vous pouvez importer du contenu HTML existant pour concevoir vos modèles d’e-
    >
    >Lorsque le contenu HTML est chargé, votre contenu se trouve en mode de compatibilité. Dans ce mode, vous pouvez uniquement personnaliser votre texte, ajouter des liens ou ajouter des ressources à votre contenu.
 
-1. Pour tirer parti des composants de contenu Designer d’e-mail, cliquez sur l’onglet **Convertisseur HTML** puis sur **Convertir**.
+1. Pour tirer parti des composants de contenu Designer d’e-mail, cliquez sur l’onglet **Convertisseur HTML** et cliquez sur **Convertir**.
 
    >[!CAUTION]
    >
@@ -118,9 +118,9 @@ Vous pouvez désormais personnaliser le fichier importé selon vos besoins à l�
 
 Vous avez le choix entre deux types de modèles.
 
-* **Exemples de modèles** : Marketo Engage propose quatre modèles d’e-mail prêts à l’emploi.
+* **Exemples de modèles** : Marketo Engage offre quatre modèles d’e-mail prêts à l’emploi.
 
-* **Modèles enregistrés** : il s’agit de modèles que vous avez créés à partir de zéro à l’aide du menu Modèles , ou d’un e-mail que vous avez créé et que vous avez choisi d’enregistrer en tant que modèle.
+* **Modèles enregistrés** : il s’agit de modèles que vous avez créés à partir de zéro à l’aide du menu Modèles ou d’un e-mail que vous avez créé et que vous avez choisi d’enregistrer en tant que modèle.
 
 >[!BEGINTABS]
 
@@ -130,7 +130,7 @@ Choisissez l’un des modèles prêts à l’emploi pour prendre un bon départ 
 
 1. L’onglet Exemples de modèles est ouvert par défaut.
 
-1. Sélectionnez le modèle que vous souhaitez utiliser.
+1. Select le modèle à utiliser.
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ Choisissez l’un des modèles prêts à l’emploi pour prendre un bon départ 
 
    >[!TIP]
    >
-   >Sélectionnez le composant n:n colonne pour définir le nombre de colonnes de votre choix (entre trois et 10). Vous pouvez également définir la largeur de chaque colonne en déplaçant les flèches situées sous celle-ci.
+   >Select du composant n:n colonne pour définir le nombre de colonnes de votre choix (entre trois et 10). Vous pouvez également définir la largeur de chaque colonne en déplaçant les flèches situées sous celle-ci.
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ Ajoutez les images stockées dans la section [Images et fichiers](/help/marketo/
 
    >[!NOTE]
    >
-   >Pour remplacer une image existante, sélectionnez-la, puis cliquez sur **Sélectionner une ressource** dans l’onglet Paramètres à droite.
+   >Pour remplacer une image existante, sélectionnez-la, puis cliquez sur **Select une ressource** dans l’onglet Paramètres à droite.
 
 ### Calques, paramètres et styles {#layers-settings-styles}
 
@@ -202,26 +202,26 @@ Ouvrez l’arborescence de navigation pour accéder à des structures spécifiqu
 
 L’exemple ci-dessous décrit les étapes à suivre pour ajuster la marge intérieure et l’alignement vertical à l’intérieur d’un composant de structure composé de colonnes.
 
-1. Sélectionnez la colonne dans le composant de structure directement dans la zone de travail ou à l’aide de l’_arborescence de navigation_ affichée à gauche.
+1. Select la colonne dans le composant de structure directement dans la zone de travail ou à l’aide de l’_Arborescence de navigation_ affichée à gauche.
 
-1. Dans la barre d’outils Colonne, cliquez sur l’outil _[!UICONTROL Sélectionner une colonne]_ et choisissez celle à modifier.
+1. Dans la barre d’outils des colonnes, cliquez sur l’outil _[!UICONTROL Select a column]_ et choisissez celui que vous souhaitez modifier.
 
-   Vous pouvez également la sélectionner dans l’arborescence. Les paramètres modifiables de cette colonne sont affichés dans les onglets _[!UICONTROL Paramètres]_ et _[!UICONTROL Styles]_ sur la droite.
+   Vous pouvez également la sélectionner dans l’arborescence. Les paramètres modifiables pour cette colonne sont affichés dans les onglets _[!UICONTROL Paramètres]_ et _[!UICONTROL Styles]_ sur la droite.
 
    ![](assets/layers-settings-styles-2.png)
 
-1. Pour modifier les propriétés de la colonne, cliquez sur l’onglet _[!UICONTROL Styles]_ à droite et modifiez-les selon vos besoins :
+1. Pour modifier les propriétés de la colonne, cliquez sur l&#39;onglet _[!UICONTROL Styles]_ à droite et modifiez-les selon vos besoins :
 
    * Pour **[!UICONTROL Arrière-plan]**, modifiez la couleur d’arrière-plan si nécessaire.
 
      Décochez la case pour un arrière-plan transparent. Activez le paramètre **[!UICONTROL Image d’arrière-plan]** pour utiliser une image comme arrière-plan au lieu d’une couleur unie.
 
-   * Pour **[!UICONTROL Alignement]**, sélectionnez l’icône _Haut_, _Milieu_ ou _Bas_.
+   * Pour l’**[!UICONTROL alignement]**, sélectionnez l’icône _Haut_, _Milieu_ ou _Bas_.
    * Pour **[!UICONTROL Marge intérieure]**, définissez la marge intérieure pour tous les côtés.
 
-     Sélectionnez **[!UICONTROL Marge intérieure différente pour chaque côté]** si vous souhaitez ajuster la marge intérieure. Cliquez sur l’icône _Verrouiller_ pour interrompre la synchronisation.
+     Select **[!UICONTROL Marge intérieure différente pour chaque côté]** si vous souhaitez ajuster la marge intérieure. Cliquez sur l’icône _Verrouiller_ pour interrompre la synchronisation.
 
-   * Développez la section **[!UICONTROL Avancé]** pour définir les styles intégrés de la colonne.
+   * Développez la section **[!UICONTROL Avancé]** pour définir des styles intégrés pour la colonne.
 
    ![](assets/layers-settings-styles-3.png)
 
@@ -233,11 +233,11 @@ L’exemple ci-dessous décrit les étapes à suivre pour ajuster la marge inté
 
 Les jetons fonctionnent dans le nouvel éditeur de la même manière que dans l’ancien, mais l’icône a un aspect différent. L’exemple ci-dessous décrit l’ajout d’un jeton de prénom avec un texte de remplacement.
 
-1. Sélectionnez le composant de texte. Placez le curseur à l’endroit où vous souhaitez que le jeton apparaisse, puis cliquez sur l’icône **Ajouter une personnalisation**.
+1. Select du composant de texte. Placez le curseur à l’endroit où vous souhaitez que le jeton apparaisse, puis cliquez sur l’icône **Ajouter une personnalisation**.
 
    ![](assets/personalize-content-1.png)
 
-1. Cliquez sur le [type de jeton](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"} souhaité.
+1. Cliquez sur le type de jeton [souhaité](/help/marketo/product-docs/demand-generation/landing-pages/personalizing-landing-pages/tokens-overview.md){target="_blank"}.
 
    ![](assets/personalize-content-2.png)
 
@@ -249,7 +249,7 @@ Les jetons fonctionnent dans le nouvel éditeur de la même manière que dans l�
    >
    >« Texte de remplacement » est le nouveau terme de l’éditeur pour la valeur par défaut. Exemple : ``{{lead.First Name:default=Friend}}``. Il est recommandé au cas où il n’y aurait aucune valeur pour la personne dans le champ que vous choisissez.
 
-1. Définissez le texte de remplacement, puis cliquez sur **Ajouter**.
+1. Définissez votre texte de remplacement et cliquez sur **Ajouter**.
 
    ![](assets/personalize-content-4.png)
 
@@ -299,19 +299,19 @@ Tirez parti des options d’affichage et de validation du contenu disponibles da
 
   * Cliquez sur l’icône Affichage dynamique (œil) pour afficher un aperçu du contenu sur tous les appareils.
 
-  * Sélectionnez l’un des appareils prêts à l’emploi ou saisissez des dimensions personnalisées pour prévisualiser votre contenu.
+  * Select est l’un des appareils prêts à l’emploi ou saisissez des dimensions personnalisées pour prévisualiser votre contenu.
 
 ### Plus d’options {#more-options}
 
-À partir des options **Plus** de l’éditeur de contenu, vous pouvez effectuer les actions suivantes :
+À partir des options **Plus** de l&#39;éditeur de contenu, vous pouvez effectuer les actions suivantes :
 
 ![](assets/more-options-1.png)
 
-* **Réinitialiser le modèle** : sélectionnez cette option pour vider la zone de travail du concepteur d’e-mail visuel et redémarrer la création de contenu.
+* **Réinitialiser le modèle** : effectuez ce Select pour vider la zone de travail du concepteur visuel d’e-mail et redémarrer la création de contenu.
 
 * **Modifier votre conception** : revenez à la page _Concevoir votre modèle_. À partir de là, vous pouvez effectuer n’importe quelle action comme indiqué dans la section [Concevoir votre modèle](#design-your-template).
 
-* **Exporter HTML** : téléchargez le contenu de la zone de travail visuelle sur votre système local au format HTML présenté sous la forme d’un fichier zip.
+* **Exporter HTML** : téléchargez le contenu de la zone de travail visuelle sur votre système local au format HTML compressé sous la forme d’un fichier zip.
 
 ## Affichage des détails du modèle {#view-template-details}
 
@@ -331,7 +331,7 @@ S’il existe des alertes actives (erreurs/avertissements pour le modèle d’e-
 
 ## Afficher le modèle d’e-mail utilisé par les références {#email-template-used-by-references}
 
-Dans le résumé du modèle d’e-mail, cliquez sur l’onglet **Utilisé par** pour afficher les détails de l’utilisation de ce modèle d’e-mail dans Marketo Engage.
+Dans le résumé du modèle d’e-mail, cliquez sur l’onglet **Utilisé par** pour afficher les détails sur l’utilisation de ce modèle d’e-mail dans Marketo Engage.
 
 ![](assets/email-template-used-by-references-1.png)
 
@@ -341,21 +341,21 @@ Cette action peut être effectuée à partir de :
 
 * Onglet Détails - Cliquez sur **Modifier le modèle d’e-mail**.
 
-Cette action vous conduit à la page _Concevoir votre modèle_ ou à la page de l’éditeur de contenu visuel en fonction du dernier statut enregistré du modèle d’e-mail. À partir de là, vous pouvez modifier le contenu de votre modèle d’e-mail selon vos besoins. Voir Création de modèles d’e-mail pour plus d’informations sur les options de modification.
+Cette action vous mène à la page _Concevoir votre modèle_ ou à la page de l’éditeur de contenu visuel en fonction du dernier statut enregistré du modèle d’e-mail. À partir de là, vous pouvez modifier le contenu de votre modèle d’e-mail selon vos besoins. Voir Création de modèles d’e-mail pour plus d’informations sur les options de modification.
 
 ## Dupliquer les modèles d’e-mail {#duplicate-email-templates}
 
 Il existe deux manières de dupliquer un modèle d’e-mail :
 
-* Dans les détails du modèle d’e-mail sur la droite, cliquez sur **Plus** et sélectionnez **Dupliquer**.
+* Dans les détails du modèle d&#39;e-mail sur la droite, cliquez sur **Plus** et sélectionnez **Dupliquer**.
 
   ![](assets/duplicate-email-templates-1.png)
 
-* Sur la page de liste _Modèles d’e-mail_, cliquez sur l’icône Plus d’actions (points de suspension) du modèle d’e-mail souhaité, puis sélectionnez **Dupliquer**.
+* Dans la page de liste _Modèles d’e-mail_, cliquez sur l’icône Plus d’actions (trois points) du modèle d’e-mail souhaité et sélectionnez **Dupliquer**.
 
 Dans la boîte de dialogue, saisissez un nom unique et une description facultative. Cliquez sur **Dupliquer** lorsque vous avez terminé.
 
-Le modèle d’e-mail dupliqué apparaît alors dans la page de liste _Modèles d’e-mail_.
+Le modèle d’e-mail dupliqué apparaît ensuite dans la page de liste _Modèles d’e-mail_.
 
 ## Supprimer les modèles d’e-mail {#delete-email-templates}
 
@@ -365,11 +365,11 @@ Vous pouvez supprimer un modèle d’e-mail de deux façons.
 >
 >La suppression d’un modèle d’e-mail est irréversible.
 
-* Dans les détails du modèle d’e-mail sur la droite, cliquez sur **Plus** et sélectionnez **Supprimer**.
+* Dans les détails du modèle d&#39;e-mail sur la droite, cliquez sur **Plus** et sélectionnez **Supprimer**.
 
   ![](assets/delete-email-templates-1.png)
 
-* Sur la page de liste _Modèles d’e-mail_, cliquez sur l’icône Plus d’actions (points de suspension) du modèle d’e-mail souhaité, puis choisissez **Supprimer**.
+* Dans la page de liste _Modèles d’e-mail_, cliquez sur l’icône Plus d’actions (trois points) du modèle d’e-mail souhaité et choisissez **Supprimer**.
 
 ## Actions en masse {#bulk-actions}
 

@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '77'
-ht-degree: 28%
+source-wordcount: '74'
+ht-degree: 29%
 ---
 # Mon compte a été verrouillé. Que dois-je faire ? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Si vous avez dépassé le nombre de tentatives de connexion, vous serez exclu de votre compte. Contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support#) pour obtenir de l’aide afin de le déverrouiller.
+Si vous avez dépassé le nombre de tentatives de connexion, vous serez exclu de votre compte. Veuillez contacter [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/#) pour obtenir de l’aide afin de le déverrouiller.

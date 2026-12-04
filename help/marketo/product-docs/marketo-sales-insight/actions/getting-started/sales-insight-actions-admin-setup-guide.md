@@ -14,20 +14,20 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '669'
-ht-degree: 4%
+source-wordcount: '666'
+ht-degree: 3%
 ---
 # Guide de configuration administrateur pour Sales Insight Actions {#sales-insight-actions-admin-setup-guide}
 
 >[!NOTE]
 >
->Marketo Sales Insight Actions est une application web qui s’intègre exclusivement au CRM Salesforce via le package [Marketo Sales Insight](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}. Il est parfois appelé « Ventes Marketo » ou simplement « Actions ».
+>Marketo Sales Insight Actions est une application web qui s’intègre exclusivement au CRM Salesforce via le [package Marketo Sales Insight](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/installation/install-marketo-sales-insight-package-in-salesforce-appexchange.md){target="_blank"}. Il est parfois appelé « Ventes Marketo » ou simplement « Actions ».
 
 >[!PREREQUISITES]
 >
->* Vérifiez auprès de l’équipe du compte Adobe (votre gestionnaire de compte) que les actions MSI ont été activées pour votre compte Marketo Engage (si vous ne disposez pas d’un gestionnaire de compte, contactez [l’assistance Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}).
+>* Vérifiez auprès de l’équipe du compte Adobe (votre gestionnaire de compte) que les actions MSI ont été activées pour votre compte Marketo Engage (si vous ne disposez pas d’un gestionnaire de compte, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}).
 >* La synchronisation Marketo/Salesforce doit être configurée.
 
 <table>
@@ -40,7 +40,7 @@ ht-degree: 4%
   <td>Configurer un compte commercial Marketo</td>
  </tr>
  <tr>
-  <td>Administrateur Marketo ou administrateur <br/>[!DNL Salesforce]</td>
+  <td>Administrateur Marketo ou <br/>[!DNL Salesforce] administrateur</td>
   <td>Connecter le compte commercial Marketo à [!DNL Salesforce]</td>
  </tr>
  <tr>
@@ -75,7 +75,7 @@ ht-degree: 4%
    >
    >Si vous ne voyez pas d’ID client et de secret client sur la carte Informations d’intégration , activez votre instance Actions en invitant le premier utilisateur ; l’ID client et le secret client s’affichent alors.
 
-1. Cliquez sur **Ventes Insight**, puis sur **Configuration des actions**. Dans une liste d’administrateurs Marketo à inviter, sélectionnez-en un, puis cliquez sur **Envoyer l’invitation**.
+1. Cliquez sur **Insight des ventes**, puis sur **Configuration des actions**. Select dans une liste d’administrateurs Marketo à inviter, puis cliquez sur **Envoyer l’invitation**.
 
    ![](assets/msi-actions-admin-guide-2.png)
 
@@ -83,7 +83,7 @@ L’utilisateur recevra un e-mail contenant les étapes à suivre pour accéder 
 
 >[!NOTE]
 >
->Les utilisateurs supplémentaires ne seront pas ajoutés via Marketo, mais via la page Gestion des utilisateurs de compte de vente. [Cliquez ici](/help/marketo/product-docs/marketo-sales-connect/admin/invite-users.md){target="_blank"} pour en savoir plus sur l’ajout d’utilisateurs supplémentaires.
+>Les utilisateurs supplémentaires ne seront pas ajoutés via Marketo, mais via la page Gestion des utilisateurs de compte de vente. [Cliquez ici](/help/marketo/product-docs/marketo-sales-connect/admin/invite-users.md){target="_blank"} pour en savoir plus sur l&#39;ajout d&#39;utilisateurs supplémentaires.
 
 ## Connecter le compte commercial Marketo à [!DNL Salesforce] {#connect-marketo-sales-account-to-salesforce}
 
@@ -95,7 +95,7 @@ L’utilisateur recevra un e-mail contenant les étapes à suivre pour accéder 
 
    ![](assets/msi-actions-admin-guide-4.png)
 
-1. Dans l’onglet [!UICONTROL Connexions et personnalisations], cliquez sur **[!UICONTROL Se connecter]**.
+1. Dans l’onglet [!UICONTROL Connexions et personnalisations], cliquez sur **[!UICONTROL Connexion]**.
 
    ![](assets/msi-actions-admin-guide-5.png)
 
@@ -125,7 +125,7 @@ Si vous êtes déjà connecté à Salesforce, vous serez connecté. Si ce n&#39;
 
 ## Lancer la synchronisation des données {#initiate-data-sync}
 
-La synchronisation des champs d’unification des données pour les actions de Sales Insight permet au système d’extraire des informations sur la personne de votre base de données Marketo Engage vers votre base de données d’actions de Sales Insight, en maintenant vos données de personnel à jour et en s’assurant que les activités sont consignées dans les bons enregistrements dans Marketo et [!DNL Salesforce].
+La synchronisation des champs d&#39;unification des données pour les actions de Sales Insight permet au système d&#39;extraire des informations sur la personne de votre base de données Marketo Engage vers votre base de données de Sales Insight Actions, en maintenant vos données de personnes à jour et en s&#39;assurant que les activités sont consignées dans les bons enregistrements sur Marketo et [!DNL Salesforce].
 
 >[!CAUTION]
 >
@@ -135,11 +135,11 @@ La synchronisation des champs d’unification des données pour les actions de S
 
    ![](assets/msi-actions-admin-guide-10.png)
 
-1. Cliquez sur **[!UICONTROL Ventes Insight]**.
+1. Cliquez sur **[!UICONTROL Insight des ventes]**.
 
    ![](assets/msi-actions-admin-guide-11.png)
 
-1. Cliquez sur l’onglet **[!UICONTROL Configuration des actions]**. Dans la carte Synchronisation du champ d’action , cliquez sur **[!UICONTROL Synchronisation]**.
+1. Cliquez sur l&#39;onglet **[!UICONTROL Configuration des actions]**. Dans la carte Synchronisation du champ d’action , cliquez sur **[!UICONTROL Synchroniser]**.
 
    ![](assets/msi-actions-admin-guide-12.png)
 
@@ -151,7 +151,7 @@ La synchronisation des champs d’unification des données pour les actions de S
 
    >[!NOTE]
    >
-   >Pour en savoir plus sur la manière dont les données de personnes et d’activités se synchronisent entre les actions de Sales Insight, Marketo et Salesforce, [cliquez ici](/help/marketo/product-docs/marketo-sales-insight/actions/admin/sync-sales-action-data-with-marketo-and-salesforce.md){target="_blank"}.
+   >Pour en savoir plus sur la manière dont les données de personnes et d&#39;activités sont synchronisées entre les actions de Sales Insight, Marketo et Salesforce, [cliquez ici](/help/marketo/product-docs/marketo-sales-insight/actions/admin/sync-sales-action-data-with-marketo-and-salesforce.md){target="_blank"}.
 
 ## Inviter des utilisateurs individuels à participer à des actions MSI {#invite-individual-users-to-msi-actions}
 
@@ -167,7 +167,7 @@ La synchronisation des champs d’unification des données pour les actions de S
 
    ![](assets/msi-actions-admin-guide-16.png)
 
-1. Saisissez la ou les adresses e-mail et cliquez sur **[!UICONTROL Inviter]**.
+1. Saisissez les adresses e-mail et cliquez sur **[!UICONTROL Inviter]**.
 
    ![](assets/msi-actions-admin-guide-17.png)
 

@@ -27,18 +27,16 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 246
-ht-degree: 5%
-
+source-wordcount: '243'
+ht-degree: 2%
 ---
-
 # Créer une segmentation {#create-a-segmentation}
 
 La segmentation vous permet de regrouper des personnes en profils distincts pour le compte rendu des performances et le contenu dynamique. Voici comment les créer.
 
-1. Accédez à votre **[!UICONTROL Base de données]**.
+1. Accédez à votre **[!UICONTROL base de données]**.
 
    ![](assets/create-a-segmentation-1.png)
 
@@ -50,7 +48,7 @@ La segmentation vous permet de regrouper des personnes en profils distincts pour
    >
    >Vous pouvez créer jusqu’à 20 segments.
 
-1. Saisissez un **[!UICONTROL Nom]**, cliquez sur **[!UICONTROL Ajouter un segment]** et attribuez-lui un nom.
+1. Saisissez un **[!UICONTROL Nom]**, cliquez sur **[!UICONTROL Ajouter un segment]** et donnez-lui un nom.
 
    ![](assets/create-a-segmentation-3.png)
 
@@ -66,15 +64,15 @@ La segmentation vous permet de regrouper des personnes en profils distincts pour
    >
    >Le nombre total de segments que vous pouvez créer dans une segmentation dépend du nombre et du type de filtres utilisés, ainsi que de la complexité de la logique de vos segments. Bien que vous puissiez créer jusqu’à 100 segments à l’aide de champs standard, l’utilisation d’autres types de filtres peut augmenter la complexité et votre segmentation peut échouer à approuver. Voici quelques exemples : champs personnalisés, membre de la liste, champs du propriétaire du prospect et étapes de chiffre d’affaires.
    >
-   >Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez l’assistance de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/).
 
-1. Faites glisser et déposez les segments pour modifier leur ordre. Une fois que vous avez terminé, cliquez sur **[!UICONTROL Créer]**.
+1. Faites glisser et déposez les segments pour modifier leur ordre. Une fois terminé, cliquez sur **[!UICONTROL Créer]**.
 
    ![](assets/create-a-segmentation-5.png)
 
    >[!NOTE]
    >
-   >Une personne est éligible pour le premier segment correspondant dans l’[ordre](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md) défini.
+   >Une personne sera éligible pour le premier segment correspondant dans la [commande](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md) définie.
 
    >[!NOTE]
    >
@@ -84,4 +82,4 @@ La segmentation vous permet de regrouper des personnes en profils distincts pour
 
    >[!MORELIKETHIS]
    >
-   >[Définir des règles de segment](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)
+   >[Définir Des Règles De Segment](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/define-segment-rules.md)

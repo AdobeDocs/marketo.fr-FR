@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '416'
-ht-degree: 3%
+source-wordcount: '413'
+ht-degree: 2%
 ---
 # Page [!DNL Sales Insight] pour les administrateurs Marketo {#sales-insight-page-for-marketo-admins}
 
@@ -45,8 +45,8 @@ Ces informations d’identification sont utilisées pour connecter votre compte 
 
 ## Paramètres de score de la personne {#person-score-settings}
 
-* **[!UICONTROL Étoiles]** : les étoiles représentent le score total des prospects par rapport aux autres prospects.
-* **[!UICONTROL Flames]** : les flammes représentent l’urgence - jusqu’à quel point le score d’un prospect a changé récemment.
+* **[!UICONTROL Étoiles]** : les étoiles représentent le score total du prospect par rapport aux autres prospects.
+* **[!UICONTROL Flammes]** : les flammes représentent l’urgence, c’est-à-dire l’évolution récente du score d’un prospect.
 
 Par défaut, [!DNL Marketo Sales Insight] utilise le champ Score du lead pour calculer les étoiles et les flammes. Mais si vous souhaitez sélectionner un autre champ, procédez comme suit :
 
@@ -58,11 +58,11 @@ Par défaut, [!DNL Marketo Sales Insight] utilise le champ Score du lead pour ca
 
    ![](assets/five.png)
 
-1. Sélectionnez le champ à utiliser pour les étoiles.
+1. Select le champ que vous souhaitez utiliser pour les étoiles.
 
    ![](assets/six.png)
 
-1. Sélectionnez le champ à utiliser pour les flammes.
+1. Select le champ que vous souhaitez utiliser pour les flammes.
 
    ![](assets/seven.png)
 
@@ -72,36 +72,36 @@ Par défaut, [!DNL Marketo Sales Insight] utilise le champ Score du lead pour ca
 
    >[!TIP]
    >
-   >Si vous ne disposez pas déjà de vos champs de score personnalisés, voici comment les [créer](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md).
+   >Si vous ne disposez pas déjà de vos champs de score personnalisés, voici comment [les créer](/help/marketo/product-docs/administration/field-management/create-a-custom-field-in-marketo.md).
 
    >[!MORELIKETHIS]
    >
-   >[Étoiles et flammes &#x200B;](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/features/stars-and-flames/customize-stars-and-flames.md)
+   >[Étoiles et flammes](/help/marketo/product-docs/marketo-sales-insight/msi-for-salesforce/features/stars-and-flames/customize-stars-and-flames.md)
 
 ## Paramètres {#settings}
 
 ![](assets/nine.png)
 
-**Paramètres de désabonnement :**
+**Paramètres De Désabonnement :**
 
 Vous pouvez choisir parmi les paramètres de désabonnement suivants pour [!UICONTROL Aucun modèle], [!UICONTROL E-mails standard] et [!UICONTROL E-mails opérationnels]
 
-* [!UICONTROL Respecter le paramètre de désabonnement]
-* [!UICONTROL Respectez les paramètres de désabonnement lorsque plus d’un destinataire]
-* [!UICONTROL Respectez les paramètres de désabonnement lorsque plus de 5 destinataires]
+* [!UICONTROL Paramètre Respecter Le Désabonnement]
+* [!UICONTROL Respecter les paramètres de désabonnement lorsque plus d&#39;un destinataire]
+* [!UICONTROL Respecter les paramètres de désabonnement lorsque plus de 5 destinataires]
 * [!UICONTROL Ignorer les paramètres de désabonnement]
 
-**Activer la possibilité de verrouiller des modèles :**
+**Activer la possibilité de verrouiller les modèles :**
 
-Lorsque cette option est activée, les utilisateurs MSI ne peuvent pas modifier les modèles lors de l&#39;envoi d&#39;e-mails depuis [!DNL Salesforce]
+Lorsqu&#39;ils sont activés, les utilisateurs MSI ne pourront pas modifier les modèles lors de l&#39;envoi d&#39;e-mails provenant de [!DNL Salesforce]
 
 **Activer le flux RSS :**
 
-Lorsque cette option est activée, les utilisateurs MSI peuvent afficher leur flux de leads dans un flux RSS (en plus du flux de leads dans [!DNL Salesforce]). Le flux RSS ne peut fonctionner que si la fonction « [!UICONTROL Expiration du jeton] » est désactivée.
+Lorsqu&#39;ils sont activés, les utilisateurs de MSI peuvent afficher leur flux de leads dans un flux RSS (en plus du flux de leads dans [!DNL Salesforce]). Le flux RSS ne peut fonctionner que si la fonction « [!UICONTROL Expiration du jeton] » est désactivée.
 
-**Expiration du jeton :**
+**Expiration Du Jeton :**
 
-L’expiration des jetons est contrôlée dans le Gestionnaire de fonctionnalités. Pour l’activer/désactiver, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support). Lorsqu’ils sont activés, tous les jetons Marketo expirent dans les 10 minutes. Lorsqu’ils sont désactivés, les jetons Marketo n’expirent pas.
+L’expiration des jetons est contrôlée dans le Gestionnaire de fonctionnalités. Pour l’activer/désactiver, contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/support/v2/). Lorsqu’ils sont activés, tous les jetons Marketo expirent dans les 10 minutes. Lorsqu’ils sont désactivés, les jetons Marketo n’expirent pas.
 
 Les jetons générés avant l’activation de l’expiration des jetons ne disposeront pas d’un délai d’expiration en fonction duquel effectuer une validation, ils n’expireront donc pas même si la fonctionnalité est actuellement activée.
 

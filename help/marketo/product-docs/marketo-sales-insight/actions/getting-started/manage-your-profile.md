@@ -4,10 +4,10 @@ title: Gérer votre profil
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 8%
+source-wordcount: '276'
+ht-degree: 5%
 ---
 # Gérer votre profil {#manage-your-profile}
 
@@ -21,13 +21,13 @@ Voici où vous pouvez mettre à jour votre nom et/ou votre mot de passe.
 
    ![](assets/manage-your-profile-1.png)
 
-1. Votre page Mon profil s’ouvre par défaut. Pour mettre à jour votre nom, saisissez simplement les modifications, puis cliquez sur **Enregistrer**.
+1. Votre page Mon profil s’ouvre par défaut. Pour mettre à jour votre nom, saisissez simplement les modifications et cliquez sur **Enregistrer**.
 
    ![](assets/manage-your-profile-2.png)
 
 >[!NOTE]
 >
->Votre adresse e-mail est définie pour affichage uniquement. Si vous avez besoin de modifier ce paramètre, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Votre adresse e-mail est définie pour affichage uniquement. Si vous avez besoin que cela soit également modifié, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/).
 
 Vous pouvez également modifier votre mot de passe dans cette section. Les étapes sont décrites dans ce document.
 
@@ -53,15 +53,15 @@ Voici comment modifier la langue, les paramètres régionaux et/ou le fuseau hor
 
    ![](assets/manage-your-profile-4.png)
 
-1. Pour modifier la langue, cliquez sur le menu déroulant **Langue** et effectuez votre choix.
+1. Pour changer de langue, cliquez sur le menu déroulant **Langue** et faites votre choix.
 
    ![](assets/manage-your-profile-5.png)
 
-1. Le paramètre régional fait ici référence à la région dans laquelle cette langue est parlée. L’une d’elles sera choisie par défaut lorsque vous changerez de langue, mais pour la modifier manuellement, cliquez sur le menu déroulant **Paramètres régionaux** et effectuez votre choix.
+1. Le paramètre régional fait ici référence à la région dans laquelle cette langue est parlée. L&#39;un d&#39;eux sera choisi par défaut lorsque vous changez de langue, mais pour le modifier manuellement, cliquez sur le menu déroulant **Paramètres régionaux** et faites votre choix.
 
    ![](assets/manage-your-profile-6.png)
 
-1. Cliquez sur le menu déroulant **Votre fuseau horaire** et effectuez votre choix.
+1. Cliquez sur le menu déroulant **Votre fuseau horaire** et faites votre choix.
 
    ![](assets/manage-your-profile-7.png)
 

@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 8%
+source-wordcount: '200'
+ht-degree: 5%
 ---
 # Déclenchement basé sur les modifications d’objets personnalisés {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 8%
 >
 >* Comme déclencheur, pas comme filtre
 >
->Contactez l’assistance Marketo [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support) pour activer les déclencheurs de changement d’objet personnalisé.
+>Contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/) pour activer les déclencheurs de changement d’objet personnalisé.
 
 Dans la liste dynamique d’une campagne dynamique, vous pouvez déclencher une action de flux lorsqu’un objet personnalisé est ajouté à une personne ou à une entreprise. Vous pouvez également créer une liste dynamique qui utilise une _modification_ dans un objet personnalisé comme déclencheur. Par exemple, utilisez-le pour envoyer un e-mail lorsqu’un nom de cours est mis à jour.
 
@@ -56,7 +56,7 @@ Dans la liste dynamique d’une campagne dynamique, vous pouvez déclencher une 
 
    ![](assets/trigger-off-custom-object-changes-3.png)
 
-1. Sélectionnez l’attribut [!UICONTROL trigger].
+1. Select de l’attribut [!UICONTROL trigger].
 
    ![](assets/trigger-off-custom-object-changes-4.png)
 
@@ -71,4 +71,4 @@ Dans la liste dynamique d’une campagne dynamique, vous pouvez déclencher une 
    >[!NOTE]
    >
    >* [Créer une liste dynamique](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/creating-a-smart-list/create-a-smart-list.md)
-   >* [Présentation des objets personnalisés Marketo](/help/marketo/product-docs/administration/marketo-custom-objects/understanding-marketo-custom-objects.md)
+   >* [Présentation Des Objets Personnalisés Marketo](/help/marketo/product-docs/administration/marketo-custom-objects/understanding-marketo-custom-objects.md)

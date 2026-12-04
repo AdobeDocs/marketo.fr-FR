@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 403
-ht-degree: 3%
-
+source-wordcount: '400'
+ht-degree: 1%
 ---
-
 # Définir des règles de segmentation {#define-segment-rules}
 
 La définition de règles de segment permet de classer les utilisateurs en différents groupes s’excluant mutuellement.
@@ -36,11 +34,11 @@ La définition de règles de segment permet de classer les utilisateurs en diff�
 >
 >[Créer une segmentation](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md)
 
-1. Accédez à la **[!UICONTROL Base de données]**.
+1. Accédez à la **[!UICONTROL base de données]**.
 
    ![](assets/image2017-3-28-14-3a7-3a42.png)
 
-1. Sélectionnez **[!UICONTROL Segmentations]** dans l’arborescence, puis cliquez sur un **Segment** particulier.
+1. Select **[!UICONTROL Segmentations]** de l’arborescence, puis cliquez sur un **segment** particulier.
 
    ![](assets/image2017-3-28-14-3a11-3a15.png)
 
@@ -68,7 +66,7 @@ La définition de règles de segment permet de classer les utilisateurs en diff�
 
    ![](assets/image2017-3-28-14-3a20-3a15.png)
 
-1. Accédez à **[!UICONTROL Actions de segmentation]**. Cliquez sur **[!UICONTROL Approuver]**.
+1. Accédez à **[!UICONTROL Actions de segmentation]**. Cliquez Sur **[!UICONTROL Approuver]**.
 
    ![](assets/image2014-9-15-11-3a36-3a7.png)
 
@@ -76,7 +74,7 @@ La définition de règles de segment permet de classer les utilisateurs en diff�
    >
    >Le nombre total de segments que vous pouvez créer dans une segmentation dépend du nombre et du type de filtres utilisés, ainsi que de la complexité de la logique de vos segments. Bien que vous puissiez créer jusqu’à 100 segments à l’aide de champs standard, l’utilisation d’autres types de filtres peut augmenter la complexité et votre segmentation peut échouer à approuver. Voici quelques exemples : champs personnalisés, membre de la liste, champs du propriétaire du prospect et étapes de chiffre d’affaires.
    >
-   >Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez l’assistance de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/).
 
 1. Consultez le tableau de bord pour obtenir un aperçu rapide de vos segments dans un graphique en secteurs, ainsi que des règles appliquées.
 
@@ -86,11 +84,11 @@ Bon travail ! Ces segments seront utiles dans de nombreux endroits de Marketo.
 
 >[!NOTE]
 >
->Une personne peut être éligible à différents segments, mais appartient finalement à un seul segment, en fonction de l’ordre de priorité [&#x200B; des segments](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
+>Une personne peut se qualifier pour différents segments, mais appartient finalement à un seul segment qui dépend de l’ordre de priorité [des segments](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/segmentation-order-priority.md).
 
 >[!NOTE]
 >
->L’écran [!UICONTROL Personnes (brouillon)] affiche toutes les personnes qui remplissent les critères pour être membre et n’est pas toujours la liste finale des personnes. Approuvez votre segment pour afficher la liste finale.
+>L’écran [!UICONTROL Personnes (brouillon)] affiche toutes les personnes qui remplissent les critères pour être membres et n’est pas toujours la liste finale des personnes. Approuvez votre segment pour afficher la liste finale.
 
 >[!MORELIKETHIS]
 >

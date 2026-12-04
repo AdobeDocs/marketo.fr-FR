@@ -13,16 +13,14 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
-Les utilisateurs et les utilisatrices Demandbase peuvent utiliser les attributs de personne Demandbase pour le ciblage du dialogue, le branding conditionnel et la transmission personnalisée dans Dynamic Chat.
+Les personnes qui utilisent Demandbase peuvent utiliser les attributs de personne Demandbase pour le ciblage des dialogues, le branding conditionnel, ainsi que le routage personnalisé dans Dynamic Chat.
 
 ## Accès à la clé API pour Dynamic Chat {#access-the-api-key-for-dynamic-chat}
 
@@ -36,19 +34,19 @@ Les étapes ci-dessous doivent être effectuées _dans votre compte Demandbase_.
 
 1. Cliquez sur le bouton **+ Créer**.
 
-1. Dans le menu déroulant _Nom de l’intégration_, sélectionnez **Adobe Dynamic Chat**.
+1. Dans la liste déroulante _Nom de l’intégration_, sélectionnez **Adobe Dynamic Chat**.
 
-1. Sélectionnez le bouton radio **Côté serveur**.
+1. Select du bouton radio **Côté serveur**.
 
 1. Cliquez sur **Créer**.
 
 1. À l’aide de l’icône _copy_, copiez la chaîne du jeton API au bas de la page.
 
-1. Envoyez un ticket avec la [prise en charge de &#x200B;](https://nation.marketo.com/t5/support/ct-p/Support) et fournissez la chaîne de jeton API pour activer l’intégration Demandbase.
+1. Envoyez un ticket avec la [prise en charge de Marketo](https://experienceleague.adobe.com/support/v2/) et fournissez la chaîne de jeton API pour activer l’intégration Demandbase.
 
 >[!NOTE]
 >
->Pour plus d&#39;informations, consultez [Configuration de Demandbase pour envoyer des données à une intégration (connecteur de compte)](https://support.demandbase.com/hc/en-us/articles/360057169531-Set-Up-Demandbase-to-Send-Data-to-an-Integration-Account-Connector){target="_blank"} sur le site d&#39;aide Demandbase.
+>Pour plus d&#39;informations, voir [Configurer Demandbase pour envoyer des données à une intégration (connecteur de compte)](https://support.demandbase.com/hc/en-us/articles/360057169531-Set-Up-Demandbase-to-Send-Data-to-an-Integration-Account-Connector){target="_blank"} sur le site d&#39;aide Demandbase.
 
 ## Fonctionnalités d’intégration {#integration-features}
 

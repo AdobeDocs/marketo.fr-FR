@@ -23,16 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 1391
-ht-degree: 1%
-
+source-wordcount: '1388'
+ht-degree: 0%
 ---
+# [!UICONTROL FAQ sur les informations de performance] {#performance-insights-faq}
 
-# [!UICONTROL FAQ sur Performance Insights] {#performance-insights-faq}
-
-## Quelle est la définition du terme « succès » dans l’onglet [!UICONTROL Engagement] ? {#what-is-the-definition-of-success-in-the-engagement-tab}
+## Quelle est la définition de « succès » dans l’onglet [!UICONTROL Engagement] ? {#what-is-the-definition-of-success-in-the-engagement-tab}
 
 La réussite est une mesure d’interaction significative dans Marketo. L&#39;objectif d&#39;un programme est de créer une interaction significative avec la personne ou le prospect. La réussite est marquée lorsqu’une personne atteint le statut qui permet d’atteindre cet objectif. Il peut s’agir de participer à un webinaire, de cliquer sur un lien dans un e-mail ou de remplir un formulaire web. Le succès varie en fonction du canal du programme.
 
@@ -58,7 +56,7 @@ Vous pouvez contrôler la visibilité de vos programmes en définissant le compo
 
 >[!NOTE]
 >
->En savoir plus sur la définition du comportement des analyses [ici](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/edit-analytics-behavior-settings.md).
+>En savoir plus sur la définition du comportement d’analyse [ici](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/edit-analytics-behavior-settings.md).
 
 ## J’exécute une campagne multicanal pour le lancement d’un nouveau produit. Comment puis-je afficher les performances de cette campagne sur tous les canaux en un seul endroit ? {#i-am-running-a-multi-channel-campaign-for-a-new-product-launch-how-can-i-view-the-performance-for-this-campaign-across-all-the-different-channels-in-one-place}
 
@@ -78,11 +76,11 @@ Vous pouvez également manquer des opportunités en raison de l’absence du co�
 
 1. Inclusif - Cette option garantit que le programme est disponible dans MPI, que vous ayez inclus ou non un coût de période.
 
-1. [Opérationnel](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/best-practice-how-to-organize-your-programs.md#operational-programs) - Cette option fait en sorte que le programme n’apparaît pas dans l’indicateur de performance clé.
+1. [Opérationnel](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/best-practice-how-to-organize-your-programs.md#operational-programs) - Avec cette option, le programme ne s’affiche pas dans MPI.
 
 >[!NOTE]
 >
->Le coût de la période **a** doit être configuré pour le compte rendu des performances Succès et Nouveaux noms dans le tableau de bord de l&#39;engagement. Ce tableau de bord utilise les données de coût de la période pour agréger les succès et les nouveaux noms. Si le coût de la période n’est pas configuré, le tableau de bord de l’engagement ne s’affiche pas correctement, quels que soient les paramètres de comportement Analytics ci-dessus.
+>Le coût de la période **a** à configurer pour la création de rapports de succès et de nouveaux noms dans le tableau de bord de l’engagement. Ce tableau de bord utilise les données de coût de la période pour agréger les succès et les nouveaux noms. Si le coût de la période n’est pas configuré, le tableau de bord de l’engagement ne s’affiche pas correctement, quels que soient les paramètres de comportement Analytics ci-dessus.
 
 ## Pourquoi suis-je en train de rater des opportunités dans MPI ? {#why-am-i-missing-some-opportunities-in-mpi}
 
@@ -101,7 +99,7 @@ Les champs personnalisés, le type d’opportunité et les filtres ABM sont tous
 
 ## Je souhaite utiliser un champ d’opportunité Salesforce personnalisé pour le compte rendu des performances au lieu du champ montant de l’opportunité Salesforce standard. Est-ce que MPI me le permettra? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Oui. La prise en charge de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support) peut remapper le champ Montant de l’opportunité de Marketo vers un champ d’opportunité Salesforce personnalisé tant que le type de champ est devise. Comme MPI pointe vers le champ Montant de l’opportunité Marketo , MPI peut utiliser les données du champ Salesforce personnalisé remappé.
+Oui. [L’assistance Marketo](https://experienceleague.adobe.com/support/v2/) peut remapper le champ Montant de l’opportunité de Marketo vers un champ d’opportunité Salesforce personnalisé tant que le type de champ est devise. Comme MPI pointe vers le champ Montant de l’opportunité Marketo , MPI peut utiliser les données du champ Salesforce personnalisé remappé.
 
 >[!NOTE]
 >
@@ -123,7 +121,7 @@ Oui. MPI s&#39;intègre à [Marketo TAM](https://docs.marketo.com/display/DOCS/A
 
 ## L’attribution est-elle disponible instantanément lorsque j’achète MPI ? {#is-attribution-instantly-available-when-i-purchase-mpi}
 
-Les fonctionnalités d’attribution de Marketo sont disponibles pour nos clients lorsqu’ils achètent MPI. Toutefois, [une configuration appropriée](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md) est nécessaire pour garantir que les opportunités et les données de programme sont correctement transmises à MPI.
+Les fonctionnalités d’attribution de Marketo sont disponibles pour nos clients lorsqu’ils achètent MPI. Cependant, une configuration [appropriée](/help/marketo/product-docs/reporting/performance-insights/setting-up-performance-insights.md) est requise pour garantir que les opportunités et les données de programme circulent correctement dans MPI.
 
 ## Que dois-je faire pour configurer l’attribution ? {#what-do-i-have-to-do-to-set-up-attribution}
 

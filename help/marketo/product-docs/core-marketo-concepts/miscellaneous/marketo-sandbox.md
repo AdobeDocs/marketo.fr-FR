@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Sandbox Marketo {#marketo-sandbox}
 
 Un sandbox Marketo Engage est une instance supplémentaire utilisée à des fins de test avant son implémentation dans l’environnement de production.
@@ -40,18 +38,18 @@ Un sandbox Marketo ne peut pas être synchronisé avec votre CRM standard s’il
 
 ## Choses à savoir sur les sandbox {#things-to-know-about-sandboxes}
 
-* Si vous souhaitez ajouter des utilisateurs, le processus est identique à [ajout d’utilisateurs en production](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-user.md#add-a-user). Là encore, ils doivent utiliser une adresse e-mail différente s’ils disposent déjà d’un identifiant Marketo.
+* Si vous souhaitez ajouter des utilisateurs, le processus est identique à l’ajout de [utilisateurs en production](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-user.md#add-a-user). Là encore, ils doivent utiliser une adresse e-mail différente s’ils disposent déjà d’un identifiant Marketo.
 * Votre sandbox Marketo sera initialement vide, mais disposera des mêmes fonctionnalités que votre instance de production.
 * Si vous créez un programme dans votre sandbox et souhaitez le déplacer en production, vous pouvez effectuer une [importation de programme](/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/import-a-program.md).
 * Les sandbox sont limités afin que les instances de production ne soient pas affectées négativement par les environnements de test. Vous pouvez envoyer jusqu’à 20 e-mails par exécution de campagne.
 
 >[!CAUTION]
 >
->L’actualisation du sandbox pour la synchronisation de Marketo Dynamics _ou_ Salesforce n’est pas prise en charge pour le moment. Si vous devez actualiser votre sandbox CRM, un nouveau sandbox Marketo est requis. Pour plus d’informations, contactez l’équipe du compte Adobe (votre gestionnaire de compte).
+>L&#39;actualisation du sandbox pour la synchronisation Salesforce de Marketo Dynamics _ou_ n&#39;est pas prise en charge pour le moment. Si vous devez actualiser votre sandbox CRM, un nouveau sandbox Marketo est requis. Pour plus d’informations, contactez l’équipe du compte Adobe (votre gestionnaire de compte).
 
 ## Copie d’instance {#instance-copy}
 
-Vous pouvez envoyer un dossier d’assistance demandant une copie d’instance unique pour remplir votre sandbox. Cependant, la copie d’instance ne transportera pas _tout_. Pour plus d’informations, contactez l’assistance technique de [&#128279;](https://nation.marketo.com/t5/Support/ct-p/Support).
+Vous pouvez envoyer un dossier d’assistance demandant une copie d’instance unique pour remplir votre sandbox. Cependant, la copie de l’instance ne transportera pas _tout_. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/) pour plus d’informations.
 
 >[!NOTE]
 >
