@@ -101,7 +101,7 @@ Lorsqu&#39;ils sont activés, les utilisateurs de MSI peuvent afficher leur flux
 
 **Expiration Du Jeton :**
 
-L’expiration des jetons est contrôlée dans le Gestionnaire de fonctionnalités. Pour l’activer/désactiver, contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/support/v2/). Lorsqu’ils sont activés, tous les jetons Marketo expirent dans les 10 minutes. Lorsqu’ils sont désactivés, les jetons Marketo n’expirent pas.
+L’expiration des jetons est contrôlée dans le Gestionnaire de fonctionnalités. Pour l’activer/désactiver, contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr). Lorsqu’ils sont activés, tous les jetons Marketo expirent dans les 10 minutes. Lorsqu’ils sont désactivés, les jetons Marketo n’expirent pas.
 
 Les jetons générés avant l’activation de l’expiration des jetons ne disposeront pas d’un délai d’expiration en fonction duquel effectuer une validation, ils n’expireront donc pas même si la fonctionnalité est actuellement activée.
 

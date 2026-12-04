@@ -79,7 +79,7 @@ SSO est désactivé par défaut. Pour activer SAML et le configurer, procédez c
 
    >[!NOTE]
    >
-   >Si vous ne voyez pas **[!UICONTROL Authentification unique]** sous **[!UICONTROL Admin]**, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Si vous ne voyez pas **[!UICONTROL Authentification unique]** sous **[!UICONTROL Admin]**, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Dans la section **[!UICONTROL Paramètres SAML]**, cliquez sur **[!UICONTROL Modifier]**.
 

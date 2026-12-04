@@ -17,4 +17,4 @@ ht-degree: 13%
 ---
 # Pourquoi aucun de mes contacts n&#39;est-il envoyé à [!DNL Sales Insight Actions] ? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-insight-actions}
 
-Si aucun contact n&#39;a été envoyé, il est possible que vous ayez une connexion [!DNL Salesforce] non valide. Accédez à vos [[!DNL Salesforce] paramètres](https://toutapp.com/login), déconnectez-vous, puis reconnectez-vous. Donnez-lui environ 20 minutes pour la réinitialiser complètement. S’il est toujours égal à zéro par la suite, [envoyez un dossier](https://experienceleague.adobe.com/support/v2/#) à l’assistance Marketo.
+Si aucun contact n&#39;a été envoyé, il est possible que vous ayez une connexion [!DNL Salesforce] non valide. Accédez à vos [[!DNL Salesforce] paramètres](https://toutapp.com/login), déconnectez-vous, puis reconnectez-vous. Donnez-lui environ 20 minutes pour la réinitialiser complètement. S’il est toujours égal à zéro par la suite, [envoyez un dossier](https://experienceleague.adobe.com/support/v2/?lang=fr#) à l’assistance Marketo.

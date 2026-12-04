@@ -85,7 +85,7 @@ Salesforce utilise le protocole OAuth pour permettre aux utilisateurs des applic
 >* L’utilisateur de la synchronisation Marketo doit être créé dans Salesforce.
 >* Les bloqueurs de fenêtres contextuelles sont désactivés.
 >* L’application connectée est créée et les [!UICONTROL Clé du client] et [!UICONTROL Secret du client] peuvent être utilisés.
->* Contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/en/support) pour activer les fonctionnalités suivantes : activer OAuth pour la synchronisation SFDC, exiger un secret pour le flux de jeton d’actualisation et une clé de BAT pour l’échange de code (PKCE).
+>* Contactez l’assistance technique de [Marketo](https://experienceleague.adobe.com/fr/support) pour activer les fonctionnalités suivantes : activer OAuth pour la synchronisation SFDC, exiger un secret pour le flux de jeton d’actualisation et une clé de BAT pour l’échange de code (PKCE).
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Salesforce utilise le protocole OAuth pour permettre aux utilisateurs des applic
 
    >[!CAUTION]
    >
-   >Si les champs Nom d’utilisateur/Mot de passe/Jeton s’affichent et non un bouton « Se connecter avec Salesforce », votre abonnement Marketo est activé pour l’authentification de base. Reportez-vous à la section [Configuration de Marketo avec une authentification de base](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Une fois que la synchronisation commence à utiliser un ensemble d’informations d’identification, il n’est plus possible de basculer sur les informations d’identification ou l’abonnement Salesforce. Pour qu’Oauth 2.0 soit configuré pour votre authentification Salesforce, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Si les champs Nom d’utilisateur/Mot de passe/Jeton s’affichent et non un bouton « Se connecter avec Salesforce », votre abonnement Marketo est activé pour l’authentification de base. Reportez-vous à la section [Configuration de Marketo avec une authentification de base](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Une fois que la synchronisation commence à utiliser un ensemble d’informations d’identification, il n’est plus possible de basculer sur les informations d’identification ou l’abonnement Salesforce. Pour qu’Oauth 2.0 soit configuré pour votre authentification Salesforce, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Un pop-up s’affiche avec la page de connexion à Salesforce. Saisissez vos informations d’identification « Utilisateur de synchronisation Marketo » et connectez-vous.
 

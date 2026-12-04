@@ -37,4 +37,4 @@ Pour désactiver la synchronisation de [!DNL MS Dynamics], procédez comme suit.
 
    >[!NOTE]
    >
-   >Si vous ne voyez pas de bouton [!UICONTROL Désactiver la synchronisation] dans votre instance, contactez le [support Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Si vous ne voyez pas de bouton [!UICONTROL Désactiver la synchronisation] dans votre instance, contactez le [support Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).

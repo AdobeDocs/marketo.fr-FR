@@ -49,4 +49,4 @@ Découvrez comment ajouter des sous-domaines à vos domaines principaux dans les
 
    >[!NOTE]
    >
-   >Si vous souhaitez ajouter des domaines _principaux_ à votre compte, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Si vous souhaitez ajouter des domaines _principaux_ à votre compte, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).

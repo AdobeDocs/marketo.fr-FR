@@ -44,7 +44,7 @@ ht-degree: 74%
 
 >[!CAUTION]
 >
->La configuration des espaces de travail peut être complexe. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/) pour savoir si elles vous conviennent.
+>La configuration des espaces de travail peut être complexe. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr) pour savoir si elles vous conviennent.
 
 Les espaces de travail sont des zones distinctes de Marketo qui contiennent des ressources marketing telles que des programmes, des pages de destination, des e-mails, etc. Ils peuvent être utilisés par plusieurs personnes. Chaque utilisateur a accès à un ou plusieurs espaces de travail.
 
@@ -136,7 +136,7 @@ Pour déplacer des ressources vers un nouvel espace de travail, placez-les dans 
 
 ## Répartitions de personnes {#person-partitions}
 
-Les répartitions de personnes se comportent comme des bases de données distinctes. Chaque partition possède ses propres personnes qui ne font l’objet d’aucune déduplication ni d’aucun mélange avec d’autres partitions. Si votre cas d’utilisation professionnel nécessite des enregistrements en double avec la même adresse e-mail, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+Les répartitions de personnes se comportent comme des bases de données distinctes. Chaque partition possède ses propres personnes qui ne font l’objet d’aucune déduplication ni d’aucun mélange avec d’autres partitions. Si votre cas d’utilisation professionnel nécessite des enregistrements en double avec la même adresse e-mail, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 Vous pouvez affecter des répartitions de personne aux [espaces de travail](create-a-new-workspace.md) dans les configurations suivantes :
 

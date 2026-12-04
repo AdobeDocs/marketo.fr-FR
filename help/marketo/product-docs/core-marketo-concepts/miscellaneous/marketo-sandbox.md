@@ -49,7 +49,7 @@ Un sandbox Marketo ne peut pas être synchronisé avec votre CRM standard s’il
 
 ## Copie d’instance {#instance-copy}
 
-Vous pouvez envoyer un dossier d’assistance demandant une copie d’instance unique pour remplir votre sandbox. Cependant, la copie de l’instance ne transportera pas _tout_. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/) pour plus d’informations.
+Vous pouvez envoyer un dossier d’assistance demandant une copie d’instance unique pour remplir votre sandbox. Cependant, la copie de l’instance ne transportera pas _tout_. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr) pour plus d’informations.
 
 >[!NOTE]
 >

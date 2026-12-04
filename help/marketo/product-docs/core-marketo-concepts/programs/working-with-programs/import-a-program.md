@@ -63,7 +63,7 @@ Un programme peut être importé d’un abonnement Marketo Engage à un autre. P
    >
    >* L’importation de programme est uniquement disponible pour les utilisateurs dont les rôles disposent de l’autorisation Importer un programme activée. En savoir plus sur la [gestion des rôles utilisateur et des autorisations](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Pour connecter un compte sandbox à votre abonnement actif, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >* Pour connecter un compte sandbox à votre abonnement actif, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Select a Marketo **[!UICONTROL Abonnement]** et programme à importer. Cliquez sur **[!UICONTROL Suivant]**.
 

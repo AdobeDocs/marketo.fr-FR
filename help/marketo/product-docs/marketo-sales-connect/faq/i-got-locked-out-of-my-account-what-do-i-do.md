@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # Mon compte a été verrouillé. Que dois-je faire ? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Si vous avez dépassé le nombre de tentatives de connexion, vous serez exclu de votre compte. Veuillez contacter [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/#) pour obtenir de l’aide afin de le déverrouiller.
+Si vous avez dépassé le nombre de tentatives de connexion, vous serez exclu de votre compte. Veuillez contacter [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr#) pour obtenir de l’aide afin de le déverrouiller.

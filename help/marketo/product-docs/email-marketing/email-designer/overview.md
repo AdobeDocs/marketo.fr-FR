@@ -47,7 +47,7 @@ Email Designer offre une alternative moderne à l&#39;ancien éditeur d&#39;emai
 
 +++Découvrir comment accéder au concepteur d’e-mail
 
-Pour accéder à Email Designer, votre abonnement Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si le vôtre n’a pas encore été migré, contactez l’équipe du compte Adobe (votre gestionnaire de compte) ou l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+Pour accéder à Email Designer, votre abonnement Marketo Engage doit être migré vers [Adobe Identity Management System (IMS)](https://experienceleague.adobe.com/fr/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si le vôtre n’a pas encore été migré, contactez l’équipe du compte Adobe (votre gestionnaire de compte) ou l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 ### Ajouter des utilisateurs et utilisatrices {#add-users}
 

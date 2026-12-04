@@ -34,7 +34,7 @@ Il s’agit de la dernière étape de la synchronisation.
 
 >[!IMPORTANT]
 >
->Si vous effectuez une mise à niveau de l’authentification de base vers [!DNL OAuth], vous devez contacter l’assistance de [Marketo](https://experienceleague.adobe.com/support/v2/) pour obtenir de l’aide sur la mise à jour des paramètres supplémentaires. L’activation de cette fonctionnalité arrête temporairement la synchronisation jusqu’à ce que de nouvelles informations d’identification soient saisies et que la synchronisation soit réactivée. La fonctionnalité peut être désactivée (jusqu’en avril 2022) si vous souhaitez revenir à l’ancien mode d’authentification.
+>Si vous effectuez une mise à niveau de l’authentification de base vers [!DNL OAuth], vous devez contacter l’assistance de [Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr) pour obtenir de l’aide sur la mise à jour des paramètres supplémentaires. L’activation de cette fonctionnalité arrête temporairement la synchronisation jusqu’à ce que de nouvelles informations d’identification soient saisies et que la synchronisation soit réactivée. La fonctionnalité peut être désactivée (jusqu’en avril 2022) si vous souhaitez revenir à l’ancien mode d’authentification.
 
 >[!NOTE]
 >

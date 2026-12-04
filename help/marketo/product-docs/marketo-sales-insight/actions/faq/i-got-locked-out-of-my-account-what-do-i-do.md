@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # Mon compte a été verrouillé. Que dois-je faire ? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Actuellement, la seule façon de déverrouiller votre compte est de contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/#).
+Actuellement, la seule façon de déverrouiller votre compte est de contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr#).

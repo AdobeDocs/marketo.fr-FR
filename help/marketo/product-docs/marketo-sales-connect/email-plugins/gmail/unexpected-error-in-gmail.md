@@ -26,4 +26,4 @@ Si vous recevez une « Erreur inattendue » dans Gmail lorsque vous essayez d’
 
 1. Après la déconnexion, cliquez sur **[!UICONTROL Connexion à Google]**.
 
-   Une fois la reconnexion établie, revenez à Gmail, actualisez la page et réessayez d’envoyer l’e-mail. Si cela ne fonctionne toujours pas, [envoyez un ticket](https://experienceleague.adobe.com/support/v2/) à notre équipe d&#39;assistance.
+   Une fois la reconnexion établie, revenez à Gmail, actualisez la page et réessayez d’envoyer l’e-mail. Si cela ne fonctionne toujours pas, [envoyez un ticket](https://experienceleague.adobe.com/support/v2/?lang=fr) à notre équipe d&#39;assistance.

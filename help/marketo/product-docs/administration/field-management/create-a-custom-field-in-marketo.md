@@ -52,7 +52,7 @@ Découvrez comment créer un champ personnalisé dans Marketo Engage pour stocke
 
    >[!NOTE]
    >
-   >Bien que vous ne puissiez pas sélectionner vous-même l&#39;objet _Société_, vous pouvez en faire la demande en contactant le [support Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Bien que vous ne puissiez pas sélectionner vous-même l&#39;objet _Société_, vous pouvez en faire la demande en contactant le [support Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 1. Choisissez le champ _[!UICONTROL Type]_. Cela modifiera son rendu dans les listes dynamiques et les formulaires dans Marketo.
 

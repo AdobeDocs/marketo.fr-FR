@@ -56,4 +56,4 @@ Désormais, vous pouvez [ajouter des domaines de marque supplémentaires](/help/
 
 >[!NOTE]
 >
->Si vous devez mettre à jour ou supprimer un protocole SSL existant, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>Si vous devez mettre à jour ou supprimer un protocole SSL existant, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.

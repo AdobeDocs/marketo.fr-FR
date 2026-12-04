@@ -85,7 +85,7 @@ Par exemple :
 
 Avertissez votre équipe marketing une fois ce processus terminé.
 
-`4` **Contactez l’[assistance Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} pour commencer le processus d’approvisionnement d’un certificat SSL.**
+`4` **Contactez l’[assistance Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour commencer le processus d’approvisionnement d’un certificat SSL.**
 
 Le traitement peut prendre jusqu’à 3 jours ouvrables.
 
@@ -295,7 +295,7 @@ Il existe deux types d’alignement pour DMARC : l’alignement DKIM et l’al
 
   * Configurer DMARC pour le domaine Return-Path de la marque
 
-* Si vous envoyez un e-mail à partir de Marketo Engage par le biais d’une adresse IP dédiée et que vous n’avez pas encore mis en œuvre le chemin de retour de la marque, ou si vous n’en êtes pas sûr, veuillez ouvrir un ticket auprès de l’[assistance d’Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* Si vous envoyez un e-mail à partir de Marketo Engage par le biais d’une adresse IP dédiée et que vous n’avez pas encore mis en œuvre le chemin de retour de la marque, ou si vous n’en êtes pas sûr, veuillez ouvrir un ticket auprès de l’[assistance d’Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 
 * Si vous envoyez des e-mails à partir de Marketo Engage par le biais d’un pool partagé d’adresses IP, vous pouvez déterminer si vous êtes éligible aux adresses IP de confiance en [appliquant ici](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}. Le chemin de retour personnalisé est proposé gratuitement aux personnes qui envoient des messages depuis des adresses IP de confiance Marketo Engage. Si votre demande est approuvée pour ce programme, contactez l’assistance Adobe pour configurer le chemin de retour de la marque.
 

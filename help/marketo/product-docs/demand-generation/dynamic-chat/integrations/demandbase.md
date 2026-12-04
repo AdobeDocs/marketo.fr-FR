@@ -42,7 +42,7 @@ Les étapes ci-dessous doivent être effectuées _dans votre compte Demandbase_.
 
 1. À l’aide de l’icône _copy_, copiez la chaîne du jeton API au bas de la page.
 
-1. Envoyez un ticket avec la [prise en charge de Marketo](https://experienceleague.adobe.com/support/v2/) et fournissez la chaîne de jeton API pour activer l’intégration Demandbase.
+1. Envoyez un ticket avec la [prise en charge de Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr) et fournissez la chaîne de jeton API pour activer l’intégration Demandbase.
 
 >[!NOTE]
 >

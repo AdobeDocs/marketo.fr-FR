@@ -55,4 +55,4 @@ Pour optimiser la délivrabilité à long terme, les consultants en délivrabili
 
 >[!CAUTION]
 >
->Si vous constatez un grand nombre de bounces ou d&#39;autres problèmes, contactez [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/). Pour obtenir une assistance plus ciblée sur la manière de gérer une base de données propre et d’augmenter l’engagement avec votre programme, vous pouvez faire appel à des consultants en délivrabilité des e-mails de Marketo pour un package de services personnalisés.
+>Si vous constatez un grand nombre de bounces ou d&#39;autres problèmes, contactez [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr). Pour obtenir une assistance plus ciblée sur la manière de gérer une base de données propre et d’augmenter l’engagement avec votre programme, vous pouvez faire appel à des consultants en délivrabilité des e-mails de Marketo pour un package de services personnalisés.

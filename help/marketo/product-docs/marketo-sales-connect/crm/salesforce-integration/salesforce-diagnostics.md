@@ -65,7 +65,7 @@ Une partie de notre intégration [!DNL Salesforce] comprend une page de diagnost
 **Catégorie :** Autre
 **Message :** ne peut pas référencer le prospect converti
 **Ce qui se passe :** Nous essayons de nous connecter à un prospect converti lors de la journalisation de l’activité la plus récente pour les contacts et les prospects. J&#39;en ai aussi vu quelques-unes pour les emplacements.
-**Étapes de dépannage :** signalez toute instance de ce type à notre [équipe d&#39;assistance](https://experienceleague.adobe.com/support/v2/).
+**Étapes de dépannage :** signalez toute instance de ce type à notre [équipe d&#39;assistance](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 <br> 
 

@@ -71,7 +71,7 @@ Une segmentation doit être approuvée avant de pouvoir être utilisée.
 >
 >Le nombre total de segments que vous pouvez créer dans une segmentation dépend du nombre et du type de filtres utilisés, ainsi que de la complexité de la logique de vos segments. Bien que vous puissiez créer jusqu’à 100 segments à l’aide de champs standard, l’utilisation d’autres types de filtres peut augmenter la complexité et votre segmentation peut échouer à approuver. Voici quelques exemples : champs personnalisés, membre de la liste, champs du propriétaire du prospect et étapes de chiffre d’affaires.
 >
->Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+>Si un message d’erreur s’affiche lors de la validation et que vous avez besoin d’aide pour réduire la complexité de votre segmentation, contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 >[!MORELIKETHIS]
 >

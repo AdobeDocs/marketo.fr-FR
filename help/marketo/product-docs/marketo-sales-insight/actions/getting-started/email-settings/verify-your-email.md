@@ -41,4 +41,4 @@ Si votre identité n’est pas vérifiée, procédez comme suit.
 
 >[!NOTE]
 >
->Si vous ne recevez pas l’e-mail de vérification, vérifiez votre dossier de courriers indésirables. S&#39;il n&#39;est pas là, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+>Si vous ne recevez pas l’e-mail de vérification, vérifiez votre dossier de courriers indésirables. S&#39;il n&#39;est pas là, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).

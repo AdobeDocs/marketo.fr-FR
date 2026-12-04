@@ -35,7 +35,7 @@ Voici où vous pouvez mettre à jour votre nom et/ou votre mot de passe.
 
 >[!NOTE]
 >
->Votre adresse e-mail est définie pour affichage uniquement. Si vous avez besoin que cela soit également modifié, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/).
+>Votre adresse e-mail est définie pour affichage uniquement. Si vous avez besoin que cela soit également modifié, veuillez contacter [l&#39;assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr).
 
 Vous pouvez également modifier votre mot de passe dans cette section. Les étapes sont décrites dans ce document.
 

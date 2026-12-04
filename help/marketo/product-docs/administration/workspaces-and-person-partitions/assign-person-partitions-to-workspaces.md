@@ -35,7 +35,7 @@ Suivez les étapes ci-dessous pour modifier les affectations de partition de per
 
 >[!CAUTION]
 >
->Les espaces de travail et les partitions de personne peuvent être complexes. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"} pour obtenir de l’aide sur la configuration.
+>Les espaces de travail et les partitions de personne peuvent être complexes. Contactez [l’assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour obtenir de l’aide sur la configuration.
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 

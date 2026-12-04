@@ -123,16 +123,16 @@ Vous trouverez ci-dessous les messages d’erreur que vous pouvez recevoir, ains
   </tr>
   <tr>
     <td><i>Erreur inattendue lors de la création d'un domaine. Contactez l’assistance pour obtenir de l’aide.</i></td>
-    <td>Une erreur inattendue s’est produite. Rassemblez les journaux et les détails de l'erreur, puis signalez le problème au <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">support de Marketo</a>.</td>
+    <td>Une erreur inattendue s’est produite. Rassemblez les journaux et les détails de l'erreur, puis signalez le problème au <a href="https://experienceleague.adobe.com/support/v2/?lang=fr" target="_blank">support de Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Éléments à noter {#things-to-note}
 
-* **Mappage DNS du domaine vers Marketo Engage** : avant d’ajouter des domaines dans l’interface utilisateur, vous devez [mapper des CNAME à un domaine fourni par Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Mappage DNS du domaine vers Marketo Engage** : avant d’ajouter des domaines dans l’interface utilisateur, vous devez [mapper des CNAME à un domaine fourni par Marketo](https://experienceleague.adobe.com/fr/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personnalisés** : si vous avez besoin d’un SSL personnalisé, envoyez un [ticket d’assistance](https://experienceleague.adobe.com/support/v2/){target="_blank"}. N’utilisez pas la case à cocher en libre-service pour la création SSL.
+* **SSL personnalisés** : si vous avez besoin d’un SSL personnalisé, envoyez un [ticket d’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}. N’utilisez pas la case à cocher en libre-service pour la création SSL.
 
-* **SSL préexistants** : lors de l’ajout d’un domaine, le système recherche les SSL préexistants, qui peuvent avoir été créés manuellement au préalable. Si vous rencontrez cette validation, créez votre domaine sans sélectionner la création SSL, et nous les connecterons pour vous. [Contactez l’assistance](https://experienceleague.adobe.com/support/v2/){target="_blank"} pour plus d’informations ou d’options.
+* **SSL préexistants** : lors de l’ajout d’un domaine, le système recherche les SSL préexistants, qui peuvent avoir été créés manuellement au préalable. Si vous rencontrez cette validation, créez votre domaine sans sélectionner la création SSL, et nous les connecterons pour vous. [Contactez l’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour plus d’informations ou d’options.
 
-* **Suppression de domaines** : la suppression automatique d’un domaine **ne** supprime pas le certificat SSL. Ce mécanisme de sécurisation empêche les erreurs des utilisateurs pouvant entraîner l’absence de certificats SSL sur un site web. Si vous souhaitez supprimer les certificats SSL, [contactez l’assistance](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **Suppression de domaines** : la suppression automatique d’un domaine **ne** supprime pas le certificat SSL. Ce mécanisme de sécurisation empêche les erreurs des utilisateurs pouvant entraîner l’absence de certificats SSL sur un site web. Si vous souhaitez supprimer les certificats SSL, [contactez l’assistance](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.

@@ -34,7 +34,7 @@ Accédez à la section **[!UICONTROL Modèles et intégrité des données]** sou
 
 ![Image Un](assets/models-and-insights-1.png)
 
-* **État de l’entraînement** : indique si votre modèle s’entraîne activement (amélioration des prédictions). L’entraînement a lieu automatiquement toutes les deux semaines. Les modèles dont le _traitement_ peut prendre jusqu&#39;à 24 heures. Pour les _modèles ayant échoué_, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* **État de l’entraînement** : indique si votre modèle s’entraîne activement (amélioration des prédictions). L’entraînement a lieu automatiquement toutes les deux semaines. Les modèles dont le _traitement_ peut prendre jusqu&#39;à 24 heures. Pour les _modèles ayant échoué_, contactez l’[assistance Marketo](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"}.
 * **Statut de notation** : indique si votre modèle calcule activement des prédictions (pourcentages de vraisemblance) pour les membres du programme.
 * **Performances** : catégorisation de l’intégrité de votre modèle en fonction de l’exhaustivité et de la qualité des données (voir ci-dessous).
 * **Exhaustivité des données** : pourcentage d’attributs de données présents/complets.

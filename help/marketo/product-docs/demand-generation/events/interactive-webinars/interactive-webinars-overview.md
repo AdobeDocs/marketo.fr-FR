@@ -32,7 +32,7 @@ La fonctionnalité de webinaires interactifs est la plateforme de webinaires int
 
 >[!IMPORTANT]
 >
->Les webinaires interactifs sont une fonctionnalité optimisée par Adobe Connect. Ils offrent une intégration native à Adobe Connect. Votre utilisation des webinaires interactifs sera soumise à des conditions générales supplémentaires. Consultez votre contrat ou [contactez Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} pour en savoir plus sur les conditions générales supplémentaires.
+>Les webinaires interactifs sont une fonctionnalité optimisée par Adobe Connect. Ils offrent une intégration native à Adobe Connect. Votre utilisation des webinaires interactifs sera soumise à des conditions générales supplémentaires. Consultez votre contrat ou [contactez Adobe](https://experienceleague.adobe.com/support/v2/?lang=fr){target="_blank"} pour en savoir plus sur les conditions générales supplémentaires.
 
 ## Que sont les webinaires interactifs ? {#what-is-interactive-webinars}
 
