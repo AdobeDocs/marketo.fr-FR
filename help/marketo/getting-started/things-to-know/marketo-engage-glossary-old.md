@@ -33,7 +33,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
   </tr>
   <tr>
    <td colspan="1"><strong>Compte</strong></td>
-   <td colspan="1">Ce terme peut avoir différentes significations :<br>-Votre instance Marketo elle-même peut être appelée votre compte Marketo.<br>-Dans <strong>TAM</strong>, un <strong>Compte nommé</strong> est un compte que l’utilisateur a déterminé comme étant un compte cible qu’il souhaite rechercher.<br>-Dans TAM, un compte CRM est un compte mappé à partir de votre <strong>CRM</strong> lié (compte dans <strong><span class="dnl">Salesforce</span></strong>, <strong><span class="dnl">MS Dynamics</span></strong> ou <strong>API</strong>).<br>-Dans votre CRM, les comptes sont l’entreprise/la société à laquelle les prospects et les contacts sont associés.</td>
+   <td colspan="1">Ce terme peut avoir différentes significations :<br>-Votre instance Marketo elle-même peut être appelée votre compte Marketo.<br>-Dans <strong>TAM</strong>, un <strong>compte nommé</strong> est un compte que l’utilisateur a déterminé comme étant un compte cible qu’il souhaite rechercher.<br>-Dans TAM, un compte CRM est un compte mappé à partir de votre <strong>CRM</strong> lié (compte dans <strong><span class="dnl">Salesforce</span></strong>, <strong><span class="dnl">MS Dynamics</span></strong> ou <strong>API</strong>).<br>-Dans votre CRM, les comptes sont l’entreprise/société qui mène les contacts sont associés à .</td>
   </tr>
   <tr>
    <td><strong>Liste de comptes</strong></td>
@@ -265,7 +265,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
   </tr>
   <tr>
    <td colspan="1"><strong>Docs</strong></td>
-   <td colspan="1">Forme abrégée de documents, les docs sont des articles d’aide permettant aux clientes et clients de mieux comprendre le produit. Marketo comporte plusieurs types de documents : documents sur le produit (le site sur lequel vous vous trouvez actuellement), documents <a href="https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/home" rel="nofollow">développeur</a> et documents <a href="https://nation.marketo.com/t5/Knowledgebase/tkb-p/support_solutions-documents" rel="nofollow">support</a>.</td>
+   <td colspan="1">Forme abrégée de documents, les docs sont des articles d’aide permettant aux clientes et clients de mieux comprendre le produit. Marketo comporte plusieurs types de documents : documents sur le produit (le site sur lequel vous vous trouvez actuellement), <a href="https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/home" rel="nofollow">documents pour les développeurs</a> et <a href="https://nation.marketo.com/t5/Knowledgebase/tkb-p/support_solutions-documents" rel="nofollow">documents d’assistance</a>.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>DMARC (Domain-based Message Authentication, Reporting &amp; Conformance)</strong></td>
@@ -289,7 +289,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/understanding-dynamic-content.md" rel="nofollow">Contenu dynamique</a></strong></td>
-   <td colspan="1">Contenu (images, fragments de code, texte, etc.) qui est renseignée dans un <strong>e-mail</strong> ou une <strong>page de destination</strong> en fonction des critères que vous spécifiez, ce qui vous permet de personnaliser l’expérience pour le lecteur ou la lectrice. </td>
+   <td colspan="1">Contenu (images, fragments de code, texte, etc.) qui est renseignée dans un <strong>e-mail</strong> ou une <strong>page de destination</strong> en fonction des critères que vous spécifiez, ce qui vous permet de personnaliser l’expérience pour le lecteur. </td>
   </tr>
  </tbody>
 </table>
@@ -474,7 +474,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
   </tr>
   <tr>
    <td><strong>Lead</strong></td>
-   <td>Dans <strong></strong>, le prospect est le terme précédent (remplacé par <strong>personne</strong>) utilisé pour décrire un individu dans votre base de données Marketo <strong>base de données</strong> avec lequel vous interagissez dans le cadre de vos campagnes marketing. Dans votre <strong>CRM</strong>, un lead peut représenter un concept différent (c’est-à-dire une personne associée à une <strong>opportunité</strong>), sans rapport avec le fonctionnement de Marketo.</td>
+   <td>Dans <strong>Adobe Marketo Engage</strong>, le prospect est le terme précédent (remplacé par <strong>personne</strong>) utilisé pour décrire un individu dans votre <strong>base de données</strong> Marketo avec lequel vous interagissez dans le cadre de vos campagnes marketing. Dans votre <strong>CRM</strong>, un lead peut représenter un concept différent (c’est-à-dire une personne associée à une <strong>opportunité</strong>), sans rapport avec le fonctionnement de Marketo.</td>
   </tr>
   <tr>
    <td colspan="1"><strong>Base de données des leads</strong></td>
@@ -485,7 +485,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
     <div>
      <p><strong> Liste</strong></p>
     </div></td>
-   <td colspan="1">Un ensemble de personnes. Dans Marketo, il existe des listes intelligentes et des listes statiques. Une <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/understanding-smart-lists.md" rel="nofollow">liste dynamique</a> est une liste dynamique de personnes qui peuvent changer en permanence, car elle repose sur les filtres que vous définissez (par exemple, toutes les personnes de votre base de données qui vivent en Californie). Lorsque de nouvelles personnes répondent aux critères (ou que des personnes existantes ne répondent plus aux critères), la liste est modifiée. Une <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md" rel="nofollow">liste statique</a> est, tout simplement, statique. Elle n’est modifiée que si vous ajoutez/supprimez manuellement une personne.</td>
+   <td colspan="1">Un ensemble de personnes. Dans Marketo, il existe des listes intelligentes et des listes statiques. Une <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/understanding-smart-lists.md" rel="nofollow">liste dynamique</a> est une liste dynamique de personnes qui peuvent changer en permanence, car elle est basée sur les filtres que vous définissez (par exemple, toutes les personnes de votre base de données qui vivent en Californie). Lorsque de nouvelles personnes répondent aux critères (ou que des personnes existantes ne répondent plus aux critères), la liste est modifiée. Une <a href="/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md" rel="nofollow">liste statique</a> est, tout simplement, statique. Elle n’est modifiée que si vous ajoutez/supprimez manuellement une personne.</td>
   </tr>
   <tr>
    <td><a href="/help/marketo/product-docs/core-marketo-concepts/programs/creating-programs/understanding-local-assets-in-a-program.md" rel="nofollow"><strong>Ressources locales</strong></a></td>
@@ -566,7 +566,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
    <td><p>Dans <strong>TAM</strong>, un compte que l’utilisateur ou l’utilisatrice a déterminé comme un compte cible à poursuivre.</p></td>
   </tr>
   <tr>
-   <td><strong>Programme de fidélisation</strong></td>
+   <td><strong>Nurture program</strong></td>
    <td>Consulter (<a href="#e" rel="nofollow">Programme d’engagement</a>)</td>
   </tr>
  </tbody>
@@ -628,7 +628,7 @@ Vous trouverez ci-dessous les définitions de nombreux termes que vous pouvez re
   </tr>
   <tr>
    <td><strong>Personne</strong></td>
-   <td>Un individu de votre base de données Marketo <strong>database</strong> avec lequel vous interagissez par le biais de campagnes marketing.</td>
+   <td>Personne de votre <strong>base de données</strong> Marketo avec laquelle vous interagissez par le biais de campagnes marketing.</td>
   </tr>
   <tr>
    <td colspan="1"><strong><a href="/help/marketo/product-docs/administration/workspaces-and-person-partitions/understanding-workspaces-and-person-partitions.md#person-partitions" rel="nofollow">Partition de personnes</a></strong></td>
