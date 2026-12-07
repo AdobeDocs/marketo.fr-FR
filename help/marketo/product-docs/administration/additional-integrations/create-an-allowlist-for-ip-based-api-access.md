@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
 source-wordcount: '140'
 ht-degree: 15%
@@ -31,9 +31,7 @@ Parfois, vous souhaitez accorder l’accès à l’API uniquement à une adresse
 
 1. Dans Mon Marketo, cliquez sur **[!UICONTROL Admin]**.
 
-   ![](assets/create-an-allowlist-for-ip-based-api-access-1.png)
-
-1. Cliquez sur **[!UICONTROL Services web]**.
+1. Cliquez sur **[!UICONTROL Services Web]**.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-2.png)
 
@@ -49,7 +47,7 @@ Parfois, vous souhaitez accorder l’accès à l’API uniquement à une adresse
    >
    >Vous pouvez saisir une seule adresse IP ou une plage d’adresses IP, ou utiliser un caractère générique.
 
-1. Cliquez sur **[!UICONTROL Ajouter]** pour ouvrir des champs supplémentaires et saisir d’autres adresses IP.
+1. Cliquez sur **[!UICONTROL Ajouter]** pour ouvrir des champs supplémentaires afin de saisir d&#39;autres adresses IP.
 
    ![](assets/create-an-allowlist-for-ip-based-api-access-5.png)
 
