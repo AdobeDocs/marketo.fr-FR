@@ -11,11 +11,9 @@ topic_v2:
     internal-label: Privacy
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 371
+source-wordcount: '371'
 ht-degree: 21%
-
 ---
-
 # Demandes d’accès à des informations personnelles {#privacy-requests}
 
 Ce document offre une vue d’ensemble de la gestion des demandes individuelles de confidentialité des données que vous pouvez envoyer à Marketo Engage par le biais de l’interface utilisateur de Privacy Service et de l’API Privacy Service.
@@ -28,14 +26,14 @@ Ce document offre une vue d’ensemble de la gestion des demandes individuelles 
 >
 >**-ou-**
 >
->* les utilisateurs de Marketo Engage qui utilisent un autre produit Experience Cloud déjà sur le système Adobe Identity Management (par exemple, les éditions RT-CDP, B2B et B2P, Audience Manager).
+>* les utilisateurs de Marketo Engage qui utilisent un autre produit Experience Cloud déjà présent dans le système Adobe Identity Management (par exemple, les éditions RT-CDP, B2B et B2P, Audience Manager).
 
 Vous pouvez envoyer des requêtes individuelles pour accéder aux données des clients et les supprimer de Marketo Engage de deux manières :
 
 * Via l’interface utilisateur de Privacy Service : `https://experience.adobe.com/#/@YOURCOMPANYNAME/privacy`. Consultez la documentation [ici](https://experienceleague.adobe.com/docs/experience-platform/privacy/ui/user-guide.html?lang=fr){target="_blank"}.
 * Via l’API Privacy Service. Consultez la documentation [ici](https://developer.adobe.com/experience-platform-apis/references/privacy-service/){target="_blank"} et les informations sur l’API [ici](https://developer.adobe.com/experience-platform-apis/){target="_blank"}.
 
-[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/privacy/home.html?lang=fr){target="_blank"} prend en charge deux types de demandes : l&#39;accès aux données et la suppression des données.
+Le [Privacy Service](https://experienceleague.adobe.com/docs/experience-platform/privacy/home.html?lang=fr){target="_blank"} prend en charge deux types de demandes : l&#39;accès aux données et la suppression des données.
 
 ## Configuration requise pour envoyer des demandes pour Marketo Engage {#required-setup-to-send-requests-for-marketo-engage}
 
@@ -44,7 +42,7 @@ Pour envoyer des demandes d’accès et de suppression de données pour Marketo 
 1. Identifier les éléments suivants :
 
    a. Identifiant de l’organisation IMS<br/>
-b. Adresse e-mail de la personne sur laquelle vous souhaitez agir
+   b. Adresse e-mail de la personne sur laquelle vous souhaitez agir
 
    Un identifiant de l’organisation IMS est une chaîne alphanumérique de 24 caractères à laquelle est ajouté @AdobeOrg. Si votre équipe marketing ou votre administrateur système interne Adobe ne connaît pas l’ID d’organisation IMS de votre organisation, contactez l’assistance Adobe à l’adresse `gdprsupport@adobe.com`. Vous avez besoin de l’identifiant d’organisation IMS pour envoyer des requêtes à l’API Privacy.
 
@@ -61,9 +59,9 @@ b. Adresse e-mail de la personne sur laquelle vous souhaitez agir
 
 * &quot;action&quot; : **accès** « access » ou **suppression** « delete »
 * « userIDs » :
-   * « namespace » : **Email**
-   * « type » : **standard**
-   * « value » : `<Data Subject's Email Address>`
+  * « namespace » : **E-mail**
+  * « type » : **standard**
+  * « value » : `<Data Subject's Email Address>`
 
 « include » :
 
@@ -71,7 +69,7 @@ b. Adresse e-mail de la personne sur laquelle vous souhaitez agir
 
 « règlement » :
 
-* **rgpd**, **ccpa**, **pdpa**, **lgpd_bra** ou **nzpa_nzl** (qui est le règlement sur la confidentialité qui s’applique à la demande)
+* **rgpd**, **ccpa**, **pdpa**, **lgpd_bra** ou **nzpa_nzl** (qui est le règlement sur la confidentialité qui s’applique à la requête)
 
 ## Exemple 1 : demande de suppression en vertu du RGPD {#gdpr-delete-request}
 
@@ -201,4 +199,4 @@ Réponse JSON
 
 >[!MORELIKETHIS]
 >
->[Gestion de la confidentialité](/help/marketo/product-docs/core-marketo-concepts/miscellaneous/privacy-management.md){target="_blank"}
+>[Gestion De La Confidentialité](/help/marketo/product-docs/core-marketo-concepts/miscellaneous/privacy-management.md){target="_blank"}
