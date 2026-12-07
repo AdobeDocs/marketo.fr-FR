@@ -65,4 +65,4 @@ Pour synchroniser avec les applications Adobe, telles qu’Audience Manager, le 
 
 1. Si vous n’êtes _pas_ déjà connecté(e), un pop-up s’affiche dans un nouvel onglet ou une nouvelle fenêtre. Connectez-vous à votre organisation Adobe (cette action valide l’accès à l’organisation).
 
-Vous pouvez désormais [partager des données d’audience](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} avec une audience](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} ou [synchroniser une audience à partir d’Adobe Experience Cloud.
+Vous pouvez désormais [partager des données d’audience](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} avec une audience[&#128279;](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} ou synchroniser une audience à partir d’Adobe Experience Cloud.

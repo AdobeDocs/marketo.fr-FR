@@ -98,7 +98,7 @@ Les fonctionnalités suivantes font l’objet d’un cycle non trimestriel et se
 
 ## Connecteur de destination AEP Marketo Engage - Créer de nouveaux prospects {#aep-marketo-engage-destination-connector}
 
-Les clients Marketo Engage qui utilisent également Adobe Experience Platform (AEP) peuvent optimiser leur base de données grâce à la possibilité d’envoyer des enregistrements de nouvelles personnes dans Marketo Engage depuis AEP via le connecteur de destination AEP. Lors de l’envoi de segments d’audience d’AEP vers Marketo Engage, les personnes du segment qui n’existent pas encore dans votre base de données Marketo Engage [ peuvent y être automatiquement ajoutées](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/push-an-adobe-experience-platform-segment-to-a-marketo-static-list.md).
+Les clients Marketo Engage qui utilisent également Adobe Experience Platform (AEP) peuvent optimiser leur base de données grâce à la possibilité d’envoyer des enregistrements de nouvelles personnes dans Marketo Engage depuis AEP via le connecteur de destination AEP. Lors de l’envoi de segments d’audience d’AEP vers Marketo Engage, les personnes du segment qui n’existent pas encore dans votre base de données Marketo Engage [&#x200B; peuvent y être automatiquement ajoutées](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/push-an-adobe-experience-platform-segment-to-a-marketo-static-list.md).
 
 ## [!DNL Sales Insight]
 
@@ -380,7 +380,7 @@ Le déploiement échelonné des fonctionnalités suivantes a commencé le **26 a
 
 * **Visibilité des en-têtes personnalisés Webhook** : les en-têtes personnalisés Webhook sont désormais affichés dans l’onglet [!UICONTROL Admin] > [!UICONTROL Webhooks] pour une meilleure visibilité.
 
-* **CAPTCHA** : évaluez la validité des envois de formulaire [ à l’aide de reCAPTCHA v3](/help/marketo/product-docs/demand-generation/forms/using-captcha/enable-captcha-in-marketo-forms.md){target="_blank"} pour noter le trafic de formulaires entrant. Créez des workflows marketing pour exclure, mettre en quarantaine ou supprimer automatiquement le trafic de robots suspect.
+* **CAPTCHA** : évaluez la validité des envois de formulaire [&#x200B; à l’aide de reCAPTCHA v3](/help/marketo/product-docs/demand-generation/forms/using-captcha/enable-captcha-in-marketo-forms.md){target="_blank"} pour noter le trafic de formulaires entrant. Créez des workflows marketing pour exclure, mettre en quarantaine ou supprimer automatiquement le trafic de robots suspect.
 
 * **Autorisation d’approuver le formulaire** : nouvelle autorisation pour contrôler quels concepteurs peuvent approuver les modifications apportées à un formulaire conformément aux autres ressources [!UICONTROL Design Studio]. Cela empêche d&#39;autres concepteurs d&#39;apporter des modifications aux formulaires sans que quelqu&#39;un d&#39;autre disposant d&#39;une autorisation l&#39;examine.
 
