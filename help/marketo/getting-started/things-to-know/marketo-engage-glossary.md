@@ -859,7 +859,7 @@ Vous trouverez ci-dessous des définitions pour de nombreux termes que vous pouv
   </tr>
   <tr>
    <td colspan="1"><strong>Liste de sélection</strong></td>
-   <td colspan="1">Type de champ personnalisé <strong>1} qui fournit un menu déroulant de valeurs prédéfinies pour la saisie de données, garantissant des données cohérentes et normalisées dans les enregistrements des personnes.</strong></td>
+   <td colspan="1">Type de champ personnalisé <strong>1&rbrace; qui fournit un menu déroulant de valeurs prédéfinies pour la saisie de données, garantissant des données cohérentes et normalisées dans les enregistrements des personnes.</strong></td>
   </tr>
   <tr>
    <td colspan="1"><strong>Audiences prédictives</strong></td>
