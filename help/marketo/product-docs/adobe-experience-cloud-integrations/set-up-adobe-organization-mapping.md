@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 247
+source-wordcount: '247'
 ht-degree: 6%
-
 ---
-
 # Configurer le mappage d’organisation Adobe {#set-up-adobe-organization-mapping}
 
 Pour synchroniser avec les applications Adobe, telles qu’Audience Manager, le connecteur Marketo B2B CDP, [!DNL Dynamic Chat], etc., vous devez d’abord saisir vos informations d’identification d’organisation Adobe IMS dans Marketo Engage.
@@ -41,7 +39,7 @@ Pour synchroniser avec les applications Adobe, telles qu’Audience Manager, le 
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-1.png)
 
-1. Sous Intégration, cliquez sur **[!UICONTROL Mappage d’organisation]**.
+1. Sous Intégration, cliquez sur **[!UICONTROL Mappage d’organisation Adobe]**.
 
    ![](assets/set-up-adobe-experience-cloud-audience-sharing-2.png)
 
@@ -65,6 +63,6 @@ Pour synchroniser avec les applications Adobe, telles qu’Audience Manager, le 
    >
    >Pour des raisons de sécurité, vous devez être un administrateur d’organisation pour l’organisation Adobe à laquelle vous souhaitez mapper. Si ce n’est pas le cas, l’action échoue. En outre, l’utilisateur Adobe et l’utilisateur Marketo doivent utiliser la même adresse e-mail lors de la connexion.
 
-1. Si vous n’êtes _pas_ déjà connecté, un pop-up s’affiche dans un nouvel onglet ou une nouvelle fenêtre. Connectez-vous à votre organisation Adobe (cette action valide l’accès à l’organisation).
+1. Si vous n’êtes _pas_ déjà connecté(e), un pop-up s’affiche dans un nouvel onglet ou une nouvelle fenêtre. Connectez-vous à votre organisation Adobe (cette action valide l’accès à l’organisation).
 
-Vous pouvez désormais [partager des données d’audience](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} vers Adobe Experience Cloud ou [synchroniser une audience](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"}.
+Vous pouvez désormais [partager des données d’audience](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/send-a-list-to-adobe-experience-cloud.md){target="_blank"} avec une audience[&#128279;](/help/marketo/product-docs/adobe-experience-cloud-integrations/sync-an-audience-from-adobe-experience-cloud.md){target="_blank"} ou synchroniser une audience à partir d’Adobe Experience Cloud.

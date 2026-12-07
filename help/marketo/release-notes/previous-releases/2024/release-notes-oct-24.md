@@ -59,7 +59,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <th style="width:25%">Documentation</th>
   </tr>
     <tr>
-   <td><strong>Tokenisation pour les webinaires interactifs</strong> : vous pouvez désormais utiliser des jetons pour promouvoir les webinaires interactifs dans les e-mails et les pages de destination sans avoir à ajouter manuellement les détails du webinaire.</td>
+   <td><strong>Jeton d’ajout pour les webinaires interactifs</strong> : vous pouvez désormais utiliser des jetons pour promouvoir les webinaires interactifs dans les e-mails et les pages de destination sans avoir à ajouter manuellement les détails du webinaire.</td>
    <td>Libéré</td>
    <td><a href="/help/marketo/product-docs/demand-generation/events/interactive-webinars/promoting-an-interactive-webinar.md#interactive-webinars-tokens" target="_blank">Promotion d’un webinaire interactif</a></td>
   </tr>
@@ -70,7 +70,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
   </tr>
   </tr>
    <tr>
-   <td><strong>Nombre de personnes définies pour affecter la liste dynamique</strong> : déterminez le nombre de personnes affectées lors de la modification des règles de qualification d’une campagne dynamique.</td>
+   <td><strong>Nombre de listes dynamiques « Définir sur Affecter »</strong> : Déterminez le nombre de personnes qui seront affectées lors de la modification des règles de qualification d'une campagne dynamique.</td>
    <td>Libéré</td>
    <td>s/o</td>
   </tr>
@@ -81,7 +81,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
   </tr>
   </tr>
    <tr>
-   <td><strong>Bouton Mon compte dans le rail de navigation</strong> : pour les personnes qui ont migré vers le système Adobe Identity Management, un nouveau bouton « Mon compte » dans le rail de navigation de gauche permet de configurer votre fuseau horaire et d’accéder aux détails de l’abonnement.</td>
+   <td><strong>Bouton Mon compte dans le rail de navigation</strong> : pour ceux qui ont migré vers le système Adobe Identity Management, un nouveau bouton « Mon compte » dans le rail de navigation de gauche permet de configurer votre fuseau horaire et d’accéder aux détails de l’abonnement.</td>
    <td>Libéré</td>
    <td>s/o</td>
   </tr>
@@ -91,10 +91,10 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <td> </td>
   </tr>
    <tr>
-   <td><strong>Améliorations apportées aux rapports sur les performances des e-mails</strong> : de nombreuses améliorations ont été apportées aux mesures des rapports sur les e-mails et au suivi des activités, offrant ainsi des informations supplémentaires et améliorant la précision.
+   <td><strong>Améliorations du rapport sur les performances des e-mails</strong> : de nombreuses améliorations ont été apportées aux mesures de rapports sur les e-mails et au suivi des activités, offrant ainsi des informations supplémentaires et améliorant la précision.
    <ul>
    <li>Filtrer les personnes supprimées et fusionnées des mesures de performances des e-mails</li>
-   <li>Les e-mails sont désormais classés comme <i>abandonnés</i> après avoir attendu trois jours une activité de réponse</li>
+   <li>Les e-mails sont désormais classés comme <i>abandonnés</i> après avoir attendu trois jours l'activité de réponse</li>
    <li>Les ouvertures d’e-mails sont comptabilisées comme des ouvertures uniques séparément pour chaque campagne dynamique</li>
    </td>
    <td>Libéré</td>
@@ -106,7 +106,7 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
    <td> </td>
   </tr>
    <tr>
-   <td><strong>Mesures de la liste d’attente de synchronisation de Salesforce </strong> : surveillez le débit de synchronisation et les tendances de la liste d’attente afin de planifier et de planifier les mises à jour de CRM pour une expérience de synchronisation optimale.
+   <td><strong>Mesures de la liste d’attente de synchronisation de Salesforce</strong> : surveillez le débit de synchronisation et les tendances de la liste d’attente afin de planifier et de planifier les mises à jour de CRM pour une expérience de synchronisation optimale.
    </td>
    <td>Libéré</td>
    <td><a href="/help/marketo/product-docs/crm-sync/salesforce-sync/salesforce-sync-backlog-metrics.md" target="_blank">Mesures de la liste d’attente de synchronisation Salesforce</a></td>
@@ -119,12 +119,12 @@ Les fonctionnalités suivantes font partie du cycle de publication de la version
 
 * **Mise à jour de l’API d’extraction en bloc** : nous avons corrigé un problème dans l’API d’extraction en bloc impliquant l’option columnHeaderNames , qui vous permet de spécifier des noms d’en-tête de colonne personnalisés dans le fichier exporté. Auparavant, les noms d’en-tête de colonne contenant des caractères non-ASCII pouvaient être corrompus.
 
-* **Obsolescence du paramètre access_token de l’API Rest** : le paramètre de requête « access_token » utilisé pour authentifier les appels API REST Marketo est en cours d’obsolescence et ne sera plus disponible après le 31 mars 2026. Toutes les intégrations nouvelles et existantes doivent authentifier les appels API REST à l’aide de l’en-tête « Authorization » [comme décrit ici](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/authentication#using-an-access-token).
+* **Obsolescence du paramètre access_token de l’API Rest** : le paramètre de requête « access_token » utilisé pour authentifier les appels API REST Marketo est en cours d’obsolescence et ne sera plus disponible après le 31 mars 2026. Toutes les intégrations nouvelles et existantes doivent authentifier les appels API REST à l&#39;aide de l&#39;en-tête « Authorization » [, comme décrit ici](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/rest/authentication#using-an-access-token).
 
-* **Obsolescence du code QR** : le 4 octobre 2024, la fonctionnalité de code QR utilisée dans les notifications push et les ressources de messagerie in-app sera abandonnée. Cela inclut l’utilisation de codes QR pour un nouvel appareil de test et la création de nouvelles ressources avec des codes QR. L’obsolescence des fonctionnalités les moins utilisées nous permet de réaffecter leurs ressources à la maintenance globale de Marketo Engage.
+* **Obsolescence du code QR** : le 4 octobre 2024, la fonctionnalité de code QR utilisée dans les notifications push et les ressources de messagerie in-app sera obsolète. Cela inclut l’utilisation de codes QR pour un nouvel appareil de test et la création de nouvelles ressources avec des codes QR. L’obsolescence des fonctionnalités les moins utilisées nous permet de réaffecter leurs ressources à la maintenance globale de Marketo Engage.
 
-* **Modifications**
+* **Modifications Munchkin**
 
-  * **Nouvelle version** : le 17 septembre 2024, [Munchkin](/help/marketo/product-docs/administration/setup-administration/munchkin.md){target="_blank"} v.164 commencera à être déployé sur les instances Marketo Engage dont le paramètre « Munchkin Beta » est activé dans **Admin** > **Coffre au trésor**. Son déploiement sur toutes les autres instances est prévu pour le 29 octobre. Cette version met à jour la création du cookie Munchkin. Aucune modification n’a été apportée aux fonctionnalités.
+  * **Nouvelle version** : le 17 septembre 2024, [Munchkin](/help/marketo/product-docs/administration/setup-administration/munchkin.md){target="_blank"} v.164 commencera à être déployée sur les instances Marketo Engage dont le paramètre « Munchkin Beta » est activé dans **Admin** > **Coffre au trésor**. Son déploiement sur toutes les autres instances est prévu pour le 29 octobre. Cette version met à jour la création du cookie Munchkin. Aucune modification n’a été apportée aux fonctionnalités.
 
-  * **Caractères de l’URL supprimés** : les activités « Page web de visites » et « Lien de clics » créées par Munchkin JS suppriment désormais les caractères de contrôle non codés par une URL de tous les champs d’URL. Cette modification a pour but d’empêcher les erreurs liées à la propagation de ces types de caractères dans des systèmes qui ne les prennent pas en charge et qui n’ont pas une utilisation valide dans Marketo Engage.
+  * **Caractères de l’URL supprimés** : les activités « Page web des visites » et « Lien des clics » créées par Munchkin JS suppriment désormais les caractères de contrôle non codés par une URL de tous les champs d’URL. Cette modification a pour but d’empêcher les erreurs liées à la propagation de ces types de caractères dans des systèmes qui ne les prennent pas en charge et qui n’ont pas une utilisation valide dans Marketo Engage.

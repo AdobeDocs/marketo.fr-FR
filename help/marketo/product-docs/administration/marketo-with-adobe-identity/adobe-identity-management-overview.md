@@ -29,12 +29,12 @@ Tous les nouveaux abonnements Adobe Marketo Engage (31 juillet 2023 ou version u
 
 Pour les abonnements intégrés à Adobe identity, Adobe Admin Console est utilisé pour la gestion des utilisateurs. Les concepts liés à l’identité, tels que l’authentification SSO, sont également gérés dans Admin Console.
 
-* En savoir plus sur le [&#128279;](https://helpx.adobe.com/fr/enterprise/using/admin-console.html){target="_blank"}.
-* Obtenez des informations supplémentaires sur [la configuration de votre organisation Adobe liée à votre abonnement Marketo](https://helpx.adobe.com/fr/enterprise/using/set-up-identity.html){target="_blank"}.
+* Obtenez plus d&#39;informations sur le [Adobe Admin Console](https://helpx.adobe.com/fr/enterprise/using/admin-console.html){target="_blank"}.
+* Obtenez plus d’informations sur [la configuration de votre organisation Adobe liée à votre abonnement Marketo](https://helpx.adobe.com/fr/enterprise/using/set-up-identity.html){target="_blank"}.
 
 >[!NOTE]
 >
->Si vous souhaitez implémenter l’authentification unique et que votre abonnement a été intégré à Adobe Identity sans que la connexion unique ne soit implémentée dans l’organisation Adobe, envoyez un ticket à l’assistance de [Marketo](https://nation.marketo.com/){target="_blank"} et indiquez la rubrique « Marketo sur Admin Console, implémentation de l’authentification unique ».
+>Si vous souhaitez implémenter l’authentification unique et que votre abonnement a été intégré à Adobe Identity sans que la connexion unique ne soit implémentée dans l’organisation Adobe, envoyez un ticket à [l’assistance Marketo](https://nation.marketo.com/){target="_blank"} et indiquez la rubrique « Marketo sur Admin Console, implémentation de l’authentification unique ».
 
 ## Niveaux de profil {#profile-levels}
 
@@ -56,7 +56,7 @@ Les abonnements Adobe Marketo Engage intégrés au système Adobe Identity Manag
  </tr>
  <tr>
   <td><strong>Administrateur Marketo Engage</strong></td>
-  <td>Personne ayant reçu l’accès à Marketo Engage avec les privilèges d’administration. Rôle attribué dans Marketo Engage, et non dans Adobe Admin Console (s’affiche uniquement en tant qu’« administrateur » dans la boîte de dialogue modale <b>Modifier l’utilisateur</b>).</td>
+  <td>Personne ayant reçu l’accès à Marketo Engage avec les privilèges d’administration. Rôle accordé dans Marketo Engage, et non dans Adobe Admin Console (apparaît uniquement en tant qu’« administrateur » dans la fenêtre modale <b>Modifier l’utilisateur</b>).</td>
  </tr>
  <tr>
   <td><strong>Utilisateur Marketo Engage</strong></td>
@@ -66,6 +66,6 @@ Les abonnements Adobe Marketo Engage intégrés au système Adobe Identity Manag
 
 >[!MORELIKETHIS]
 >
->* [Configuration de l’administration](/help/marketo/product-docs/administration/marketo-with-adobe-identity/admin-setup.md){target="_blank"}
->* [Ajout ou suppression d’un administrateur de produit](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-product-admin.md){target="_blank"}
+>* [Configuration De L&#39;Administrateur](/help/marketo/product-docs/administration/marketo-with-adobe-identity/admin-setup.md){target="_blank"}
+>* [Ajouter ou supprimer un administrateur de produit](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-product-admin.md){target="_blank"}
 >* [Ajouter ou supprimer un utilisateur](/help/marketo/product-docs/administration/users-and-roles/add-or-remove-a-user.md){target="_blank"}
