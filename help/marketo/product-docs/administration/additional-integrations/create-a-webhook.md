@@ -62,4 +62,4 @@ Utilisez [!DNL Webhooks] pour tirer parti des services web tiers afin d’envoye
 
 >[!NOTE]
 >
->En savoir plus lors de l’exploration en profondeur [[!DNL Webhooks]](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}.
+>En savoir plus lors de l’exploration en profondeur [[!DNL Webhooks]](https://experienceleague.adobe.com/fr/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}.
