@@ -1,30 +1,31 @@
 ---
-description: Découvrez la version Beta du panneau Coworker dans Marketo Engage, qui vous permet d’ouvrir CX Enterprise Coworker à partir de Marketo Engage sans changer d’interface.
+description: Découvrez le nouveau panneau Coworker dans Marketo Engage, qui vous permet d’ouvrir CX Enterprise Coworker à partir de Marketo Engage sans changer d’interface.
 title: Panneau CX Enterprise Coworker dans Marketo Engage
-badge: Beta
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 387abcce00de365f2b4abda9565b0eada2598cfd
+source-git-commit: 1606f7cde1c89caad51e9dc5e06f0e5442906e61
 workflow-type: tm+mt
-source-wordcount: '613'
+source-wordcount: '619'
 ht-degree: 1%
 ---
 # Panneau CX Enterprise Coworker dans Marketo Engage {#coworker-panel-overview}
 
-Le panneau Coworker vous permet d’ouvrir CX Enterprise Coworker directement à partir de Marketo Engage, de sorte que vous puissiez poser des questions sans avoir à passer à une autre interface. Il s’agit d’une expérience différente de celle de CX Enterprise Coworker pour Marketo Engage. En version bêta, le panneau peut continuer à changer.
+Le panneau Coworker vous permet d’ouvrir CX Enterprise Coworker directement à partir de Marketo Engage, de sorte que vous puissiez poser des questions sans avoir à passer à une autre interface. Il s’agit d’une expérience différente de celle de CX Enterprise Coworker for Marketo Engage autonome, et les deux sont disponibles lors d’un accès anticipé.
 
 >[!IMPORTANT]
 >
->Cet article est destiné uniquement aux personnes qui participent à la version bêta fermée du panneau Collègues. Merci de ne pas diffuser.
+>- Cet article est uniquement destiné à ceux qui ont reçu un accès anticipé au panel des collègues. Merci de ne pas diffuser.
+>
+>- Au cours de la période d’accès anticipé, la nouvelle expérience du panneau peut évoluer.
 
-## À quoi s’attendre durant la version bêta {#what-to-expect-during-the-beta}
+## À quoi s’attendre lors d’un accès anticipé {#what-to-expect-during-early-access}
 
 | Zone | Détails |
 | --- | --- |
-| Accès | Ouvrez l’expérience bêta intégrée de Coworker à partir de Marketo Engage. L’expérience CX Enterprise Coworker for Marketo Engage existante reste disponible via son [point d’accès actuel](/help/marketo/product-docs/coworker-for-marketo/overview.md#access). |
-| Conversations existantes | L’historique des conversations existant reste disponible dans la version actuelle de CX Enterprise Coworker for Marketo Engage. L’activation de la version bêta ne supprime pas cet historique. |
-| Histoire et contexte | La version bêta et l’expérience existante ont un historique et un contexte de conversation distincts. Une conversation dans l’un n’est pas disponible dans l’autre. |
+| Accès | Select l’icône **Collègue** dans le volet de navigation supérieur de Marketo Engage. L’expérience CX Enterprise Coworker for Marketo Engage existante reste disponible via son [point d’accès actuel](/help/marketo/product-docs/coworker-for-marketo/overview.md#access). |
+| Conversations existantes | L’historique des conversations existant reste disponible dans la version actuelle de CX Enterprise Coworker for Marketo Engage. L’activation de la nouvelle expérience de panneau ne supprime pas cet historique. |
+| Histoire et contexte | La nouvelle expérience de panneau et l’expérience existante ont un historique de conversation et un contexte distincts. Une conversation dans l’un n’est pas disponible dans l’autre. |
 | Fonctionnalités existantes | Reste disponible dans l’expérience actuelle. |
 | Réponses et interface | Les réponses, contrôles et mises en page peuvent différer d’une expérience à l’autre. |
 
@@ -34,7 +35,7 @@ Le panneau Coworker vous permet d’ouvrir CX Enterprise Coworker directement à
 
    ![](assets/panel-overview-1.png)
 
-1. Saisissez votre demande. Incluez les détails dont a besoin le collaborateur, tels qu’un nom de programme ou une période ; ne supposez pas qu’il sait quel élément vous consultez.
+1. Saisissez votre demande. Incluez les détails dont a besoin le collaborateur, tels qu’un nom de programme ou une période.
 
 1. Examinez la réponse. Posez des questions de suivi si vous avez besoin de clarifier ou d’affiner votre réponse.
 
@@ -44,39 +45,35 @@ Le panneau Coworker vous permet d’ouvrir CX Enterprise Coworker directement à
 
 ## Votre expérience CX Enterprise Coworker for Marketo Engage existante {#existing-experience}
 
-Votre historique et vos fonctionnalités existants restent disponibles dans Coworker for Marketo Engage. Elles n’apparaissent pas dans la version Beta intégrée et un accès continu à l’expérience actuelle ne signifie pas que les deux expériences ont les mêmes fonctionnalités.
+Votre historique et vos fonctionnalités existants restent disponibles dans Coworker for Marketo Engage. Elles n’apparaissent pas dans la nouvelle expérience du panneau et un accès continu à l’expérience actuelle ne signifie pas que les deux expériences ont la parité des fonctionnalités.
 
 ## Différences entre les expériences {#differences-between-the-experiences}
 
-La version bêta et CX Enterprise Coworker for Marketo Engage incorporées sont des expériences distinctes. Vous remarquerez peut-être des différences même lorsque vous saisissez la même invite.
+Étant donné que la nouvelle expérience du panneau et l’expérience autonome CX Enterprise Coworker for Marketo Engage sont distinctes, vous pouvez remarquer des différences même lorsque vous saisissez la même invite.
 
 - **Réponses :** Le libellé, l&#39;organisation, le niveau de détail ou la présentation peuvent varier.
 - **Interface :** Les contrôles, les mises en page et la manière dont vous examinez les réponses peuvent différer.
 
-Si une fonctionnalité que vous utilisez aujourd’hui n’est pas disponible dans la version bêta, continuez à l’utiliser dans l’expérience actuelle.
+Si une fonctionnalité que vous utilisez aujourd’hui n’est pas disponible dans la nouvelle expérience du panneau, continuez à l’utiliser dans l’expérience actuelle.
 
 ## Questions fréquentes {#frequently-asked-questions}
 
-**La version bêta remplace-t-elle complètement CX Enterprise Coworker pour Marketo Engage ?**
-
-Non. Les deux expériences sont disponibles en parallèle pendant la version bêta.
-
-**L&#39;historique des conversations et le contexte sont-ils partagés entre les deux expériences ?**
+**L’historique des conversations et le contexte sont-ils partagés entre la nouvelle expérience de panneau et l’expérience autonome ?**
 
 Non. Le panneau Collègue de Marketo Engage et CX Enterprise Coworker for Marketo Engage ont un historique et un contexte de conversation distincts. Les conversations des deux expériences n’apparaissent pas dans l’autre. Pour revenir sur une conversation existante, ouvrez l’expérience où vous l’avez démarrée. Lors du changement d’expérience, indiquez à nouveau l’arrière-plan et les détails nécessaires à votre requête.
 
 **Vais-je perdre mes conversations ou fonctionnalités existantes ?**
 
-Non. L’activation de la version bêta ne supprime pas votre historique de conversations ou votre fonctionnalité de l’expérience CX Enterprise Coworker for Marketo Engage actuelle.
+Non. L’utilisation de la nouvelle expérience de panneau ne supprime pas votre historique de conversations ou vos fonctionnalités existantes de l’expérience CX Enterprise Coworker for Marketo Engage actuelle.
 
 **Pourquoi la même invite peut-elle produire une réponse différente ?**
 
 Les expériences sont distinctes, de sorte que leurs réponses peuvent différer en termes de formulation, d’organisation, de niveau de détail ou de présentation. Examinez la substance d’une réponse avant de l’utiliser.
 
-**Que dois-je faire si je ne vois pas la version bêta ?**
+**Que dois-je faire si je ne vois pas l&#39;icône Collègue dans le volet de navigation supérieur ?**
 
-Demandez à votre administrateur Marketo Engage si votre abonnement participe à la version bêta.
+Demandez à votre administrateur Marketo Engage si votre abonnement fait partie du programme d’accès anticipé.
 
-**Que se passe-t-il si je rencontre un problème avec la version bêta ?**
+**Que se passe-t-il si je rencontre un problème lors d&#39;un accès anticipé ?**
 
-Vous pouvez continuer à utiliser l’expérience CX Enterprise Coworker for Marketo Engage actuelle. Demandez à votre administrateur Marketo Engage des instructions d’assistance ou de retour pour la version bêta.
+Vous pouvez continuer à utiliser l’expérience CX Enterprise Coworker for Marketo Engage actuelle. Demandez l’aide ou les instructions en matière de commentaires à votre administrateur Marketo Engage.
