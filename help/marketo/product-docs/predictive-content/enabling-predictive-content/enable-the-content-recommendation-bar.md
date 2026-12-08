@@ -27,10 +27,10 @@ Le moteur de recommandation de contenu utilise des algorithmes d’analyse préd
 >
 >Avant d’activer le contenu prédictif, vous devez :
 >
->* **Préparation de votre contenu prédictif**
+>* **Préparer votre contenu prédictif**
 >
 >   * [Modifier le contenu prédictif des e-mails](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-emails.md) ou
->   * [Modification du contenu prédictif pour les médias riches](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-rich-media.md) ou
+>   * [Modifier le contenu prédictif pour les médias riches](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-rich-media.md) ou
 >   * [Modifier le contenu prédictif de la barre de recommandations](/help/marketo/product-docs/predictive-content/working-with-predictive-content/edit-predictive-content-for-the-recommendation-bar.md)
 >
 >* [Approuver un titre pour le contenu prédictif](/help/marketo/product-docs/predictive-content/working-with-all-content/approve-a-title-for-predictive-content.md)
@@ -41,11 +41,11 @@ Le moteur de recommandation de contenu utilise des algorithmes d’analyse préd
 
    ![](assets/settings-dropdown-hand.png)
 
-1. Cliquez sur **[!UICONTROL Barre]**.
+1. Cliquez Sur **[!UICONTROL Barre]**.
 
    ![](assets/content-settings-bar-hand.png)
 
-1. Pour activer la barre de recommandations pour une URL, cliquez simplement sur **[!UICONTROL Activé]** puis **[!UICONTROL Enregistrer]**.
+1. Pour activer la barre de recommandations pour une URL, cliquez simplement sur **[!UICONTROL Activé]** puis sur **[!UICONTROL Enregistrer]**.
 
    ![](assets/bar-enable.png)
 
@@ -55,18 +55,18 @@ Le moteur de recommandation de contenu utilise des algorithmes d’analyse préd
 
    >[!NOTE]
    >
-   >**Inclure/exclure l’URL d’affichage**
+   >**Inclure/Exclure L’URL d’affichage**
    >
    >* L’URL d’affichage doit correspondre au chemin d’accès du domaine.
    >* N’incluez pas https:// ni https://
-   >* Utiliser des &#42; pour les caractères génériques
+   >* Utiliser &#42; pour les caractères génériques
    >* Utiliser un point-virgule comme séparateur
    >* Exemple : /contact_us&#42;; &#42;action=logout&#42;
    >* Ce champ respecte la casse.
 
 ## Considérations relatives aux barres de recommandations {#recommendation-bar-considerations}
 
-* Vous avez besoin d’au moins un élément de contenu pour que la barre de recommandation soit définie sur **[!UICONTROL Activé]** sur la page Recommandations pour que le moteur de recommandation fonctionne. Si aucun contenu n’est activé et que la barre est définie sur **[!UICONTROL Activé]**, l’effet de flèche s’affiche en bas à droite de la page web, mais aucun contenu recommandé n’apparaît.
+* Vous avez besoin d’au moins un élément de contenu pour que la barre de recommandation soit définie sur **[!UICONTROL On]** dans la page Recommandations pour que le moteur de recommandation fonctionne. Si aucun contenu n’est activé et que la barre est définie sur **[!UICONTROL Activé]**, l’effet de flèche s’affiche en bas à droite de la page web, mais aucun contenu recommandé n’apparaît.
 
 * Plus il y a de contenu exécuté dans le moteur de recommandation, mieux l’algorithme peut tester et identifier le contenu qui fonctionne le mieux. Nous vous recommandons de commencer par 10 à 20 éléments de contenu actifs en cours d’exécution et de continuer à en ajouter de nouveaux.
 * L’élément de contenu que vous activez pour recommandation doit inclure la balise JavaScript RTP. Cela permet à l’algorithme de suivre et d’optimiser le contenu recommandé.

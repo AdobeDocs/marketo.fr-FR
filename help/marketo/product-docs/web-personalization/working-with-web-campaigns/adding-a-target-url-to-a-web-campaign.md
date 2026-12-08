@@ -31,11 +31,11 @@ L’URL de Target se trouve sous la page Définir la campagne et définit l’UR
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Sélectionnez **[!UICONTROL Créer Une Campagne Web]**.
+1. Select **[!UICONTROL Créer Une Campagne Web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Ajoutez un **[!UICONTROL Nom de la campagne]**. Sélectionnez un **[!UICONTROL segment cible]**. Ajoutez **[!UICONTROL URL cible]**.
+1. Ajoutez un **[!UICONTROL nom de campagne]**. Select un **[!UICONTROL segment cible]**. Ajoutez **[!UICONTROL l&#39;URL cible]**.
 
    ![](assets/set-web-campaign-hands.jpg)
 
@@ -60,14 +60,14 @@ L’URL de Target se trouve sous la page Définir la campagne et définit l’UR
 
 ## Ajout de plusieurs URL à l’URL cible {#adding-multiple-urls-to-target-url}
 
-Cliquez sur l’icône plus (![-](assets/image2015-2-18-8-3a40-3a59.png)) pour ouvrir la boîte de dialogue [!UICONTROL Entrée de plusieurs valeurs] et ajouter plusieurs URL. Ajoutez une URL par ligne.
+Cliquez sur l’icône plus (![—](assets/image2015-2-18-8-3a40-3a59.png)) pour ouvrir la boîte de dialogue [!UICONTROL Entrée de plusieurs valeurs] afin d’ajouter plusieurs URL. Ajoutez une URL par ligne.
 
 ![](assets/image2015-2-23-18-3a15-3a57.png)
 
 >[!NOTE]
 >
 >* Les campagnes web de boîte de dialogue et de widget peuvent utiliser les options N’importe quelle page et Caractère générique (&#42;).
->* Dans les cas d’utilisation avancés, les campagnes web Dans la zone peuvent utiliser des caractères génériques à la fin du chemin de l’URL. Exemple : [&#128279;](https://www.marketo.com/software/web-personalization/)
+>* Dans les cas d’utilisation avancés, les campagnes web Dans la zone peuvent utiliser des caractères génériques à la fin du chemin de l’URL. Exemple : [www.marketo.com/software/personalization/*](https://www.marketo.com/software/web-personalization/)
 >* L’URL respecte la casse.
 
 ## Ajout d’une URL Target pour les campagnes web de zone {#adding-a-target-url-for-in-zone-web-campaigns}
@@ -76,15 +76,15 @@ Cliquez sur l’icône plus (![-](assets/image2015-2-18-8-3a40-3a59.png)) pour o
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Sélectionnez **[!UICONTROL Créer Une Campagne Web]**.
+1. Select **[!UICONTROL Créer Une Campagne Web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Ajoutez un **[!UICONTROL Nom de la campagne]**. Sélectionnez un **[!UICONTROL segment cible]**. Ajoutez **[!UICONTROL URL cible]**.
+1. Ajoutez un **[!UICONTROL nom de campagne]**. Select un **[!UICONTROL segment cible]**. Ajoutez **[!UICONTROL l&#39;URL cible]**.
 
    >[!NOTE]
    >
-   >L’URL cible avec des zones d’entrée doit définir une ou plusieurs URL spécifiques. Dans les cas d’utilisation avancés, les campagnes web Dans la zone peuvent utiliser des caractères génériques à la fin du chemin de l’URL. Exemple : [&#128279;](https://www.marketo.com/software/web-personalization/)
+   >L’URL cible avec des zones d’entrée doit définir une ou plusieurs URL spécifiques. Dans les cas d’utilisation avancés, les campagnes web Dans la zone peuvent utiliser des caractères génériques à la fin du chemin de l’URL. Exemple : [www.marketo.com/software/personalization/*](https://www.marketo.com/software/web-personalization/)
 
    ![](assets/set-web-campaign-multiple-hands.jpg)
 
