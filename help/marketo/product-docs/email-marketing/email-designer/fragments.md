@@ -50,7 +50,7 @@ Un fragment est un composant réutilisable pouvant être référencé dans un ou
 Pour tirer le meilleur parti des fragments dans vos workflows :
 
 * _Créer des fragments_ - Créez des fragments visuels, en partant de zéro ou en enregistrant du contenu en tant que fragment à partir de l’éditeur de contenu visuel.
-* _Réutiliser des fragments_ - Utilisez-les autant de fois que nécessaire dans votre contenu.
+* _Réutiliser les fragments_ - Utilisez-les autant de fois que nécessaire dans votre contenu.
 
 ## Fragments visuels {#visual-fragments}
 
@@ -66,17 +66,17 @@ Par défaut, le tableau est trié selon la colonne _[!UICONTROL Modifié]_. Cliq
 
 ### Rechercher et filtrer
 
-Utilisez la barre de recherche pour rechercher un fragment par nom. Cliquez sur l’icône _Filtre_ ( ![Icône Filtrer](assets/icon-filter.svg) ) pour afficher les options de filtre disponibles et choisir les paramètres souhaités.
+Utilisez la barre de recherche pour rechercher un fragment par nom. Cliquez sur l’icône _Filtrer_ ( ![Icône Filtrer](assets/icon-filter.svg) ) pour afficher les options de filtre disponibles et choisir les paramètres souhaités.
 
 ![Filtrer les fragments affichés](assets/access-and-manage-fragments-2.png){width="700" zoomable="yes"}
 
 ### Personnaliser les colonnes {#customize-the-column-display}
 
-Personnalisez les colonnes à afficher dans le tableau en cliquant sur l’icône _Personnaliser le tableau_ ( ![icône Personnaliser le tableau](assets/icon-column-settings.svg) ) en haut à droite.
+Personnalisez les colonnes à afficher dans le tableau en cliquant sur l’icône _Personnaliser le tableau_ ( ![Icône Personnaliser le tableau](assets/icon-column-settings.svg) ) en haut à droite.
 
-Sélectionnez les colonnes souhaitées et cliquez sur **[!UICONTROL Appliquer]**.
+Select les colonnes souhaitées et cliquez sur **[!UICONTROL Appliquer]**.
 
-![Boîte de dialogue modale Personnaliser le tableau](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
+![Personnaliser la boîte de dialogue modale du tableau](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
 ### Statut du fragment {#fragment-status}
 
@@ -124,9 +124,9 @@ Le statut du fragment détermine sa disponibilité pour une utilisation dans un 
 
 1. Pour créer un fragment visuel, cliquez sur **[!UICONTROL Créer un fragment]** en haut à droite de la page de liste des fragments.
 
-   ![bouton Créer un fragment](assets/create-fragments-1.png){width="700" zoomable="yes"}
+   ![Bouton Créer un fragment](assets/create-fragments-1.png){width="700" zoomable="yes"}
 
-1. Donnez un **[!UICONTROL Nom]** et un **[!UICONTROL Description]** facultatif à votre fragment.
+1. Donnez à votre fragment un **[!UICONTROL Nom]** et une **[!UICONTROL Description]** facultative.
 
    _Exigences relatives aux fragments_
 
@@ -143,15 +143,15 @@ Le statut du fragment détermine sa disponibilité pour une utilisation dans un 
 
    >[!NOTE]
    >
-   >Le **type** d’un fragment ne peut pas être modifié pour le moment.
+   >Impossible de modifier le **Type** d&#39;un fragment pour le moment.
 
-1. Une boîte de dialogue modale _Créer votre e-mail_ s’affiche. Choisissez _Utiliser des thèmes_ ou _Style manuel_. Dans cette option, nous choisissons **Utiliser les thèmes**. Cliquez sur **Confirmer** lorsque vous avez terminé.
+1. Une fenêtre modale _Créer votre e-mail_ s’affiche. Choisissez _Utiliser les thèmes_ ou _le style manuel_. Dans cette option, nous choisissons **Utiliser les thèmes**. Cliquez sur **Confirmer** lorsque vous avez terminé.
 
    ![](assets/create-fragments-4.png)
 
    >[!NOTE]
    >
-   >Si vous choisissez le style manuel, utilisez les [&#x200B; outils de conception de contenu &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md#add-structure-and-content){target="_blank"} pour créer le contenu du fragment visuel.
+   >Si vous choisissez le style manuel, utilisez les [outils de conception de contenu](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md#add-structure-and-content){target="_blank"} pour créer le contenu du fragment visuel.
 
 1. Cliquez sur l’icône _Thèmes_.
 
@@ -159,7 +159,7 @@ Le statut du fragment détermine sa disponibilité pour une utilisation dans un 
 
    >[!INFO]
    >
-   >En savoir plus sur les [paramètres de thème](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md#settings){target="_blank"}.
+   >En savoir plus sur les [paramètres du thème](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md#settings){target="_blank"}.
 
 1. Cliquez sur **[!UICONTROL Enregistrer]** à tout moment pour enregistrer le brouillon de fragment.
 
@@ -173,11 +173,11 @@ Cliquez sur le nom d’un fragment de la page de liste pour ouvrir la page des d
 >
 >Si un fragment publié est utilisé par un e-mail ou un modèle d’e-mail, vous ne pouvez pas modifier son nom ni le contenu. Vous pouvez créer un brouillon si vous souhaitez apporter des modifications au fragment.
 
-![Affichage des détails d’un fragment publié](assets/view-fragment-details-1.png){width="600" zoomable="yes"}
+![Afficher les détails d’un fragment publié](assets/view-fragment-details-1.png){width="600" zoomable="yes"}
 
 Cliquez sur **[!UICONTROL Modifier le fragment]** pour ouvrir le fragment dans l’éditeur de contenu visuel.
 
-Quittez la vue à tout moment en cliquant sur la flèche _Précédent_ en haut à gauche, qui vous renvoie à la page de liste _Fragments_.
+Quittez l’affichage à tout moment en cliquant sur la flèche _Retour_ en haut à gauche, qui vous renvoie à la page de liste _Fragments_.
 
 ## Afficher les références du fragment utilisé par {#view-fragment-used-by-references}
 
@@ -193,7 +193,7 @@ Cliquez sur le lien pour ouvrir l’e-mail ou le modèle d’e-mail correspondan
 
 ## Suppression de fragments {#delete-fragments}
 
-Étant donné qu’un fragment actuellement utilisé par un e-mail ou un modèle d’e-mail ne peut pas être supprimé, assurez-vous de vérifier les références _utilisé par_ avant de procéder à la suppression d’un fragment. En outre, une suppression ne peut pas être annulée. Vérifiez-la avant de lancer une action de suppression.
+Étant donné qu’un fragment actuellement utilisé par un e-mail ou un modèle d’e-mail ne peut pas être supprimé, vérifiez les références _used-by_ avant de lancer la suppression d’un fragment. En outre, une suppression ne peut pas être annulée. Vérifiez-la avant de lancer une action de suppression.
 
 Vous pouvez supprimer un fragment à l’aide de l’une des méthodes suivantes :
 
@@ -210,7 +210,7 @@ Les modifications apportées à un fragment dépendent de son statut actuel :
 
 * Lorsqu’un fragment a le statut _Brouillon_, vous pouvez modifier n’importe lequel de ses détails et le contenu visuel.
 * Lorsqu’un fragment a le statut _Publié_, vous pouvez modifier sa description, mais pas son nom. Vous ne pouvez pas modifier le contenu visuel.
-* Lorsqu’un fragment possède le statut _Publié avec brouillon_, la modification des détails se limite à la description. Vous pouvez également modifier le contenu visuel de la version brouillon.
+* Lorsqu’un fragment est dans l’état _Publié avec le statut Brouillon_, la modification des détails se limite à la description. Vous pouvez également modifier le contenu visuel de la version brouillon.
 
 >[!BEGINTABS]
 
@@ -222,9 +222,9 @@ Les modifications apportées à un fragment dépendent de son statut actuel :
 
 1. Effectuez les modifications souhaitées.
 
-   ![Détails du fragment avec le statut Brouillon &#x200B;](assets/fragment-draft-details.png){width="600" zoomable="yes"}
+   ![Détails du fragment avec le statut Brouillon](assets/fragment-draft-details.png){width="600" zoomable="yes"}
 
-1. Pour modifier le contenu dans le concepteur visuel, cliquez sur **[!UICONTROL Modifier le fragment]**. Cliquez sur **Enregistrer** lorsque vous avez terminé.
+1. Pour apporter des modifications au contenu dans le concepteur visuel, cliquez sur **[!UICONTROL Modifier le fragment]**. Cliquez sur **Enregistrer** lorsque vous avez terminé.
 
 1. Cliquez sur **[!UICONTROL Enregistrer]** ou **[!UICONTROL Enregistrer et fermer]** pour revenir aux détails du fragment.
 
@@ -242,7 +242,7 @@ Les modifications apportées à un fragment dépendent de son statut actuel :
 
 1. Si vous souhaitez mettre à jour le contenu, cliquez sur **[!UICONTROL Créer un brouillon]** en haut à droite.
 
-   Cliquez sur **[!UICONTROL OK]** dans la boîte de dialogue pour ouvrir le brouillon dans le concepteur visuel. Vous pouvez modifier la `image source`.
+   Cliquez sur **[!UICONTROL OK]** dans la boîte de dialogue pour ouvrir le brouillon dans le concepteur visuel. Vous pouvez modifier le `image source`.
 
    ![Boîte de dialogue Créer un brouillon](assets/fragments-create-draft-version.png){width="300"}
 
@@ -256,9 +256,9 @@ Les modifications apportées à un fragment dépendent de son statut actuel :
 
 >[!TAB Publié avec le brouillon]
 
-Vous pouvez ouvrir le brouillon pour le modifier de deux manières différentes à partir de la page de liste _[!UICONTROL Fragments]_ :
+Il existe deux façons d’ouvrir le brouillon pour le modifier à partir de la page de liste _[!UICONTROL Fragments]_ :
 
-* Cliquez sur l’icône _Plus_ (**...**) en regard du nom du fragment et choisissez **[!UICONTROL Ouvrir le brouillon]**.
+* Cliquez sur l&#39;icône _Plus_ (**...**) à côté du nom du fragment et choisissez **[!UICONTROL Ouvrir le brouillon]**.
 
   ![Ouvrir le brouillon](assets/fragments-create-draft-version.png){width="300"}
 
@@ -284,8 +284,8 @@ Pour mettre à jour le contenu :
 
 Vous pouvez dupliquer un fragment à l’aide de l’une des méthodes suivantes :
 
-* Sur la page de liste _[!UICONTROL Fragments]_, cliquez sur l’icône _Plus_ (**...**) en regard du nom du fragment et choisissez **[!UICONTROL Dupliquer]**.
-* En haut à droite de la page des détails du fragment, cliquez sur **[!UICONTROL ... En plus]** et choisissez **[!UICONTROL Dupliquer]**.
+* Dans la page de liste _[!UICONTROL Fragments]_, cliquez sur l’icône _Plus_ (**...**) à côté du nom du fragment et choisissez **[!UICONTROL Dupliquer]**.
+* En haut à droite de la page des détails du fragment, cliquez sur **[!UICONTROL ... Plus]** et choisissez **[!UICONTROL Dupliquer]**.
 
 ![Dupliquer le fragment](assets/fragment-details-duplicate.png){width="600" zoomable="yes"}
 
@@ -301,9 +301,9 @@ Lorsque vous créez/modifiez un e-mail ou un modèle d’e-mail dans l’éditeu
 
 1. Pour enregistrer le contenu en tant que fragment, cliquez sur **[!UICONTROL Plus]** et choisissez **[!UICONTROL Enregistrer en tant que fragment]**.
 
-1. Sélectionnez les différents éléments à inclure dans le fragment.
+1. Select des différents éléments à inclure dans le fragment.
 
-   Sélectionnez plusieurs structures en maintenant le bouton Maj ou Ctrl enfoncé.
+   Select plusieurs structures en maintenant le bouton Maj ou Ctrl enfoncé.
 
    Vous pouvez uniquement sélectionner des structures adjacentes.
 
@@ -325,7 +325,7 @@ Le contenu du fragment est mis à jour dynamiquement dans la structure pour rend
 
 >[!TIP]
 >
->Si vous souhaitez que le fragment occupe toute la disposition horizontale dans l’e-mail, ajoutez une structure de colonne [!UICONTROL 1:1] puis faites-y glisser le fragment et déposez-le.
+>Si vous souhaitez que le fragment occupe toute la disposition horizontale dans l’e-mail, ajoutez une structure [!UICONTROL 1:1 colonne], puis faites-y glisser le fragment et déposez-le.
 
 Une fois le modèle d’e-mail enregistré, il apparaît dans la page des détails du fragment lorsque l’onglet _[!UICONTROL Utilisé par]_ est sélectionné. Les fragments ajoutés ne sont pas modifiables dans l’e-mail ou le modèle ; le fragment source publié définit le contenu.
 
@@ -333,15 +333,15 @@ Une fois le modèle d’e-mail enregistré, il apparaît dans la page des détai
 
 Lorsqu’un fragment est ajouté à un e-mail ou à un modèle d’e-mail, son contenu ne peut pas être modifié dans l’e-mail ou le modèle. Vous pouvez toutefois appliquer les actions suivantes :
 
-* **[!UICONTROL Supprimer]** - Supprime le fragment du contenu de l’e-mail ou du modèle d’e-mail actuel (la source du fragment n’est pas affectée).
+* **[!UICONTROL Supprimer]** - Supprime le fragment du contenu actuel de l’e-mail ou du modèle d’e-mail (la source du fragment n’est pas affectée).
 * **[!UICONTROL Actualiser]** - Actualise le contenu du fragment dans l’e-mail ou le modèle d’e-mail actuel. L’actualisation est utile lorsque vous souhaitez refléter des modifications récentes apportées au fragment après l’ajout à l’e-mail ou au modèle d’e-mail.
-* **[!UICONTROL Dupliquer]** - Duplique le fragment dans le même e-mail ou modèle d’e-mail dans l’éditeur. Le fragment dupliqué est ajouté juste en dessous de l’original.
+* **[!UICONTROL Dupliquer]** - Le fragment est dupliqué dans le même e-mail ou modèle d’e-mail dans l’éditeur. Le fragment dupliqué est ajouté juste en dessous de l’original.
 * **[!UICONTROL Ouvrir le fragment]** - Un nouvel onglet de navigateur s’ouvre avec la page de l’éditeur de fragments et les détails.
 * **[!UICONTROL Rompre l’héritage]** - Cela rompt l’héritage du fragment (et de ses modifications) de la source. Utilisez cette action pour rendre le contenu du fragment disponible en tant que contenu indépendant et modifiable dans l’e-mail ou le modèle d’e-mail. Cette action supprime également l’e-mail ou le modèle d’e-mail de la référence _Utilisé par_ pour le fragment d’origine.
 
 >[!NOTE]
 >
->Si l’option _Synchroniser avec HTML_ est désactivée dans l’e-mail, les modifications apportées (y compris la rupture de l’héritage) ne sont pas répercutées dans le contenu texte.
+>Si _La synchronisation avec HTML_ est désactivée dans l’e-mail, les modifications apportées (y compris la rupture de l’héritage) ne seront pas répercutées dans le contenu texte.
 
 Lorsque vous sélectionnez le fragment sur la page de l’éditeur, ces actions sont disponibles dans la barre d’outils contextuelle et le panneau des propriétés à droite.
 
@@ -349,4 +349,4 @@ Lorsque vous sélectionnez le fragment sur la page de l’éditeur, ces actions 
 
 >[!MORELIKETHIS]
 >
->[&#x200B; Fragments personnalisables &#x200B;](/help/marketo/product-docs/email-marketing/email-designer/customizable-fragments.md)
+>[Fragments personnalisables](/help/marketo/product-docs/email-marketing/email-designer/customizable-fragments.md)

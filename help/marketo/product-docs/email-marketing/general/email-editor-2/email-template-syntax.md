@@ -33,7 +33,7 @@ La syntaxe d’e-mail Marketo ne fonctionne que dans les modèles et les e-mails
 
 >[!CAUTION]
 >
->Les valeurs de classe contenant la syntaxe Marketo (c’est-à-dire mktoModule, mktoContainer, mktoText) sont sensibles à la casse. Les noms d’attributs personnalisés (c’est-à-dire mktoimgwidth, mktoname) ne le sont pas.
+>Les valeurs de classe contenant la syntaxe Marketo (c’est-à-dire mktoModule, mktoContainer, mktoText) respectent la casse. Les noms d’attributs personnalisés (c’est-à-dire mktoimgwidth, mktoname) ne le sont pas.
 
 ## Éléments {#elements}
 
@@ -116,7 +116,7 @@ Valeur par défaut (facultatif)
 
 Exemple :
 
-`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com/fr"> <a><img style="border:10px solid red;"></a> </div>`
+`<div class="mktoImg" id="exampleImg" mktoName="Example Image" mktoImgLink="https://www.adobe.com"> <a><img style="border:10px solid red;"></a> </div>`
 
 ### Option 2 : utiliser \&lt;img\> {#option-use-an-img}
 
@@ -138,7 +138,7 @@ Exemple :
 
 ## Extraits {#snippets}
 
-Si vous définissez une région en tant que fragment de code, les utilisateurs finaux pourront choisir le fragment de code approuvé [Fragment de code](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/add-a-snippet-to-an-email.md) qu&#39;ils souhaitent insérer dans cette région. Bien que les éléments Texte enrichi puissent être convertis en extraits de code depuis l’éditeur d’e-mails, une région définie spécifiquement comme extrait ne peut pas être convertie en Texte enrichi. Vous pouvez spécifier une région de fragment de code à l’aide d’un `<div>` avec class=&quot;mktoSnippet&quot;.
+Si vous définissez une région en tant que fragment de code, les utilisateurs finaux pourront choisir le [fragment de code](/help/marketo/product-docs/email-marketing/general/functions-in-the-editor/add-a-snippet-to-an-email.md) approuvé qu&#39;ils souhaitent insérer dans cette région. Bien que les éléments Texte enrichi puissent être convertis en extraits de code depuis l’éditeur d’e-mails, une région définie spécifiquement comme extrait ne peut pas être convertie en Texte enrichi. Vous pouvez spécifier une région de fragment de code à l’aide d’un `<div>` avec class=&quot;mktoSnippet&quot;.
 
 Attributs requis
 
@@ -234,7 +234,7 @@ Attributs facultatifs
 
 * **min :** valeur minimale acceptée.
 * **max :** valeur maximale acceptée.
-* **units:** Unités à ajouter à la valeur numérique (ex : px, pt, em, etc.) lorsqu’elles sont affichées dans l’éditeur d’e-mail, ainsi que dans le code résultant.
+* **unités :** unités à ajouter à la valeur numérique (par exemple : px, pt, em, etc.) lorsqu’elles sont affichées dans l’éditeur d’e-mail, ainsi que dans le code résultant.
 * **step :** nombre d’unités par lequel la variable Nombre doit augmenter/diminuer (0,1, 1, 10, etc.). Si cet attribut est omis, la valeur par défaut est 1.
 * **mktoModuleScope** : booléen. Contrôle si la variable est locale (true) ou globale (false) lorsqu’elle est utilisée dans un module. La valeur par défaut est « Faux » si ce paramètre est omis.
 
@@ -366,7 +366,7 @@ Attributs facultatifs
 
 >[!NOTE]
 >
->Les valeurs de classe contenant la syntaxe Marketo (c’est-à-dire mktoModule, mktoContainer, mktoText) sont sensibles à la casse. Les noms d’attributs personnalisés (c’est-à-dire mktoimgwidth, mktoname) ne le sont pas.
+>Les valeurs de classe contenant la syntaxe Marketo (c’est-à-dire mktoModule, mktoContainer, mktoText) respectent la casse. Les noms d’attributs personnalisés (c’est-à-dire mktoimgwidth, mktoname) ne le sont pas.
 
 ## Conteneurs {#containers}
 

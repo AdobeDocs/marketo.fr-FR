@@ -18,7 +18,7 @@ ht-degree: 2%
 ---
 # Créez des modèles de contenu {#create-content-patterns}
 
-Lorsque vous définissez des modèles de contenu, le contenu est automatiquement découvert lorsqu’un visiteur web clique sur la page web d’HTML appropriée au modèle de contenu. Il permet d’ajouter des pages HTML (articles de blog, communiqués de presse, articles de presse) en tant qu’éléments de contenu à la page Tout le contenu . Lorsque la découverte automatique est basée sur des modèles de contenu, elle détecte et suit les pages HTML associées au modèle d’URL défini lorsqu’un visiteur web affiche ou clique sur un lien vers la page. Cet élément de contenu (l’URL, le nom de la page et les métadonnées, y compris l’URL de l’image et la description) est ajouté à la page Tout le contenu pour préparer le contenu prédictif. Pour la découverte automatique d’autres contenus, tels que des fichiers PDF et des vidéos incorporées, vous devez [activer la découverte de contenu](/help/marketo/product-docs/predictive-content/getting-started/enable-content-discovery.md).
+Lorsque vous définissez des modèles de contenu, le contenu est automatiquement découvert lorsqu’un visiteur web clique sur la page web d’HTML appropriée au modèle de contenu. Il permet d’ajouter des pages HTML (articles de blog, communiqués de presse, articles de presse) en tant qu’éléments de contenu à la page Tout le contenu . Lorsque la découverte automatique est basée sur des modèles de contenu, elle détecte et suit les pages HTML associées au modèle d’URL défini lorsqu’un visiteur web affiche ou clique sur un lien vers la page. Cet élément de contenu (l’URL, le nom de la page et les métadonnées, y compris l’URL de l’image et la description) est ajouté à la page Tout le contenu pour préparer le contenu prédictif. Pour la découverte automatique d’autres contenus, tels que des PDF et des vidéos incorporées, vous devez [activer la découverte de contenu](/help/marketo/product-docs/predictive-content/getting-started/enable-content-discovery.md).
 
 1. Accédez à **[!UICONTROL Paramètres de contenu]**.
 
@@ -28,17 +28,17 @@ Lorsque vous définissez des modèles de contenu, le contenu est automatiquement
 
    ![](assets/click-url-patterns-hand.png)
 
-1. Cliquez sur le **+** pour ouvrir une ligne dans laquelle vous pouvez saisir vos informations.
+1. Cliquez sur **+** pour ouvrir une ligne dans laquelle vous pouvez saisir vos informations.
 
    ![](assets/content-settings-create-patterns-hand.png)
 
-1. Ajoutez l’extension URL du domaine où se trouve la page web. Sélectionnez la catégorie (par exemple, [!UICONTROL Blog], [!UICONTROL Article], [!UICONTROL Fiche produit], [!UICONTROL Communiqué de presse]).
+1. Ajoutez l’extension URL du domaine où se trouve la page web. Select de la catégorie (par exemple, [!UICONTROL Blog], [!UICONTROL Article], [!UICONTROL Fiche produit], [!UICONTROL Communiqué de presse]).
 
    ![](assets/content-settings-create-content-patterns-dm-hands.png)
 
    >[!NOTE]
    >
-   >Les éléments de la liste déroulante de droite correspondent aux catégories que vous avez configurées lors de la [création de catégories](/help/marketo/product-docs/predictive-content/getting-started/set-up-categories.md).
+   >Les éléments de la liste déroulante de droite reflètent les catégories que vous avez configurées lorsque vous [avez créé des catégories](/help/marketo/product-docs/predictive-content/getting-started/set-up-categories.md).
 
 1. Cliquez sur **+** pour ajouter un autre chemin.
 
@@ -50,10 +50,10 @@ Lorsque vous définissez des modèles de contenu, le contenu est automatiquement
 
 ## Règles de modèle de contenu {#content-pattern-rules}
 
-* Vous pouvez utiliser un caractère générique n’importe où dans une expression (exemple : _domain.com/&#42;_, _domain.com/&#42;blog&#42;_).
+* Vous pouvez utiliser un caractère générique n’importe où dans une expression (exemple : _domain.com/&#42;_, _domain.com/&#42;blog&#42;_)
 
-* Nous vous recommandons d’utiliser /&#42; à la fin d’une expression pour continuer la découverte de modèles (exemple : _domain.com/blog/&#42;_ détecte toutes les publications dans le dossier Blog)
-* Les modèles de contenu ne respectent pas la casse (exemple : _&#42;_ détecte toutes les pages HTML sur _domain.com/Blog_ et _domain.com/blog_)
+* Nous vous recommandons d’utiliser /&#42; à la fin d’une expression pour continuer la découverte de modèles (exemple : _domain.com/blog/&#42;_ découvre toutes les publications dans le dossier Blog)
+* Les modèles de contenu ne respectent pas la casse (exemple : _domain.com/Blog/&#42;_ découvre toutes les pages HTML sur _domain.com/Blog_ et _domain.com/blog_)
 
 * Les paramètres d’URL ne sont pas découverts (cela évite de découvrir plusieurs éléments avec la même URL de contenu mais des paramètres différents).
 

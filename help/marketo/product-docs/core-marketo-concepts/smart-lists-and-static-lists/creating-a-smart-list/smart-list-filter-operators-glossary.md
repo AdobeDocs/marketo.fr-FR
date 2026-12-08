@@ -110,7 +110,7 @@ Lorsque vous choisissez un opérateur, le côté droit change dynamiquement.
   </tr>
 </tbody></table>
 
-**&#42;** saisie en langage naturel utilise les modèles suivants :
+**&#42;** La saisie en langage naturel utilise les modèles suivants :
 
 * 1 heure
 * 82 jours
@@ -122,11 +122,11 @@ Saisissez le nombre et l’unité ensemble.
 
 >[!NOTE]
 >
->« Dans le passé » _inclut_ le jour (jusqu’au moment de la création de la liste dynamique, et non après).
+>« Dans le passé » _inclut le jour (jusqu’au moment de la création de votre liste dynamique, et non après)_.
 
 >[!CAUTION]
 >
->Lorsque vous créez une liste dynamique à l’aide d’un filtre de champ de date (par exemple, date de naissance, date de création SFDC) et que vous utilisez les contraintes **[!UICONTROL avant]**, **[!UICONTROL le ou avant]** ou **[!UICONTROL dans le passé avant]**, la liste dynamique inclut également les personnes qui n’ont aucune valeur dans ce champ de date.
+>Lorsque vous créez une liste dynamique à l’aide d’un filtre de champ de date (par exemple, date de naissance, date de création SFDC) et que vous utilisez les contraintes **[!UICONTROL avant]**, **[!UICONTROL le ou avant]** ou **[!UICONTROL dans le passé avant]**, la liste dynamique inclut également les personnes qui n’ont aucune valeur dans ledit champ de date.
 
 Utilisez le diagramme suivant pour comprendre la différence entre les opérateurs de date.
 
@@ -138,11 +138,11 @@ Utilisez le diagramme suivant pour comprendre la différence entre les opérateu
 >
 >Les champs de date peuvent devenir difficiles à gérer lorsque vous travaillez avec des événements passés et futurs. Voici quelques exemples.
 >
->**[!UICONTROL Dans le passé]**
+>**[!UICONTROL Dans le passé avant]**
 >
 >Pour votre nouvelle promotion, utilisez cet opérateur pour envoyer des e-mails uniquement aux personnes qui ne se sont pas inscrites ou n&#39;ont pas renouvelé votre service dans l&#39;année ou qui n&#39;ont jamais été abonnées.
 >
->**[!UICONTROL Dans le futur après]**
+>**[!UICONTROL À l&#39;avenir après]**
 >
 >Supposons que vous souhaitiez voir les clients dont le renouvellement est prévu dans 90 jours. Vous devez utiliser deux filtres distincts. Utilisez d’abord « Dans le futur après 90 jours », puis « Dans les 91 jours à venir ». Cela s&#39;appliquerait à toute personne qui a une date dans 90 jours.
 
