@@ -15,13 +15,13 @@ CX Enterprise Coworker for Marketo Engage est une fonctionnalité native d’age
 
 **Environnement utilisateur :** CX Enterprise Coworker for Marketo Engage fonctionne dans un environnement Marketo Engage existant et n’introduit pas de nouveau chemin de partage d’utilisateur à utilisateur.
 
-**Portée des données :** le service traite les données marketing B2B standard déjà présentes dans l’environnement de l’utilisateur, y compris les enregistrements de prospect, les données de programme et l’activité de campagne intelligente.
+**Portée des données :** le service traite les données marketing B2B standard déjà présentes dans l’environnement utilisateur, y compris les enregistrements de prospect, les données de programme et l’activité de campagne intelligente.
 
 **Services d’IA :** CX Enterprise Coworker for Marketo Engage exploite un faisceau d’IA créé par Adobe et utilise Azure OpenAI GPT-4.1 et Claude sur AWS Bedrock pour le raisonnement de l’IA, avec des outils de MCP Marketo prenant en charge l’exécution d’actions de produit.
 
 **Gouvernance :** les sorties générées par l’IA restent dans l’environnement de l’utilisateur et sont soumises aux contrôles existants en matière de gouvernance, de résidence et de rétention.
 
-**Transparence :** sorties générées par l’IA peuvent être examinées par le biais de l’historique des conversations et des audits afin de prendre en charge la supervision des utilisateurs.
+**Transparence :** les sorties générées par l&#39;IA peuvent être examinées par le biais de l&#39;historique des conversations et des audits afin de prendre en charge la supervision des utilisateurs.
 
 ## Contrôles d’accès et déploiement
 
@@ -59,7 +59,7 @@ CX Enterprise Coworker for Marketo Engage est une fonctionnalité native d’age
 
 ### Connaissances du produit
 
-**Fonction :** fournit des conseils pratiques et pratiques relatifs à Marketo au moyen d’une couche de connaissances partagées utilisée dans l’expérience de l’agent.
+**Fonction :** fournit des conseils pratiques et pratiques pour Marketo via une couche de connaissances partagées utilisée dans l’expérience de l’agent.
 
 ## Cas d’utilisation
 
@@ -67,31 +67,31 @@ Outre les problèmes répertoriés, pensez à utiliser CX Enterprise Coworker fo
 
 ## Disponibilité et statut du déploiement
 
-**Éligibilité :** l’approvisionnement est limité aux utilisateurs de Marketo Engage qui ont accepté les [conditions générales de base de l’IA et les conditions supplémentaires](https://www.adobe.com/legal/terms/enterprise-licensing/genai-ww.html){target="_blank"}.
+**Éligibilité :** l’approvisionnement est limité aux utilisateurs de Marketo Engage qui ont accepté les [conditions principales de l’IA généralisée et les conditions supplémentaires](https://www.adobe.com/legal/terms/enterprise-licensing/genai-ww.html){target="_blank"}.
 
-**Modèle de déploiement :** le déploiement progresse dans Alpha et Private Beta avant l’extension plus large de Public Beta et, au final, la disponibilité générale.
+**Modèle de déploiement :** le déploiement progresse dans Alpha et Private beta avant l’extension plus large de Public Beta et, au final, la disponibilité générale.
 
-**Portée géographique :** la version initiale est destinée aux utilisateurs globaux de Marketo Engage, à l’exclusion de la Chine continentale.
+**Portée géographique :** la version initiale est destinée aux utilisateurs de Marketo Engage à l’échelle mondiale, à l’exclusion de la Chine continentale.
 
-**Étendue du secteur :** le déploiement actuel n’inclut pas de fonctionnalités verticales spécifiques pour les secteurs fortement réglementés tels que la santé, les services financiers, le gouvernement ou la défense.
+**Étendue du secteur :** Le déploiement actuel n’inclut pas de fonctionnalités verticales spécifiques pour les secteurs fortement réglementés tels que les soins de santé, les services financiers, le gouvernement ou la défense.
 
 ## Documentation et assistance
 
-**Documentation :** la documentation d’Experience League se développe dans le cadre de la préparation générale à la disponibilité.
+**Documentation :** la documentation Experience League est en cours d’extension dans le cadre du niveau de préparation à la disponibilité générale.
 
-**Modèle d’assistance :** l’approche d’assistance actuelle comprend la réception des commentaires des utilisateurs, les heures de bureau et une communauté CX Enterprise Coworker for Marketo Engage Experience League.
+**Modèle d’assistance :** l’approche d’assistance actuelle comprend la réception des commentaires des utilisateurs, les heures de bureau et une CX Enterprise Coworker pour la communauté Marketo Engage Experience League.
 
-**Suivi des services :** Adobe identifie l’observabilité, les tableaux de bord de commentaires et les mécanismes d’évaluation de la qualité comme des composants importants de la maturité du lancement et de l’amélioration continue.
+**Surveillance des services :** Adobe identifie l’observabilité, les tableaux de bord de commentaires et les mécanismes d’évaluation de la qualité comme des composants importants de la maturité du lancement et de l’amélioration continue.
 
 ## Données et exclusions hors de la portée
 
-**Aucune nouvelle donnée de catégorie spéciale :** CX Enterprise Coworker for Marketo Engage n’introduit pas de nouveau traitement pour les données relatives à la santé, aux finances, à la localisation précise, à la biométrie ou à d’autres données de catégorie spéciale.
+**Aucune nouvelle donnée de catégorie spéciale :** CX Enterprise Coworker for Marketo Engage n’introduit pas de nouveau traitement pour les données sanitaires, financières, de localisation précise, biométriques ou d’autres données de catégorie spéciale.
 
-**Aucun nouveau chemin de partage :** le service ne crée pas de mécanisme de partage de contenu d’utilisateur à utilisateur.
+**Aucun nouveau chemin de partage :** Le service ne crée pas de mécanisme de partage de contenu d&#39;utilisateur à utilisateur.
 
-**Sorties contenues par l’utilisateur ou l’utilisatrice :** les sorties générées par l’IA restent dans l’environnement Marketo Engage de l’utilisateur ou de l’utilisatrice sous les contrôles de gouvernance existants.
+**Sorties contenues par l’utilisateur :** les sorties générées par l’IA restent dans l’environnement Marketo Engage existant de l’utilisateur sous les contrôles de gouvernance existants.
 
-**Exclusions actuelles :** le déploiement initial exclut la Chine continentale et ne fournit pas de fonctionnalités spécifiques verticales pour les secteurs fortement réglementés.
+**Exclusions actuelles :** Le déploiement initial exclut la Chine continentale et ne fournit pas de fonctionnalités spécifiques verticales pour les secteurs fortement réglementés.
 
 ## Utilisation d’Azure OpenAI et de Claude sur AWS Bedrock
 
@@ -101,19 +101,19 @@ Cette section explique comment Azure OpenAI prend en charge les workflows CX Ent
 
 **Portée des données :** les entrées sont limitées aux données marketing B2B standard déjà présentes dans l’environnement Marketo Engage de l’utilisateur et nécessaires pour exécuter le workflow demandé.
 
-**Sortie AI : les sorties AI** sont déterminées par les invites et la configuration de l&#39;utilisateur, et les fonctionnalités de CX Enterprise Coworker pour Marketo Engage ne prennent aucune décision de manière autonome sans configuration de l&#39;utilisateur.
+**Sortie de l’IA :** les sorties de l’IA sont déterminées par les invites et la configuration de l’utilisateur, et les fonctionnalités de CX Enterprise Coworker pour Marketo Engage ne prennent aucune décision de manière autonome sans configuration de l’utilisateur.
 
 **Formation :** Adobe n’utilise pas les données utilisateur pour entraîner ou affiner les modèles Azure OpenAI pour ce service.
 
-**Supervision de l’utilisateur :** les sorties générées par l’IA restent examinables dans Marketo Engage par le biais de fonctionnalités d’historique de conversation et d’audit.
+**Supervision de l’utilisateur :** les sorties générées par l’IA restent examinables dans Marketo Engage par le biais des fonctionnalités de conversation et d’historique d’audit.
 
 ## Conservation et stockage des données
 
-**Sorties contenues par l’utilisateur/utilisatrice :** les sorties générées par l’IA telles que les listes de prospects nettoyées, les rapports d’assurance qualité, les structures de programme générées et les données normalisées restent dans l’environnement Marketo Engage de l’utilisateur/utilisatrice.
+**Les sorties contenues par l’utilisateur :** les sorties générées par l’IA telles que les listes de prospects nettoyées, les rapports d’assurance qualité, les structures de programme générées et les données normalisées restent dans l’environnement Marketo Engage de l’utilisateur.
 
-**Alignement de la gouvernance :** les données de sortie restent soumises aux contrôles existants de l’utilisateur en matière de gouvernance des données, de résidence et de conservation dans Marketo Engage.
+**Alignement de la gouvernance :** les données de sortie restent soumises aux contrôles existants de l’utilisateur en matière de gouvernance des données, de résidence et de rétention dans Marketo Engage.
 
-**Pas de nouvelle boutique inter-utilisateurs :** le service n’introduit pas de chemin de partage de données d’utilisateur à utilisateur distinct.
+**Pas de nouvelle boutique inter-utilisateurs :** Le service n’introduit pas de chemin de partage de données d’utilisateur à utilisateur distinct.
 
 ## Emplacements de traitement et de stockage des données
 
@@ -121,11 +121,11 @@ Cette section résume les environnements dans lesquels fonctionne CX Enterprise 
 
 **Environnement d’application :** CX Enterprise Coworker for Marketo Engage fonctionne dans l’environnement Adobe Marketo Engage existant de l’utilisateur.
 
-**Traitement IA :** CX Enterprise Coworker for Marketo Engage utilise Azure OpenAI GPT-4.1 et Claude sur AWS Bedrock pour le raisonnement conversationnel et l’orchestration des tâches.
+**Traitement de l’IA :** CX Enterprise Coworker for Marketo Engage utilise Azure OpenAI GPT-4.1 et Claude sur AWS Bedrock pour le raisonnement conversationnel et l’orchestration des tâches.
 
-**Emplacement des données utilisateur :** les données utilisateur et les sorties générées par l’IA restent dans l’environnement Marketo Engage de l’utilisateur et sont soumises aux contrôles existants de résidence, de gouvernance et de conservation de l’utilisateur.
+**Emplacement des données utilisateur :** les données utilisateur et les sorties générées par l’IA restent dans l’environnement Marketo Engage de l’utilisateur et sont soumises aux contrôles existants de résidence, de gouvernance et de rétention de l’utilisateur.
 
-**Pas de banque de données inter-utilisateurs distincte :** le service n’introduit pas de couche de partage ou de stockage de données d’utilisateur à utilisateur distincte.
+**Pas de magasin inter-utilisateurs distinct :** Le service n’introduit pas de couche de partage ou de stockage de données d’utilisateur à utilisateur distincte.
 
 ## Étendue des données par type de workflow
 
